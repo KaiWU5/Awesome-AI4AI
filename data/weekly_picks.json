@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "cadence": "Weekly news picks, refreshed every Monday alongside citation rankings.",
   "selection": "The top stories from the trailing 30 days, scored on publisher authority, discussion volume, whether a concrete verifiable result is reported, whether it changes what agent builders do now, whether an artifact was released, and expected durability. Only primary sources are cited, and performance claims remain attributed to their publishers.",
   "items": [
@@ -20,6 +20,14 @@
       "why": "The authors evolve reusable harness policies from 300 out-of-test-distribution trajectories and transfer them across tasks. With GPT-6 Astra, they report 76.4% on DeepSWE v1.1 and 95.5% on Terminal-Bench 2.1, gains of 2.4 and 5.6 points over strong baselines; mature harnesses still win on some settings."
     },
     {
+      "date": "2026-11-24",
+      "kind": "Paper",
+      "source": "Sheng et al. · arXiv",
+      "title": "Reinforcement Learning Can Be Recovered From Its Own Rollouts",
+      "url": "https://arxiv.org/abs/2611.33102",
+      "why": "Starting from the same base model, the authors recover online reasoning-RL performance by fitting it to archived rollouts in generation order, including incorrect responses. One likelihood update per batch closely tracks the online learning curve in their experiments, suggesting that finding a better sampling distribution accounts for much of the work."
+    },
+    {
       "date": "2026-11-23",
       "kind": "Model release",
       "source": "Z.ai",
@@ -34,22 +42,6 @@
       "title": "ComputeWise: Measuring and Fixing GPU Waste by AI Research Agents",
       "url": "https://arxiv.org/abs/2611.31027",
       "why": "The authors replay recorded training runs in a simulated-GPU benchmark, finding that only 52% of agent GPU time serves necessary work. Validating experiment plans removes over 80% of excess time-to-answer across five models. This measures avoidable workflow overhead in replay, rather than an 80% reduction in total real-world training cost."
-    },
-    {
-      "date": "2026-11-22",
-      "kind": "Paper",
-      "source": "Hou et al. · arXiv",
-      "title": "Weight Coding: Evolving Web-Scale Recommenders through Direct Weight Edits with LLM Agents",
-      "url": "https://arxiv.org/abs/2611.29613",
-      "why": "The authors let agents inspect and directly edit retrieval-model weights without backpropagation. On a 147M-parameter image-search model, they report up to 15 points more recall@10 using about one quarter of full fine-tuning GPU hours; production A/B tests show 8.4–10.7% more saves per user from the edited retrieval source."
-    },
-    {
-      "date": "2026-11-20",
-      "kind": "Paper",
-      "source": "Zhang et al. · arXiv",
-      "title": "Language Model Harnesses can be Compositional Generalizers",
-      "url": "https://arxiv.org/abs/2611.28298",
-      "why": "The authors train recursive harnesses on shorter and synthetic surrogate tasks, reporting generalization to tasks 2–64 times longer. In the same harness, RLM-27B raises an eight-task average from 46.1 to 58.5 with about half as many inference tokens; this does not establish lower wall-clock or training cost."
     },
     {
       "date": "2026-11-18",
@@ -82,6 +74,14 @@
       "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
       "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
       "why": "Anthropic reports 49.1% on FrontierCode 2.0 and 74.6% on Terminal-Bench-Science for Fable 5.2, plus a 30-hour formalization of Fermat’s Last Theorem. Fable is broadly available with cyber/bio safeguards; Mythos, the same underlying model with different safeguards, requires verified access."
+    },
+    {
+      "date": "2026-11-01",
+      "kind": "Paper",
+      "source": "Qu et al. · arXiv",
+      "title": "RSI-Env: An Open-Ended Environment for Recursive Self-Improvement of Agents",
+      "url": "https://arxiv.org/abs/2611.01736",
+      "why": "The authors introduce a persistent environment where successive versions can revise both weights and harness. Starting from Qwen3.8-27B, their open-goal Self run reports GPQA Diamond rising from 65.2% to 73.2% without benchmark feedback. A separate knowledge-directed run reaches 88% on SimpleQA from 82% over two accepted updates."
     }
   ]
 }

@@ -22,17 +22,17 @@
   "citation_policy": "For papers indexed as multiple versions, retain the largest title-verified count reported by the configured sources.",
   "year_grouping": "All yearly rankings use first public appearance year; a later venue year never moves a paper into a newer cohort.",
   "research_refresh": {
-    "date": "2026-11-28",
-    "added_papers": 461,
-    "coverage_start": "2026-10-29",
-    "coverage_end": "2026-11-28",
-    "historical_backfill_start": "2026-09-02",
-    "note": "Screened 2,313 unique recent cs.AI/cs.CL/cs.RO titles with expanded benchmark, training, distillation, optimization, reasoning, memory, synthetic-data, agent and automated-research coverage, overlapping the November24 full pass and trailing30days. Reused57 documented prior scope exclusions; verified553 additional primary abstracts and explicit v1 histories: 461 additions and92 scope exclusions. Preserved original dates of historical omissions. Checked58 official project/artifact sources (two unavailable) and read nine important full papers, discovering27 further official GitHub repos. Re-searched official vendor news sources and reassessed all10 prior picks. Under explicit maintainer delegation to select Top10 and push without confirmation, directly published the November28 edition with five research and five flagship stories, true first-public dates and attributed claims. Split complete collections into generated catalog pages with20-paper README previews to stay within GitHub rendering limits. Bounded search, not global literature completeness."
+    "date": "2026-11-29",
+    "added_papers": 60,
+    "coverage_start": "2026-10-30",
+    "coverage_end": "2026-11-29",
+    "historical_backfill_start": "2026-07-28",
+    "note": "Screened 3,126 unique recent arXiv titles in cs.AI, cs.CL, cs.RO and cs.LG, supplemented by topic searches in the trailing 30 days and checks for earlier omissions. Verified 174 candidate abstracts and v1 histories: 60 additions, 5 already in the catalog and 109 exclusions. The latest available listings were dated November 26, and additions preserve their actual first-public dates. The new edition reassesses all ten prior news items and adds two distinct research papers."
   },
   "metrics_refresh": {
-    "checked_on": "2026-11-28",
-    "citation_records_checked": 2477,
-    "citation_records_verified": 2458,
+    "checked_on": "2026-11-29",
+    "citation_records_checked": 2537,
+    "citation_records_verified": 2518,
     "citation_records_retained": [
       "anokhin2025herobench",
       "gaosurvey",
@@ -56,14 +56,14 @@
       "openai2024introducing",
       "zeng2026cassetteeditoranagent"
     ],
-    "github_repositories_verified": 603,
-    "github_records_verified": 609,
+    "github_repositories_verified": 613,
+    "github_records_verified": 619,
     "github_repositories_unavailable": [
       "AIGNLAI/TokenWorth",
       "Tom111-lhx/Dwell",
       "relai-ai/Continual-Learning-Terminal-Bench",
       "robonana/ego2sim2humanoid"
     ],
-    "note": "Fresh title-verified OpenAlex known work-ID and arXiv/DOI batches, followed by title search of uncovered records. Semantic Scholar initial batch returned HTTP 429, so no further S2 calls were made. Retain max(existing, verified observations); never turn failures/unmatched results into zeros. Authenticated GitHub REST for every configured repository plus independently discovered project-linked repositories. Considered all 2,477 records: 4 citation counts remain unknown and 15 historical known counts lack fresh verification. Four historical repositories returned authenticated 404; retain their previous stars. Twenty-seven official repositories were discovered separately from live author project pages. Four newly found author repository links returned 404 at ingestion and were not inserted with fabricated stars. A conference venue URL incorrectly captured as code was cleared."
+    "note": "Fresh title-verified OpenAlex known work-ID and arXiv/DOI batches, followed by title search of uncovered records. Semantic Scholar initial batch returned HTTP 429, so no further S2 calls were made. Retain max(existing, verified observations); never turn failures/unmatched results into zeros. Authenticated GitHub REST checks for each configured repository, including one new author-linked project repository. Considered all 2,537 records: 4 citation counts remain unknown and 15 historical known counts lack fresh verification. 4 repositories could not be refreshed; prior stars were retained. Discoveries include one verified repository linked by its official project page."
   }
 }
