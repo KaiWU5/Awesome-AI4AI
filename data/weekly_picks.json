@@ -1,15 +1,39 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "cadence": "Weekly news picks, refreshed every Monday alongside citation rankings.",
   "selection": "The top stories from the trailing 30 days, scored on publisher authority, discussion volume, whether a concrete verifiable result is reported, whether it changes what agent builders do now, whether an artifact was released, and expected durability. Only primary sources are cited, and performance claims remain attributed to their publishers.",
   "items": [
     {
-      "date": "2026-11-25",
+      "date": "2026-11-27",
+      "kind": "Paper",
+      "source": "Faro et al. · arXiv",
+      "title": "Bench the Weights: Can AI Agents Debug Neural Networks?",
+      "url": "https://arxiv.org/abs/2611.37936",
+      "why": "The authors test neural-network debugging on 42 public pretrained networks with controlled, reversible weight defects. Given 25 minutes and 50 CPU forward passes per task, GPT-6.2 Astra in Codex recovers 80% of lost performance on average. Most tested configurations recover 10–38% on hidden test splits."
+    },
+    {
+      "date": "2026-11-26",
       "kind": "Paper",
       "source": "Liu et al. · arXiv",
-      "title": "RoboEvo2: Recursive Robot Self-Improvement via Harness–Policy Co-Evolution",
-      "url": "https://arxiv.org/abs/2611.34675",
-      "why": "The authors couple harness search with policy distillation, raising hybrid success from 30.4% to 90.5% on LIBERO-PRO without additional human demonstrations. On a real robot, the hybrid reaches 95% after training on 120 simulation-evolved demonstrations; the results do not imply data-free or unrestricted self-improvement."
+      "title": "MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
+      "url": "https://arxiv.org/abs/2611.36706",
+      "why": "MemRSI revises the memory harness in response to failures and keeps revisions only when subsequent policy training improves memory utility. The authors report an 8.6-point average judge-score gain over their strongest controlled baseline across three multimodal memory benchmarks, with gains up to 11.3 points in seven unseen settings against the untrained manager."
+    },
+    {
+      "date": "2026-11-26",
+      "kind": "Paper",
+      "source": "Xu et al. · arXiv",
+      "title": "DeltaScience: Benchmarking AI Agents on Real Scientific Problems",
+      "url": "https://arxiv.org/abs/2611.35868",
+      "why": "The authors evaluate 11 versioned model-and-harness setups with five isolated trials on each of 65 private scientific tasks. The leading setup succeeds on 60.0% of tasks at least once in five trials and 49.2% in all five. One controlled harness swap on HY4 improves the score by 11.0 points."
+    },
+    {
+      "date": "2026-11-26",
+      "kind": "Paper",
+      "source": "Chen et al. · arXiv",
+      "title": "A-Train: Agentic End-to-End Optimization for Efficient ML Training",
+      "url": "https://arxiv.org/abs/2611.35680",
+      "why": "A-Train uses a coding agent to specialize the training algorithm and implementation together for a fixed quality target. The authors report 3.77–14.10× speedups over tuned PyTorch references across held-out targets after recipe refitting, and up to 5.59× over systems-only search. Results depend on the workload, reference, and validation coverage."
     },
     {
       "date": "2026-11-25",
@@ -20,28 +44,12 @@
       "why": "The authors evolve reusable harness policies from 300 out-of-test-distribution trajectories and transfer them across tasks. With GPT-6 Astra, they report 76.4% on DeepSWE v1.1 and 95.5% on Terminal-Bench 2.1, gains of 2.4 and 5.6 points over strong baselines; mature harnesses still win on some settings."
     },
     {
-      "date": "2026-11-24",
-      "kind": "Paper",
-      "source": "Sheng et al. · arXiv",
-      "title": "Reinforcement Learning Can Be Recovered From Its Own Rollouts",
-      "url": "https://arxiv.org/abs/2611.33102",
-      "why": "Starting from the same base model, the authors recover online reasoning-RL performance by fitting it to archived rollouts in generation order, including incorrect responses. One likelihood update per batch closely tracks the online learning curve in their experiments, suggesting that finding a better sampling distribution accounts for much of the work."
-    },
-    {
       "date": "2026-11-23",
       "kind": "Model release",
       "source": "Z.ai",
       "title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
       "url": "https://z.ai/blog/glm-5.4?lang=en",
       "why": "Z.ai introduces a 750B flagship that loops 28 shared layers twice, with per-token update gates and reused attention caches. Its controlled 30B ablation reports gains with about 10% extra training compute and 10–14% fewer output tokens. Chat and coding products launch first; API access and open weights remain planned."
-    },
-    {
-      "date": "2026-11-23",
-      "kind": "Paper",
-      "source": "Pakhomov et al. · arXiv",
-      "title": "ComputeWise: Measuring and Fixing GPU Waste by AI Research Agents",
-      "url": "https://arxiv.org/abs/2611.31027",
-      "why": "The authors replay recorded training runs in a simulated-GPU benchmark, finding that only 52% of agent GPU time serves necessary work. Validating experiment plans removes over 80% of excess time-to-answer across five models. This measures avoidable workflow overhead in replay, rather than an 80% reduction in total real-world training cost."
     },
     {
       "date": "2026-11-18",
@@ -74,14 +82,6 @@
       "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
       "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
       "why": "Anthropic reports 49.1% on FrontierCode 2.0 and 74.6% on Terminal-Bench-Science for Fable 5.2, plus a 30-hour formalization of Fermat’s Last Theorem. Fable is broadly available with cyber/bio safeguards; Mythos, the same underlying model with different safeguards, requires verified access."
-    },
-    {
-      "date": "2026-11-01",
-      "kind": "Paper",
-      "source": "Qu et al. · arXiv",
-      "title": "RSI-Env: An Open-Ended Environment for Recursive Self-Improvement of Agents",
-      "url": "https://arxiv.org/abs/2611.01736",
-      "why": "The authors introduce a persistent environment where successive versions can revise both weights and harness. Starting from Qwen3.8-27B, their open-goal Self run reports GPQA Diamond rising from 65.2% to 73.2% without benchmark feedback. A separate knowledge-directed run reaches 88% on SimpleQA from 82% over two accepted updates."
     }
   ]
 }
