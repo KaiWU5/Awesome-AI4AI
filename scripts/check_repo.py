@@ -163,7 +163,7 @@ for relative in REQUIRED_ASSETS:
 
 for path in MARKDOWN:
     text = path.read_text()
-    if path.parent.name == "catalog" and len(text.encode("utf-8")) > 500_000:
+    if path.parent.name == "catalog" and len(text.encode("utf-8")) > 230_000:
         failures.append(f"{path.relative_to(ROOT)} exceeds the GitHub rendering budget")
     if "<!--" in text and path.name == "README.md":
         failures.append("README.md still contains generator placeholders")
@@ -376,10 +376,26 @@ for index, (collection, heading) in enumerate(COLLECTION_HEADINGS):
     if not full_path.is_file():
         failures.append(f"missing full collection page: {collection}")
         continue
-    full_text = full_path.read_text()
-    collection_pages.append(full_text)
-    if f"**{len(mapped)} papers**" not in full_text:
-        failures.append(f"full {collection} page has a stale paper count")
+    numbered = sorted(
+        (int(match[1]), path)
+        for path in full_path.parent.glob(f"{collection}-*.md")
+        if (match := re.fullmatch(rf"{collection}-(\d+)\.md", path.name))
+    )
+    if [number for number, _ in numbered] != list(range(2, len(numbered) + 2)):
+        failures.append(f"full {collection} collection has nonconsecutive pages")
+    paths = [full_path, *(path for _, path in numbered)]
+    pages = [path.read_text() for path in paths]
+    collection_pages.extend(pages)
+    for page_index, (path, page) in enumerate(zip(paths, pages)):
+        if f"**{len(mapped)} papers**" not in page:
+            failures.append(f"{path.name} has a stale collection count")
+        if "| Paper | Date | Citations | Code |" not in page:
+            failures.append(f"{path.name} is missing its paper table")
+        if page_index and f"[← Previous page]({paths[page_index - 1].name})" not in page:
+            failures.append(f"{path.name} is missing the previous-page link")
+        if page_index + 1 < len(paths) and f"[Next page →]({paths[page_index + 1].name})" not in page:
+            failures.append(f"{path.name} is missing the next-page link")
+    full_text = "\n".join(pages)
     if f"](catalog/{collection}.md)" not in section:
         failures.append(f"README does not link to the full {collection} page")
     expected_preview = sorted(mapped, key=paper_sort_date, reverse=True)[:20]

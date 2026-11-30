@@ -47,6 +47,7 @@ SECTION_ART = {
     ),
 }
 COLLECTION_PREVIEW_LIMIT = 20
+COLLECTION_TABLE_BYTES = 225_000
 CATALOG_DIR = ROOT / "catalog"
 VALID_SECTIONS = {
     "targets/data",
@@ -347,6 +348,7 @@ for year in years[:4]:
 
 parts += [header_remainder.strip(), ""]
 CATALOG_DIR.mkdir(exist_ok=True)
+generated_collection_pages = set()
 catalog_index = [
     "# Complete AI4AI paper collections", "",
     "[← Repository overview, news and rankings](../README.md)", "",
@@ -371,15 +373,39 @@ for section_group, section_title, subsections in SECTION_LAYOUT:
         if subsection_title:
             parts += [f"### {subsection_title}", ""]
         collection_path = f"catalog/{section}.md"
-        full_page = [
-            f"# {section_title}", "",
-            "[← All collections](README.md) · [News and rankings](../README.md)", "",
-            f"**{len(papers)} papers** · Complete collection, newest first. "
-            "Cross-collection papers appear once in each assigned collection.", "",
-            paper_table(papers, citations=True), "",
-            "[← All collections](README.md) · [Repository overview](../README.md)", "",
-        ]
-        (ROOT / collection_path).write_text("\n".join(full_page))
+        table_header, delimiter, *rows = paper_table(papers, citations=True).splitlines()
+        tables = [[table_header, delimiter]]
+        header_bytes = len((table_header + "\n" + delimiter + "\n").encode("utf-8"))
+        table_bytes = header_bytes
+        for row in rows:
+            row_bytes = len((row + "\n").encode("utf-8"))
+            if table_bytes + row_bytes > COLLECTION_TABLE_BYTES:
+                tables.append([table_header, delimiter])
+                table_bytes = header_bytes
+            tables[-1].append(row)
+            table_bytes += row_bytes
+
+        names = [f"{section}.md", *(
+            f"{section}-{number}.md" for number in range(2, len(tables) + 1)
+        )]
+        for index, (name, table) in enumerate(zip(names, tables)):
+            navigation = ["[← All collections](README.md)", "[News and rankings](../README.md)"]
+            if index:
+                navigation.append(f"[← Previous page]({names[index - 1]})")
+            if len(tables) > 1:
+                navigation.append(f"Page {index + 1} of {len(tables)}")
+            if index + 1 < len(tables):
+                navigation.append(f"[Next page →]({names[index + 1]})")
+            links = " · ".join(navigation)
+            full_page = [
+                f"# {section_title}", "", links, "",
+                f"**{len(papers)} papers** · Complete collection, newest first. "
+                "Cross-collection papers appear once in each assigned collection.", "",
+                *table, "", links.replace("[News and rankings]", "[Repository overview]"), "",
+            ]
+            page = CATALOG_DIR / name
+            page.write_text("\n".join(full_page))
+            generated_collection_pages.add(page)
         catalog_index += [f"- [{section_title} · {len(papers)} papers]({section}.md)"]
         parts += [
             f"> **{len(papers)} papers** · Survey-curated collection, newest first. "
@@ -393,6 +419,10 @@ for section_group, section_title, subsections in SECTION_LAYOUT:
         ]
 
 (CATALOG_DIR / "README.md").write_text("\n".join(catalog_index) + "\n")
+for collection in VALID_COLLECTIONS:
+    for page in CATALOG_DIR.glob(f"{collection}-*.md"):
+        if re.fullmatch(rf"{collection}-\d+\.md", page.name) and page not in generated_collection_pages:
+            page.unlink()
 
 parts.append((ROOT / "scripts" / "footer.md").read_text().rstrip())
 readme = "\n".join(parts) + "\n"
