@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#102322">
+  <meta name="theme-color" content="#08090b">
   <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/KaiWU5/Awesome-AI4AI/main/assets/logo.png">
   <title>Awesome AI4AI — AI Agents, Benchmarks, and Self-Improving AI Research</title>
   <meta name="description" content="A weekly updated, survey-grounded catalog of AI-for-AI research: long-horizon LLM agents, agent benchmarks, harness design, automated AI research, and recursive self-improvement.">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <link rel="canonical" href="https://kaiwu5.github.io/Awesome-AI4AI/">
-  <link rel="stylesheet" href="styles.css?v=20261129">
+  <link rel="stylesheet" href="styles.css?v=20261130">
   <meta property="og:type" content="website">
   <meta property="og:title" content="AI4AI Survey: From Long-Horizon Agents to Recursive Self-Improvement">
   <meta property="og:description" content="A survey of AI for AI: 223 papers from 23 authors across 7 institutions, mapping long-horizon agents, benchmarks, harness design, and recursive self-improvement.">
@@ -35,7 +35,7 @@
     "identifier": "https://doi.org/10.20944/preprints202608.2108.v1",
     "license": "https://opensource.org/license/mit",
     "datePublished": "2026-08-14",
-    "dateModified": "2026-11-29",
+    "dateModified": "2026-11-30",
     "creator": [
       {"@type": "Person", "name": "Kai Wu"},
       {"@type": "Person", "name": "Hao Lyu"},
@@ -82,7 +82,6 @@
         <a href="#paper">Survey</a>
       </div>
       <div class="nav-actions">
-        <a class="github-link" href="https://github.com/KaiWU5/Awesome-AI4AI">GitHub</a>
         <button class="contents-button" type="button" aria-haspopup="dialog" aria-controls="contents" hidden>Contents</button>
       </div>
     </nav>
@@ -107,37 +106,22 @@
 
   <main id="top" tabindex="-1">
     <header class="hero">
-      <div class="hero-layout wrap">
-        <div class="hero-copy">
-          <p class="hero-label">A research survey and living catalog</p>
-          <h1>AI for AI</h1>
-          <p class="hero-subtitle">From long-horizon agents to recursive self-improvement</p>
-          <div class="hero-actions">
-            <a class="button button-accent" href="#atlas">Explore the atlas</a>
-            <a class="button button-outline" href="https://www.preprints.org/manuscript/202608.2108/v1">Read the survey</a>
-          </div>
-        </div>
+      <div class="orbit-stage">
+        <canvas id="starfield" aria-hidden="true"></canvas>
+      </div>
 
-        <div class="orbit">
-          <div class="orbit-stage">
-            <canvas id="starfield" aria-hidden="true"></canvas>
-          </div>
-          <div class="orbit-footer">
-            <div class="orbit-legend">
-              <span>Long-horizon agents</span>
-              <span>Recursive self-improvement</span>
-            </div>
-            <div class="orbit-controls" hidden>
-              <button class="motion-toggle" type="button">Pause motion</button>
-              <button class="orbit-reset" type="button">Reset view</button>
-            </div>
-          </div>
+      <div class="hero-copy wrap">
+        <h1>AI for AI</h1>
+        <p class="hero-slogan"><a href="#collections">We’ll keep updating until we reach AGI.</a></p>
+        <div class="hero-actions">
+          <a class="button button-accent" href="https://github.com/KaiWU5/Awesome-AI4AI">GitHub</a>
+          <a class="button button-outline" href="https://www.preprints.org/manuscript/202608.2108/v1">Read the survey</a>
         </div>
       </div>
 
-      <div class="hero-foot wrap">
-        <p>Kai Wu, Hao Lyu, Zhen Luo and 20 co-authors</p>
-        <a href="#collections">Weekly research updates</a>
+      <div class="orbit-controls" hidden>
+        <button class="motion-toggle" type="button">Pause motion</button>
+        <button class="orbit-reset" type="button">Reset view</button>
       </div>
     </header>
 
@@ -294,6 +278,6 @@
     </div>
   </footer>
 
-  <script src="app.js?v=20261129" defer></script>
+  <script src="app.js?v=20261130" defer></script>
 </body>
 </html>

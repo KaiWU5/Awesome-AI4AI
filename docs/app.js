@@ -166,7 +166,20 @@ const reset = document.querySelector('.orbit-reset');
 if (context) {
   const fullTurn = Math.PI * 2;
   const initialAngle = -.27;
-  const colors = ['157, 240, 206', '255, 188, 139'];
+  const colors = ['159, 190, 255', '188, 162, 255', '225, 239, 255'];
+  const halos = colors.map(color => {
+    const sprite = document.createElement('canvas');
+    sprite.width = sprite.height = 48;
+    const brush = sprite.getContext('2d');
+    const gradient = brush.createRadialGradient(24, 24, 0, 24, 24, 24);
+    gradient.addColorStop(0, '#fff');
+    gradient.addColorStop(.1, `rgba(${color}, .94)`);
+    gradient.addColorStop(.27, `rgba(${color}, .42)`);
+    gradient.addColorStop(1, `rgba(${color}, 0)`);
+    brush.fillStyle = gradient;
+    brush.fillRect(0, 0, 48, 48);
+    return sprite;
+  });
   let width = 0;
   let height = 0;
   let angle = initialAngle;
@@ -192,98 +205,71 @@ if (context) {
     };
   }
 
-  const dust = Array.from({ length: 140 }, () => ({
+  const dust = Array.from({ length: 260 }, () => ({
     x: random(),
     y: random(),
-    size: .4 + random() * 1.15,
-    opacity: .12 + random() * .28
+    size: .35 + random() ** 2 * 1.55,
+    opacity: .12 + random() * .39
   }));
-  const particles = Array.from({ length: 1260 }, (_, index) => {
+  const particles = Array.from({ length: 1740 }, () => {
     const t = random() * fullTurn;
-    const spread = (random() + random() + random() - 1.5) * .22;
-    const depth = (random() - .5) * (.09 + Math.abs(Math.sin(t)) * .35);
+    const spread = (random() + random() + random() - 1.5) * .29;
+    const depth = (random() - .5) * (.15 + Math.abs(Math.sin(t)) * .41);
     return {
       ...orbitPoint(t, spread, depth),
       t,
-      color: colors[Number(t >= Math.PI)],
-      size: .5 + random() ** 4 * 2.2,
-      opacity: .19 + random() * .64,
-      glows: index % 7 === 0
+      color: random() < .57 ? 2 : Number(t >= Math.PI),
+      size: .65 + random() ** 3 * 2.25,
+      opacity: .28 + random() * .58,
+      glows: random() < .17
     };
   });
-  const paths = colors.map((_, side) => Array.from({ length: 97 }, (_, index) => (
-    orbitPoint(side * Math.PI + index / 96 * Math.PI)
-  )));
 
   function project(point, scale, cos, sin) {
     const x = point.x * cos + point.z * sin;
     const z = point.z * cos - point.x * sin;
-    const perspective = 1.05 + z * .16;
+    const perspective = 1.04 + z * .2;
     return {
-      x: width / 2 + (x * .97 + point.y * .15) * scale * perspective,
-      y: height / 2 + (point.y * .97 - x * .15) * scale * perspective,
+      x: width / 2 + (x * .91 + point.y * .31) * scale * perspective,
+      y: height * (width < 620 ? .35 : .4) + (point.y * .91 - x * .31) * scale * perspective,
       depth: z
     };
-  }
-
-  function glow(x, y, radius, color, opacity) {
-    const gradient = context.createRadialGradient(x, y, 0, x, y, radius);
-    gradient.addColorStop(0, `rgba(${color}, ${opacity})`);
-    gradient.addColorStop(1, `rgba(${color}, 0)`);
-    context.fillStyle = gradient;
-    context.fillRect(x - radius, y - radius, radius * 2, radius * 2);
   }
 
   function draw() {
     if (!width || !height) return;
     context.clearRect(0, 0, width, height);
 
+    context.fillStyle = 'rgb(193, 208, 238)';
     for (const point of dust) {
-      context.fillStyle = `rgba(186, 214, 204, ${point.opacity})`;
+      context.globalAlpha = point.opacity;
       context.fillRect(point.x * width, point.y * height, point.size, point.size);
     }
 
-    const scale = Math.min(width * .42, height * .77);
-    const cos = Math.cos(angle);
-    const sin = Math.sin(angle);
-    paths.forEach((path, index) => {
-      context.beginPath();
-      path.forEach((point, step) => {
-        const { x, y } = project(point, scale, cos, sin);
-        if (step === 0) context.moveTo(x, y);
-        else context.lineTo(x, y);
-      });
-      context.lineWidth = 1.1;
-      context.strokeStyle = `rgba(${colors[index]}, .44)`;
-      context.stroke();
-    });
-
+    const scale = Math.min(width * .39, height * .61, 630);
+    const rotation = angle + Math.sin(phase * .32) * .48;
+    const cos = Math.cos(rotation);
+    const sin = Math.sin(rotation);
+    const sizeMultiplier = width < 620 ? .74 : 1;
     for (const point of particles) {
       const { x, y, depth } = project(point, scale, cos, sin);
-      const pulse = .8 + .2 * Math.cos(point.t * 3 - phase);
-      const opacity = point.opacity * pulse * (.83 + depth * .16);
-      const size = point.size * (width < 420 ? .83 : 1);
-      if (point.glows) glow(x, y, size * 6, point.color, opacity * .48);
-      context.fillStyle = `rgba(${point.color}, ${opacity})`;
+      const shimmer = .81 + .19 * Math.cos(point.t * 4 - phase);
+      const size = point.size * sizeMultiplier;
+      context.globalAlpha = Math.min(1, point.opacity * shimmer * (.9 + depth * .2) + (point.glows ? .14 : 0));
+      context.fillStyle = `rgb(${colors[point.color]})`;
+      if (point.glows) {
+        const radius = size * 6;
+        context.drawImage(halos[point.color], x - radius, y - radius, radius * 2, radius * 2);
+      }
       context.fillRect(x - size / 2, y - size / 2, size, size);
     }
 
-    [phase, phase + Math.PI].forEach(t => {
-      const position = ((t % fullTurn) + fullTurn) % fullTurn;
-      const color = colors[Number(position >= Math.PI)];
-      const { x, y } = project(orbitPoint(position), scale, cos, sin);
-      glow(x, y, 23, color, .68);
-      context.fillStyle = `rgb(${color})`;
-      context.beginPath();
-      context.arc(x, y, 2.7, 0, fullTurn);
-      context.fill();
-    });
+    context.globalAlpha = 1;
   }
 
   function animate(now) {
     if (!lastFrame || now - lastFrame >= 32) {
       const seconds = lastFrame ? Math.min(now - lastFrame, 68) / 1000 : 0;
-      angle += seconds * .095;
       phase += seconds * .64;
       draw();
       lastFrame = now;
