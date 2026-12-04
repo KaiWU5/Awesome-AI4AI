@@ -1,47 +1,63 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-05",
   "cadence": "Weekly news picks, refreshed every Monday alongside citation rankings.",
   "selection": "The top stories from the trailing 30 days, scored on publisher authority, discussion volume, whether a concrete verifiable result is reported, whether it changes what agent builders do now, whether an artifact was released, and expected durability. Only primary sources are cited, and performance claims remain attributed to their publishers.",
   "items": [
     {
-      "date": "2026-11-27",
+      "date": "2026-12-03",
       "kind": "Paper",
-      "source": "Faro et al. · arXiv",
-      "title": "Bench the Weights: Can AI Agents Debug Neural Networks?",
-      "url": "https://arxiv.org/abs/2611.37936",
-      "why": "The authors test neural-network debugging on 42 public pretrained networks with controlled, reversible weight defects. Given 25 minutes and 50 CPU forward passes per task, GPT-6.2 Astra in Codex recovers 80% of lost performance on average. Most tested configurations recover 10–38% on hidden test splits."
+      "source": "Surina et al. · arXiv",
+      "title": "Waiting for Gödel: Do Self-Improving Agents Improve at Improving?",
+      "url": "https://arxiv.org/abs/2612.06167",
+      "why": "A controlled test across five models and three benchmarks separates an agent’s ability to solve tasks from its ability to improve other agents. Self-modification improved validation performance, but the resulting editors did not consistently make better edits. They used fewer tokens per edit."
     },
     {
-      "date": "2026-11-26",
+      "date": "2026-12-03",
       "kind": "Paper",
-      "source": "Liu et al. · arXiv",
-      "title": "MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
-      "url": "https://arxiv.org/abs/2611.36706",
-      "why": "MemRSI revises the memory harness in response to failures and keeps revisions only when subsequent policy training improves memory utility. The authors report an 8.6-point average judge-score gain over their strongest controlled baseline across three multimodal memory benchmarks, with gains up to 11.3 points in seven unseen settings against the untrained manager."
+      "source": "Pan et al. · arXiv",
+      "title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
+      "url": "https://arxiv.org/abs/2612.05657",
+      "why": "A study of eight models, three coding harnesses and four benchmarks finds substantial cost differences for the same model. With Claude Fable 5 on Terminal-Bench 4.0, Claude Code cost 2.1× as much as Pi, with no statistically detectable success-rate gap. The study attributes much of the overhead to repeatedly sending prompts, tool schemas and context."
     },
     {
-      "date": "2026-11-26",
+      "date": "2026-12-02",
       "kind": "Paper",
-      "source": "Xu et al. · arXiv",
-      "title": "DeltaScience: Benchmarking AI Agents on Real Scientific Problems",
-      "url": "https://arxiv.org/abs/2611.35868",
-      "why": "The authors evaluate 11 versioned model-and-harness setups with five isolated trials on each of 65 private scientific tasks. The leading setup succeeds on 60.0% of tasks at least once in five trials and 49.2% in all five. One controlled harness swap on HY4 improves the score by 11.0 points."
+      "source": "Sun et al. · arXiv",
+      "title": "ReproBoundary: How Reliably Can Coding Agents Reproduce AI Research Papers?",
+      "url": "https://arxiv.org/abs/2612.03381",
+      "why": "ReproBoundary tests 47 AI-paper replication tasks from seven conferences. The benchmark checks execution traces and recomputes metrics with frozen evaluators. Only 23.9% of 423 runs across nine agent configurations met the execution-success criteria."
     },
     {
-      "date": "2026-11-26",
+      "date": "2026-12-01",
       "kind": "Paper",
-      "source": "Chen et al. · arXiv",
-      "title": "A-Train: Agentic End-to-End Optimization for Efficient ML Training",
-      "url": "https://arxiv.org/abs/2611.35680",
-      "why": "A-Train uses a coding agent to specialize the training algorithm and implementation together for a fixed quality target. The authors report 3.77–14.10× speedups over tuned PyTorch references across held-out targets after recipe refitting, and up to 5.59× over systems-only search. Results depend on the workload, reference, and validation coverage."
+      "source": "Chen et al. · Ai2 · arXiv",
+      "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
+      "url": "https://arxiv.org/abs/2612.02821",
+      "why": "Ai2 builds local simulated search environments for long-horizon reinforcement learning and reports a 233-fold reduction in search wait time per rollout. The 4B model leads open deep-research agents on 9 of 10 evaluations in the authors’ comparison. It ships with the training code, data and weights."
     },
     {
-      "date": "2026-11-25",
+      "date": "2026-12-01",
+      "kind": "Model release",
+      "source": "Amazon",
+      "title": "Introducing Amazon Ergo",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "why": "Amazon releases a 1.1T-parameter mixture-of-experts model with 55B active parameters and a 1M-token context. It publishes the weights under the Amazon Ergo Open-Weights License and serves the model on Bedrock. Amazon reports throughput above 400 output tokens per second on Trainium3."
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "Model release",
+      "source": "StepFun",
+      "title": "Introducing Step 5: Bringing Frontier Intelligence into Everyday Work",
+      "url": "https://www.stepfun.com/news/step-5",
+      "why": "StepFun releases the upgraded Step 5 through its API. On Artificial Analysis evaluations, StepFun reports an Intelligence Index increase from 29 to 40 over Step 5 Preview and 53% fewer output tokens per task on a weighted average. On Terminal-Bench 4.1, it reports 44.4% success, up from 33.8% for Preview."
+    },
+    {
+      "date": "2026-11-30",
       "kind": "Paper",
-      "source": "Xia et al. · arXiv",
-      "title": "TransHarness: From Benchmark Overfitting to Transferable Harness Evolution",
-      "url": "https://arxiv.org/abs/2611.33757",
-      "why": "The authors evolve reusable harness policies from 300 out-of-test-distribution trajectories and transfer them across tasks. With GPT-6 Astra, they report 76.4% on DeepSWE v1.1 and 95.5% on Terminal-Bench 2.1, gains of 2.4 and 5.6 points over strong baselines; mature harnesses still win on some settings."
+      "source": "Šuppa et al. · arXiv",
+      "title": "The Placebo Improvement: Stress-Testing False Claims by Autonomous Research Agents",
+      "url": "https://arxiv.org/abs/2612.02507",
+      "why": "The authors test whether research agents credit a no-op patch for genuine differences caused by seed selection. At a 2.5-point apparent improvement, all nine matched model configurations made more false claims under a mandatory binary verdict than under a reporting protocol that allowed abstention."
     },
     {
       "date": "2026-11-23",
@@ -49,7 +65,7 @@
       "source": "Z.ai",
       "title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
       "url": "https://z.ai/blog/glm-5.4?lang=en",
-      "why": "Z.ai introduces a 750B flagship that loops 28 shared layers twice, with per-token update gates and reused attention caches. Its controlled 30B ablation reports gains with about 10% extra training compute and 10–14% fewer output tokens. Chat and coding products launch first; API access and open weights remain planned."
+      "why": "Z.ai introduces a 750B flagship that loops 28 shared layers twice, with per-token update gates and reused attention caches. Its controlled 30B ablation reports gains with about 10% extra training compute and 10–14% fewer output tokens. Z.ai now lists API and Coding Plan access, and Mistral Cloud added hosting on December 2."
     },
     {
       "date": "2026-11-18",
@@ -66,22 +82,6 @@
       "title": "Introducing GPT-6.2 Astra and Sol",
       "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
       "why": "OpenAI releases its new frontier and efficient models in ChatGPT Work, Codex and the API. It reports Astra gains of 5.2 points on Agents’ Last Exam and 9 points on Terminal-Bench-Science versus GPT-6 Astra, at less than one third of the benchmark task cost."
-    },
-    {
-      "date": "2026-11-16",
-      "kind": "Model release",
-      "source": "Alibaba / Qwen",
-      "title": "Qwen4-Max: Your new teammate has arrived",
-      "url": "https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max",
-      "why": "Alibaba releases its 2.4T-parameter multimodal flagship with a 1M-token context window. On its proprietary Work360 benchmark, Alibaba reports 35% fewer tokens and about 60% lower cost per task than Qwen3.8-Max at High effort."
-    },
-    {
-      "date": "2026-11-09",
-      "kind": "Model release",
-      "source": "Anthropic",
-      "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2",
-      "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
-      "why": "Anthropic reports 49.1% on FrontierCode 2.0 and 74.6% on Terminal-Bench-Science for Fable 5.2, plus a 30-hour formalization of Fermat’s Last Theorem. Fable is broadly available with cyber/bio safeguards; Mythos, the same underlying model with different safeguards, requires verified access."
     }
   ]
 }
