@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "cadence": "Weekly news picks, refreshed every Monday alongside citation rankings.",
   "selection": "The top stories from the trailing 30 days, scored on publisher authority, discussion volume, whether a concrete verifiable result is reported, whether it changes what agent builders do now, whether an artifact was released, and expected durability. Only primary sources are cited, and performance claims remain attributed to their publishers.",
   "items": [
+    {
+      "date": "2026-12-04",
+      "kind": "Model release",
+      "source": "MiniMax",
+      "title": "MiniMax M4: The Intelligence Frontier Under Compute Constraints",
+      "url": "https://www.minimax.io/blog/m4",
+      "why": "MiniMax releases M4, a 2.74T-parameter natively multimodal MoE with 66B active parameters and a 1M-token context, pairing MSA2 sparse attention with MFlashKV SSD offloading and stating weights will follow safety evaluations. MiniMax reports that early M4 versions consumed roughly 15% of post-training R&D compute for recursive self-improvement and scored 38.2 on Posttrain Bench v1.2."
+    },
     {
       "date": "2026-12-03",
       "kind": "Paper",
@@ -21,6 +29,14 @@
     },
     {
       "date": "2026-12-02",
+      "kind": "Research release",
+      "source": "BAIR · UC Berkeley",
+      "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+      "url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+      "why": "BAIR publicly releases 48 paper-derived computer science R&D tasks across 13 domains with evaluators and trajectories, requiring agents to beat the authors’ deleted code on every held-out metric and workload. Across 20 evaluated models, the authors report Claude Opus 5.5 leading at 28 of 48 tasks passed (58%), with 16 tasks unsolved."
+    },
+    {
+      "date": "2026-12-02",
       "kind": "Paper",
       "source": "Sun et al. · arXiv",
       "title": "ReproBoundary: How Reliably Can Coding Agents Reproduce AI Research Papers?",
@@ -30,10 +46,10 @@
     {
       "date": "2026-12-01",
       "kind": "Paper",
-      "source": "Chen et al. · Ai2 · arXiv",
-      "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
-      "url": "https://arxiv.org/abs/2612.02821",
-      "why": "Ai2 builds local simulated search environments for long-horizon reinforcement learning and reports a 233-fold reduction in search wait time per rollout. The 4B model leads open deep-research agents on 9 of 10 evaluations in the authors’ comparison. It ships with the training code, data and weights."
+      "source": "Zeng et al. · arXiv",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "url": "https://arxiv.org/abs/2612.02442",
+      "why": "The authors introduce a minimal general-purpose harness providing a shell, self-managed memory and a meter, and report outperforming Codex, Claude Code and Gemini CLI across all 11 frontier settings by 5.1 points on average at 49% lower cost. With lower-tier models, first-party preset harnesses still win."
     },
     {
       "date": "2026-12-01",
@@ -42,22 +58,6 @@
       "title": "Introducing Amazon Ergo",
       "url": "https://www.aboutamazon.com/amazon-ergo",
       "why": "Amazon releases a 1.1T-parameter mixture-of-experts model with 55B active parameters and a 1M-token context. It publishes the weights under the Amazon Ergo Open-Weights License and serves the model on Bedrock. Amazon reports throughput above 400 output tokens per second on Trainium3."
-    },
-    {
-      "date": "2026-12-01",
-      "kind": "Model release",
-      "source": "StepFun",
-      "title": "Introducing Step 5: Bringing Frontier Intelligence into Everyday Work",
-      "url": "https://www.stepfun.com/news/step-5",
-      "why": "StepFun releases the upgraded Step 5 through its API. On Artificial Analysis evaluations, StepFun reports an Intelligence Index increase from 29 to 40 over Step 5 Preview and 53% fewer output tokens per task on a weighted average. On Terminal-Bench 4.1, it reports 44.4% success, up from 33.8% for Preview."
-    },
-    {
-      "date": "2026-11-30",
-      "kind": "Paper",
-      "source": "Šuppa et al. · arXiv",
-      "title": "The Placebo Improvement: Stress-Testing False Claims by Autonomous Research Agents",
-      "url": "https://arxiv.org/abs/2612.02507",
-      "why": "The authors test whether research agents credit a no-op patch for genuine differences caused by seed selection. At a 2.5-point apparent improvement, all nine matched model configurations made more false claims under a mandatory binary verdict than under a reporting protocol that allowed abstention."
     },
     {
       "date": "2026-11-23",
