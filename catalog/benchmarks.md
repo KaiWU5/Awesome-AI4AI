@@ -2,7 +2,7 @@
 
 [← All collections](README.md) · [News and rankings](../README.md)
 
-**1285 papers** · Complete collection, newest first. Cross-collection papers appear once in each assigned collection.
+**1286 papers** · Complete collection, newest first. Cross-collection papers appear once in each assigned collection.
 
 | Paper | Date | Citations | Code |
 |:--|:--:|:--:|:--:|
@@ -63,6 +63,7 @@
 | [**Does Multi-Agent Debate Beat Sampling? Correction, Dependence and Measurement Error**](https://arxiv.org/abs/2612.04570) | 2026-12 | 0 | — |
 | [**LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems**](https://arxiv.org/abs/2612.03355) | 2026-12 | 0 | — |
 | [**Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research**](https://arxiv.org/abs/2612.03329) | 2026-12 | 0 | — |
+| [**Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?**](https://arxiv.org/abs/2612.04093) | 2026-12 | — | [GitHub](https://github.com/HeartyHaven/Bench-DoReMi) · ★ 3 |
 | [**Layer duplication and redundancy in Bielik models on Polish benchmarks: 4.5B, 7B and 11B**](https://arxiv.org/abs/2612.02900) | 2026-12 | 0 | — |
 | [**Teacher Replay: Effective and Verifiable Auditing of Prompt Use in Distilled Language Models**](https://arxiv.org/abs/2612.02822) | 2026-12 | 0 | [GitHub](https://github.com/ZhongliangGuo/TeacherReplay) · ★ 0 |
 | [**Beyond Binary Benchmarks: Telemetry-Grounded Evaluation of On-Device Computer-Using Agents**](https://arxiv.org/abs/2612.02758) | 2026-12 | 0 | — |
