@@ -50764,5 +50764,22 @@
   ],
   "first_public_date": "2026-12-04",
   "github_stars": 1081
+ },
+ "gao2026benchdoremicanllms": {
+  "title": "Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?",
+  "venue": "arXiv",
+  "date": "2026-12",
+  "arxiv_id": "2612.04093",
+  "url": "https://arxiv.org/abs/2612.04093",
+  "citations": null,
+  "code": "https://github.com/HeartyHaven/Bench-DoReMi",
+  "sections": [
+   "evidence/benchmarks"
+  ],
+  "collections": [
+   "benchmarks"
+  ],
+  "first_public_date": "2026-12-02",
+  "github_stars": 3
  }
 }
