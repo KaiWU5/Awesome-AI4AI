@@ -17,7 +17,7 @@
   Top AI-for-AI papers, releases, and blogs — curated every week. <strong>Stay tuned 🔥</strong>
 </p>
 
-<p><strong>Living catalog: 2998 papers</strong> · 1285 benchmarks · 1745 harness studies · 825 model studies<br><sub>Collections overlap. The original survey covers 223 papers.</sub></p>
+<p><strong>Living catalog: 2999 papers</strong> · 1286 benchmarks · 1745 harness studies · 825 model studies<br><sub>Collections overlap. The original survey covers 223 papers.</sub></p>
 
 <p>
   <a href="assets/AI4AI-Survey.pdf"><img src="https://img.shields.io/badge/-Paper_(nice_layout)-B31B1B.svg?style=flat-square" alt="Paper, nice layout"></a>
@@ -217,9 +217,9 @@
   <img src="assets/benchmarks.png" width="92%" alt="Figure 3 from the companion survey: What Is AI4AI? A Taxonomy">
 </p>
 
-> **1285 papers** · Survey-curated collection, newest first. Cross-collection papers may appear in more than one section.
+> **1286 papers** · Survey-curated collection, newest first. Cross-collection papers may appear in more than one section.
 
-**[Browse all 1285 papers →](catalog/benchmarks.md)** · Latest 20 shown below.
+**[Browse all 1286 papers →](catalog/benchmarks.md)** · Latest 20 shown below.
 
 | Paper | Date | Citations | Code |
 |:--|:--:|:--:|:--:|
