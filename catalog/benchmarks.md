@@ -2,7 +2,7 @@
 
 [← All collections](README.md) · [News and rankings](../README.md)
 
-**1300 papers** · Complete collection, newest first. Cross-collection papers appear once in each assigned collection.
+**1301 papers** · Complete collection, newest first. Cross-collection papers appear once in each assigned collection.
 
 | Paper | Date | Citations | Code |
 |:--|:--:|:--:|:--:|
@@ -1149,6 +1149,7 @@
 | [**Skip the Compressor: Coding Agents Fix More Issues When They Pick Whole Files**](https://arxiv.org/abs/2610.21073) | 2026-10 | 0 | — |
 | [**MedToolFault and MedGuard: evaluating and improving clinical agent reliability**](https://arxiv.org/abs/2611.09942) | 2026-10 | 1 | — |
 | [**Consistency Is Not Correction: Separating Confidence, Abstention, and Recovery in LLM Agents**](https://arxiv.org/abs/2611.21651) | 2026-10 | 0 | — |
+| [**SciΠvot: Benchmarking Principal-Investigator Judgment at Pivotal Moments of Scientific AutoResearch Agents**](https://arxiv.org/abs/2610.21082) | 2026-10 | 3 | [GitHub](https://github.com/AutoResearch-Factory/SciPIvot) · ★ 17 |
 | [**Doc2Harness: Benchmarking LLMs on Long-Horizon Harness Engineering of Coding Agents**](https://arxiv.org/abs/2610.20344) | 2026-10 | 2 | — |
 | [**Can an LLM dream? Testing the overfitted brain hypothesis on an agent with text memory**](https://arxiv.org/abs/2611.21648) | 2026-10 | 0 | [GitHub](https://github.com/EricJujianZou/llm-dream) · ★ 1 |
 | [**Agents Cannot Hand Over What They Have Not Yet Understood**](https://arxiv.org/abs/2611.18642) | 2026-10 | 0 | — |

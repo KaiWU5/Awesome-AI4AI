@@ -17,7 +17,7 @@
   Top AI-for-AI papers, open-source harnesses, and weekly news — curated for builders and researchers. <strong>Stay tuned 🔥</strong>
 </p>
 
-<p><strong>Living catalog: 3046 papers</strong> · 1300 benchmarks · 1779 harness studies · 831 model studies<br><sub>Collections overlap. The original survey covers 223 papers.</sub></p>
+<p><strong>Living catalog: 3048 papers</strong> · 1301 benchmarks · 1780 harness studies · 831 model studies<br><sub>Collections overlap. The original survey covers 223 papers.</sub></p>
 
 <p>
   <a href="assets/AI4AI-Survey.pdf"><img src="https://img.shields.io/badge/-Paper_(nice_layout)-B31B1B.svg?style=flat-square" alt="Paper, nice layout"></a>
@@ -284,9 +284,9 @@
   <img src="assets/benchmarks.png" width="92%" alt="Figure 3 from the companion survey: What Is AI4AI? A Taxonomy">
 </p>
 
-> **1300 papers** · Complete collection is newest first under [`catalog/benchmarks.md`](catalog/benchmarks.md). The homepage preview below ranks by citations and GitHub adoption so builders see high-signal work first.
+> **1301 papers** · Complete collection is newest first under [`catalog/benchmarks.md`](catalog/benchmarks.md). The homepage preview below ranks by citations and GitHub adoption so builders see high-signal work first.
 
-**[Browse all 1300 papers →](catalog/benchmarks.md)** · Top 12 high-signal papers shown below.
+**[Browse all 1301 papers →](catalog/benchmarks.md)** · Top 12 high-signal papers shown below.
 
 | Paper | Date | Citations | Code |
 |:--|:--:|:--:|:--:|
@@ -309,9 +309,9 @@
   <img src="assets/harness-design.png" width="92%" alt="Evidence chain for reliable harness interventions">
 </p>
 
-> **1779 papers** · Complete collection is newest first under [`catalog/harness-design.md`](catalog/harness-design.md). The homepage preview below ranks by citations and GitHub adoption so builders see high-signal work first.
+> **1780 papers** · Complete collection is newest first under [`catalog/harness-design.md`](catalog/harness-design.md). The homepage preview below ranks by citations and GitHub adoption so builders see high-signal work first.
 
-**[Browse all 1779 papers →](catalog/harness-design.md)** · Top 12 high-signal papers shown below.
+**[Browse all 1780 papers →](catalog/harness-design.md)** · Top 12 high-signal papers shown below.
 
 | Paper | Date | Citations | Code |
 |:--|:--:|:--:|:--:|

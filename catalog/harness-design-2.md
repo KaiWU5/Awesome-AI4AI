@@ -2,7 +2,7 @@
 
 [← All collections](README.md) · [News and rankings](../README.md) · [← Previous page](harness-design.md) · Page 2 of 2
 
-**1779 papers** · Complete collection, newest first. Cross-collection papers appear once in each assigned collection.
+**1780 papers** · Complete collection, newest first. Cross-collection papers appear once in each assigned collection.
 
 | Paper | Date | Citations | Code |
 |:--|:--:|:--:|:--:|
@@ -256,6 +256,7 @@
 | [**Keeping the Agent Out of the Hot Loop: Self-Healing DFT Workflows Across HPC Centers**](https://arxiv.org/abs/2611.34958) | 2026-08 | — | — |
 | [**Context as an Environment: Programmatic Context Management for Long-Horizon Agents**](https://arxiv.org/abs/2608.21690) | 2026-08 | 9 | — |
 | [**Agent Lightning v1.0: Towards Harnessed Agentic RL**](https://arxiv.org/abs/2608.17528) | 2026-08 | 19 | — |
+| [**AutoSR: Automatic Symbolic Regression by Searching Research States**](https://arxiv.org/abs/2608.16876) | 2026-08 | 1 | [GitHub](https://github.com/AutoResearch-Factory/AutoSR) · ★ 5 |
 | [**AI Research Preference Models**](https://arxiv.org/abs/2608.13940) | 2026-08 | 18 | — |
 | [**Self-Evolving Embodied Agents via Skill-Harness Evolution**](https://arxiv.org/abs/2608.11350) | 2026-08 | 53 | — |
 | [**Read, Route, Patch: Robust Test-Time Evolution for LLM Agents**](https://arxiv.org/abs/2611.18585) | 2026-08 | 0 | — |
