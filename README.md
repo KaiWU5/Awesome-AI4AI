@@ -46,7 +46,7 @@
 </td>
 <td width="33%" align="center">
   <strong>🧭 Survey-grounded map</strong><br>
-  <sub>From long-horizon agents to recursive self-improvement, with a 35-system evidence audit.</sub>
+  <sub>From long-horizon agents to recursive self-improvement across Benchmarks, Harness Design, and Model Design.</sub>
 </td>
 </tr>
 </table>
@@ -60,13 +60,13 @@
 1. **[Read the companion survey →](https://www.preprints.org/manuscript/202608.2108/v1)** — definitions, reliable horizons, and open problems.
 2. **[Scan this week's news →](#weekly-news)** — source-verified papers and flagship releases from the trailing 30 days.
 3. **[Use the live rankings →](#-live-rankings)** — citation velocity, most-cited papers by year, and most-starred / rising open-source projects.
-4. **[Check the evidence audit →](EVIDENCE.md)** — 35 systems scored for stage ownership and improvement evidence.
-5. **[Browse a collection →](#-benchmarks)** — Benchmarks, Harness Design, and Model Design, with high-signal previews on this page and complete newest-first lists under [`catalog/`](catalog/README.md).
+4. **[Read featured engineering blogs →](#featured-blogs)** — primary-source field reports on harnesses, sandboxes, and long-running agents.
+5. **[Browse the collections →](#-benchmarks)** — Benchmarks, Harness Design, and Model Design, with high-signal previews on this page and complete newest-first lists under [`catalog/`](catalog/README.md).
 
 ## What's New
 
 - 📚 **2026-12-11 — 48 papers added.** Expanded Benchmarks, Harness Design, and Model Design with verified new and previously missed papers; rebuilt the full catalog and both ranking families.
-- 🧭 **2026-12-11 — Homepage rebuilt for builders.** Added Start Here, featured engineering blogs, most-starred and rising open-source rankings, high-signal collection previews, and a front-door link to the evidence audit.
+- 🧭 **2026-12-11 — Homepage rebuilt for builders.** Added Start Here, featured engineering blogs, most-starred and rising open-source rankings, and high-signal collection previews.
 - 🚀 **2026-12-11 — Latest weekly edition published.** Read the source-verified news digest below.
 - 🤝 **2026-10-26 — Community contributions integrated.** Added ReCreate, Meta-Team, Agon, EvoRepair, and Harness Engineering for Language Agents to Harness Design, and PerspectiveGap to Benchmarks. Related Lists now links to three complementary community resources.
 - 📄 **2026-08-30 — [Companion survey now online.](https://www.preprints.org/manuscript/202608.2108/v1)** Read *AI4AI Survey: From Long-Horizon Agents to Recursive Self-Improvement—Definitions, Reliable Horizons, and Open Problems*.
@@ -86,7 +86,7 @@
 - [🧪 Benchmarks](#-benchmarks)
 - [🛠️ Harness Design](#-harness-design)
 - [🧠 Model Design](#-model-design)
-- [🔬 Evidence Audit](#-evidence-audit)
+- [🔬 Evidence Audit (Companion Survey Appendix)](#-evidence-audit-companion-survey-appendix)
 - [📚 How We Curate](#-how-we-curate)
 - [🔗 Related Lists](#-related-lists)
 - [📄 Citation](#-citation)
@@ -353,13 +353,13 @@
 | [**Kimi K3: Open Frontier Intelligence**](https://arxiv.org/abs/2607.24653) | 2026-07 | 659 | [GitHub](https://github.com/MoonshotAI/Kimi-K3) · ★ 9,178 |
 | [**Plan-and-Act: Improving Planning of Agents for Long-Horizon Tasks**](https://arxiv.org/abs/2503.09572)<br><sub>International Conference on Machine Learning</sub> | 2025-03 | 321 | [GitHub](https://github.com/SqueezeAILab/plan-and-act) · ★ 47 |
 
-## 🔬 Evidence Audit
+## 🔬 Evidence Audit (Companion Survey Appendix)
 
-> **35 systems** · stage ownership · improvement evidence (G/R/H/T) · frozen sample from the companion survey.
+> **Frozen survey baseline (`2026-08-04`)** · **35 audited systems** · `0/35` Goal system-owned · `0/35` Feedback system-owned · `1/35` budget-matched human comparison.
 
-The evidence audit is not a popularity ranking. It records what each system owns (goal, plan, execute, feedback, repair) and what kind of improvement evidence the primary source actually reports.
+This frozen appendix accompanies the published survey ([Preprints.org](https://www.preprints.org/manuscript/202608.2108/v1)) and is intentionally kept static for reproducibility rather than updated weekly. It records primary-source stage ownership (goal, plan, execute, feedback, repair), G/R/H/T evidence coordinates, and per-system verification rationales.
 
-**[Read the full audit →](EVIDENCE.md)** · CSV export in [`data/closure_audit.csv`](data/closure_audit.csv)
+**[Read the frozen 35-system audit →](EVIDENCE.md)** · CSV export in [`data/closure_audit.csv`](data/closure_audit.csv) · JSON source in [`data/closure_audit.json`](data/closure_audit.json)
 
 ## 📚 How We Curate
 

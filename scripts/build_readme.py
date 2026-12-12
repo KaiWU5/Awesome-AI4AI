@@ -619,7 +619,7 @@ toc = [
     "- [🧪 Benchmarks](#-benchmarks)",
     "- [🛠️ Harness Design](#-harness-design)",
     "- [🧠 Model Design](#-model-design)",
-    "- [🔬 Evidence Audit](#-evidence-audit)",
+    "- [🔬 Evidence Audit (Companion Survey Appendix)](#-evidence-audit-companion-survey-appendix)",
     "- [📚 How We Curate](#-how-we-curate)",
     "- [🔗 Related Lists](#-related-lists)",
     "- [📄 Citation](#-citation)",

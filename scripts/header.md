@@ -46,7 +46,7 @@
 </td>
 <td width="33%" align="center">
   <strong>🧭 Survey-grounded map</strong><br>
-  <sub>From long-horizon agents to recursive self-improvement, with a 35-system evidence audit.</sub>
+  <sub>From long-horizon agents to recursive self-improvement across Benchmarks, Harness Design, and Model Design.</sub>
 </td>
 </tr>
 </table>
@@ -60,13 +60,13 @@
 1. **[Read the companion survey →](https://www.preprints.org/manuscript/202608.2108/v1)** — definitions, reliable horizons, and open problems.
 2. **[Scan this week's news →](#weekly-news)** — source-verified papers and flagship releases from the trailing 30 days.
 3. **[Use the live rankings →](#-live-rankings)** — citation velocity, most-cited papers by year, and most-starred / rising open-source projects.
-4. **[Check the evidence audit →](EVIDENCE.md)** — 35 systems scored for stage ownership and improvement evidence.
-5. **[Browse a collection →](#-benchmarks)** — Benchmarks, Harness Design, and Model Design, with high-signal previews on this page and complete newest-first lists under [`catalog/`](catalog/README.md).
+4. **[Read featured engineering blogs →](#featured-blogs)** — primary-source field reports on harnesses, sandboxes, and long-running agents.
+5. **[Browse the collections →](#-benchmarks)** — Benchmarks, Harness Design, and Model Design, with high-signal previews on this page and complete newest-first lists under [`catalog/`](catalog/README.md).
 
 ## What's New
 
 <!--RESEARCHUPDATE-->
-- 🧭 **2026-12-11 — Homepage rebuilt for builders.** Added Start Here, featured engineering blogs, most-starred and rising open-source rankings, high-signal collection previews, and a front-door link to the evidence audit.
+- 🧭 **2026-12-11 — Homepage rebuilt for builders.** Added Start Here, featured engineering blogs, most-starred and rising open-source rankings, and high-signal collection previews.
 - 🚀 **<!--LASTUPDATED--> — Latest weekly edition published.** Read the source-verified news digest below.
 - 🤝 **2026-10-26 — Community contributions integrated.** Added ReCreate, Meta-Team, Agon, EvoRepair, and Harness Engineering for Language Agents to Harness Design, and PerspectiveGap to Benchmarks. Related Lists now links to three complementary community resources.
 - 📄 **2026-08-30 — [Companion survey now online.](https://www.preprints.org/manuscript/202608.2108/v1)** Read *AI4AI Survey: From Long-Horizon Agents to Recursive Self-Improvement—Definitions, Reliable Horizons, and Open Problems*.

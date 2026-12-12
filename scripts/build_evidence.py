@@ -84,8 +84,8 @@ def evidence(value):
 lines = [
     "# 🔬 AI4AI Stage-Ownership & Improvement-Evidence Audit",
     "",
-    "> Companion evidence artifact for *AI4AI Survey: From Long-Horizon Agents to Recursive Self-Improvement—Definitions, Reliable Horizons, and Open Problems*. "
-    "This is an evidence-weighted 35-system sample, **not** a prevalence estimate.",
+    "> **Frozen companion-survey appendix** for *AI4AI Survey: From Long-Horizon Agents to Recursive Self-Improvement—Definitions, Reliable Horizons, and Open Problems*. "
+    "This is an evidence-weighted 35-system sample frozen for reproducibility, **not** a prevalence estimate or a weekly rolling feed.",
     "",
     f"**Frozen:** {data['metadata']['frozen_on']} · "
     f"**Last verified:** {data['metadata']['last_verified']} · "
@@ -104,6 +104,54 @@ lines = [
         f"**{summary['evidence_counts']['H'].get('y', 0)}** |"
     ),
     "",
+    "## Distribution Summary",
+    "",
+    "### Stage ownership across the 35 audited systems",
+    "",
+    "| Stage | Human (Hum) | Mixed (Mix) | System (Sys) |",
+    "|:--|:--:|:--:|:--:|",
+]
+
+for stage in stages:
+    counts = summary["stage_counts"][stage]
+    lines.append(
+        f"| **{stage.capitalize()}** | {counts.get('human', 0)} | "
+        f"{counts.get('mixed', 0)} | {counts.get('system', 0)} |"
+    )
+
+evidence_labels = {
+    "G": "G — Measured gain vs. fixed predecessor/control",
+    "R": "R — Retained/compounded gain or capability preservation",
+    "H": "H — Budget-matched human comparison",
+    "T": "T — Controlled held-out transfer beyond optimized target",
+}
+
+lines += [
+    "",
+    "### Improvement evidence coordinates (G / R / H / T)",
+    "",
+    "| Coordinate | Demonstrated (✅) | Tested, not demonstrated (❌) | Not reported / tested (—) |",
+    "|:--|:--:|:--:|:--:|",
+]
+for coord in coordinates:
+    counts = summary["evidence_counts"][coord]
+    lines.append(
+        f"| {evidence_labels[coord]} | **{counts.get('y', 0)}** | "
+        f"{counts.get('n', 0)} | {counts.get('nr', 0)} |"
+    )
+
+lines += [
+    "",
+    "### Audited target layers",
+    "",
+    "| Editable layer | Systems |",
+    "|:--|:--:|",
+]
+for target, count in sorted(summary["target_counts"].items(), key=lambda item: (-item[1], item[0])):
+    lines.append(f"| {safe(target)} | {count} |")
+
+lines += [
+    "",
     "## Coding legend",
     "",
     "- **Ownership:** Hum = human/design-time artifact, Mix = mixed, Sys = system.",
@@ -115,7 +163,7 @@ lines = [
     "",
     "The full operational rules are stored in "
     "[`data/closure_audit.json`](data/closure_audit.json). "
-    "Every row includes a primary-source locator, rationale, source tier, and confidence.",
+    "Every row below has a primary-source locator, rationale, source tier, and confidence.",
     "",
     "## Full audit",
     "",
@@ -135,6 +183,29 @@ for record in records:
     lines.append("| " + " | ".join(row) + " |")
 
 lines += [
+    "",
+    "## Primary-source verification notes",
+    "",
+    "<details markdown=\"1\">",
+    f"<summary><b>Expand per-system locators and coding rationales ({len(records)} systems)</b></summary>",
+    "",
+]
+for record in records:
+    ver = record["verification"]
+    ev_str = " · ".join(
+        f"{c}={evidence(record['evidence_profile'][c])}" for c in coordinates
+    )
+    lines.append(
+        f"- **#{record['record_id']} [{safe(record['name'])}]({record['source_url']})** "
+        f"({record['year']}, `{safe(record['target_layer'])}`, {ev_str}, "
+        f"*{safe(ver['source_tier'])}*, confidence: `{safe(ver['confidence'])}`)"
+    )
+    lines.append(f"  - **Locator:** {safe(ver['source_locator'])}")
+    lines.append(f"  - **Rationale:** {safe(ver['rationale'])}")
+
+lines += [
+    "",
+    "</details>",
     "",
     "## Rebuild",
     "",

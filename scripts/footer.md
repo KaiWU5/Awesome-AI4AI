@@ -1,10 +1,10 @@
-## 🔬 Evidence Audit
+## 🔬 Evidence Audit (Companion Survey Appendix)
 
-> **35 systems** · stage ownership · improvement evidence (G/R/H/T) · frozen sample from the companion survey.
+> **Frozen survey baseline (`2026-08-04`)** · **35 audited systems** · `0/35` Goal system-owned · `0/35` Feedback system-owned · `1/35` budget-matched human comparison.
 
-The evidence audit is not a popularity ranking. It records what each system owns (goal, plan, execute, feedback, repair) and what kind of improvement evidence the primary source actually reports.
+This frozen appendix accompanies the published survey ([Preprints.org](https://www.preprints.org/manuscript/202608.2108/v1)) and is intentionally kept static for reproducibility rather than updated weekly. It records primary-source stage ownership (goal, plan, execute, feedback, repair), G/R/H/T evidence coordinates, and per-system verification rationales.
 
-**[Read the full audit →](EVIDENCE.md)** · CSV export in [`data/closure_audit.csv`](data/closure_audit.csv)
+**[Read the frozen 35-system audit →](EVIDENCE.md)** · CSV export in [`data/closure_audit.csv`](data/closure_audit.csv) · JSON source in [`data/closure_audit.json`](data/closure_audit.json)
 
 ## 📚 How We Curate
 
