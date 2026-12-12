@@ -2,8 +2,8 @@
 
 [← Repository overview, news and rankings](../README.md)
 
-**2998 public papers**. Collections overlap; each full list is newest first. The repository overview previews the latest 20 papers per collection.
+**3046 public papers**. Collections overlap; each full list is newest first. The repository overview previews 12 high-signal papers per collection (citations and adoption first).
 
-- [🧪 Benchmarks · 1285 papers](benchmarks.md)
-- [🛠️ Harness Design · 1745 papers](harness-design.md)
-- [🧠 Model Design · 825 papers](model-design.md)
+- [🧪 Benchmarks · 1300 papers](benchmarks.md)
+- [🛠️ Harness Design · 1779 papers](harness-design.md)
+- [🧠 Model Design · 831 papers](model-design.md)

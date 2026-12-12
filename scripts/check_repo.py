@@ -82,6 +82,9 @@ PUBLIC_AUTOMATION_EMAILS = {
 failures = []
 
 
+COLLECTION_PREVIEW_LIMIT = 12
+
+
 def paper_sort_date(paper):
     if paper.get("first_public_date"):
         return paper["first_public_date"]
@@ -92,6 +95,31 @@ def paper_sort_date(paper):
         venue = str(paper["venue"]).split(" ", 1)[0]
         return f"{value}-{VENUE_MONTH.get(venue, '06')}"
     return "0000-00"
+
+
+def preview_sort_key(paper):
+    citations = paper.get("citations") or 0
+    stars = paper.get("github_stars") or 0
+    has_signal = citations > 0 or stars >= 100
+    return (
+        has_signal,
+        citations,
+        stars,
+        paper_sort_date(paper),
+        paper["title"],
+    )
+
+
+def collection_preview(papers, limit=COLLECTION_PREVIEW_LIMIT):
+    return sorted(papers, key=preview_sort_key, reverse=True)[:limit]
+
+
+def collection_section_end(readme, start):
+    for heading in ("## 🔬 Evidence Audit", "## 📚 How We Curate"):
+        index = readme.find(heading, start)
+        if index != -1:
+            return index
+    raise ValueError("README is missing Evidence Audit / How We Curate")
 
 
 ignored_parts = {".git", ".venv", "__pycache__", ".pytest_cache"}
@@ -361,7 +389,7 @@ for index, (collection, heading) in enumerate(COLLECTION_HEADINGS):
     end = (
         readme.index(COLLECTION_HEADINGS[index + 1][1], start)
         if index + 1 < len(COLLECTION_HEADINGS)
-        else readme.index("## 📚 How We Curate", start)
+        else collection_section_end(readme, start)
     )
     section = readme[start:end]
     if "| Paper | Date | Citations | Code |" not in section:
@@ -398,10 +426,13 @@ for index, (collection, heading) in enumerate(COLLECTION_HEADINGS):
     full_text = "\n".join(pages)
     if f"](catalog/{collection}.md)" not in section:
         failures.append(f"README does not link to the full {collection} page")
-    expected_preview = sorted(mapped, key=paper_sort_date, reverse=True)[:20]
+    expected_preview = collection_preview(mapped)
     rendered_preview = re.findall(r"\[\*\*.*?\*\*\]\(([^)]+)\)", section)
     if rendered_preview != [paper["url"] for paper in expected_preview]:
-        failures.append(f"README {collection} preview must show the latest 20 papers")
+        failures.append(
+            f"README {collection} preview must show the top "
+            f"{COLLECTION_PREVIEW_LIMIT} high-signal papers"
+        )
     rendered_full = re.findall(r"\[\*\*.*?\*\*\]\(([^)]+)\)", full_text)
     if len(rendered_full) != len(mapped):
         failures.append(f"full {collection} page has extra or missing paper rows")

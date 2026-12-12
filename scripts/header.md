@@ -14,7 +14,7 @@
 <sub>Definitions, Reliable Horizons, and Open Problems · 23 authors · 7 institutions</sub></p>
 
 <p>
-  Top AI-for-AI papers, releases, and blogs — curated every week. <strong>Stay tuned 🔥</strong>
+  Top AI-for-AI papers, open-source harnesses, and weekly news — curated for builders and researchers. <strong>Stay tuned 🔥</strong>
 </p>
 
 <!--CATALOGSTATUS-->
@@ -37,16 +37,16 @@
 <table>
 <tr>
 <td width="33%" align="center">
-  <strong>🔄 Refreshed rankings</strong><br>
-  <sub>Citations, GitHub stars, and rankings refresh with maintainer updates.</sub>
+  <strong>🔄 Live rankings</strong><br>
+  <sub>Citations, GitHub stars, and rising open-source projects refresh with maintainer updates.</sub>
 </td>
 <td width="33%" align="center">
-  <strong>🗞️ Weekly update</strong><br>
-  <sub>New papers added to the catalog, plus source-verified papers and releases selected every week.</sub>
+  <strong>🗞️ Weekly briefing</strong><br>
+  <sub>Source-verified papers and flagship releases, plus new catalog entries every week.</sub>
 </td>
 <td width="33%" align="center">
   <strong>🧭 Survey-grounded map</strong><br>
-  <sub>From long-horizon agents to recursive self-improvement.</sub>
+  <sub>From long-horizon agents to recursive self-improvement, with a 35-system evidence audit.</sub>
 </td>
 </tr>
 </table>
@@ -55,9 +55,18 @@
   <strong>Star ⭐ to save the map · Watch 👀 for weekly updates · Share 🔁 with your lab</strong>
 </p>
 
+## 🚀 Start Here
+
+1. **[Read the companion survey →](https://www.preprints.org/manuscript/202608.2108/v1)** — definitions, reliable horizons, and open problems.
+2. **[Scan this week's news →](#weekly-news)** — source-verified papers and flagship releases from the trailing 30 days.
+3. **[Use the live rankings →](#-live-rankings)** — citation velocity, most-cited papers by year, and most-starred / rising open-source projects.
+4. **[Check the evidence audit →](EVIDENCE.md)** — 35 systems scored for stage ownership and improvement evidence.
+5. **[Browse a collection →](#-benchmarks)** — Benchmarks, Harness Design, and Model Design, with high-signal previews on this page and complete newest-first lists under [`catalog/`](catalog/README.md).
+
 ## What's New
 
 <!--RESEARCHUPDATE-->
+- 🧭 **2026-12-11 — Homepage rebuilt for builders.** Added Start Here, featured engineering blogs, most-starred and rising open-source rankings, high-signal collection previews, and a front-door link to the evidence audit.
 - 🚀 **<!--LASTUPDATED--> — Latest weekly edition published.** Read the source-verified news digest below.
 - 🤝 **2026-10-26 — Community contributions integrated.** Added ReCreate, Meta-Team, Agon, EvoRepair, and Harness Engineering for Language Agents to Harness Design, and PerspectiveGap to Benchmarks. Related Lists now links to three complementary community resources.
 - 📄 **2026-08-30 — [Companion survey now online.](https://www.preprints.org/manuscript/202608.2108/v1)** Read *AI4AI Survey: From Long-Horizon Agents to Recursive Self-Improvement—Definitions, Reliable Horizons, and Open Problems*.

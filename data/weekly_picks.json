@@ -1,8 +1,32 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-11",
   "cadence": "Weekly news picks, refreshed every Monday alongside citation rankings.",
   "selection": "The top stories from the trailing 30 days, scored on publisher authority, discussion volume, whether a concrete verifiable result is reported, whether it changes what agent builders do now, whether an artifact was released, and expected durability. Only primary sources are cited, and performance claims remain attributed to their publishers.",
   "items": [
+    {
+      "date": "2026-12-08",
+      "kind": "Paper",
+      "source": "Ye et al. · arXiv",
+      "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+      "url": "https://arxiv.org/abs/2612.12838",
+      "why": "Over 130 domain experts from 50 institutions contribute 80 executable research tasks across six domains (35 public, 45 private), where agents iterate for up to 12 hours in Harbor before single-shot grading on hidden inputs. Across 19 model-harness pairs, the authors report GPT-6.2 Astra with Codex leading at 48.7/100, with every system scoring lower on hidden inputs than on visible self-checks."
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "Model release",
+      "source": "Meta AI",
+      "title": "Muse Ember 1.1: Pushing the Intelligence-Efficiency Frontier",
+      "url": "https://research.meta.ai/blog/muse-ember-1-1",
+      "why": "Meta releases Muse Ember 1.1 for high-volume sub-agent, coding, and multimodal workloads at $0.07 input / $0.35 output per 1M tokens with a 1M context window and no long-context premium. Meta reports 54.0% on Terminal-Bench 4.1-AA (+12.1 points over 1.0), 66.4% on Agents' Last Exam, and 75.7% partial on OSWorld 2.1 at roughly half the cost per task."
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "Paper",
+      "source": "MiniMax Code · arXiv",
+      "title": "MiniMax Code: Harness Engineering for Agent Efficiency",
+      "url": "https://arxiv.org/abs/2612.13801",
+      "why": "Evaluating the same MiniMax M4 checkpoint across eight mainstream coding harnesses on 230 tasks, the authors find top-tier accuracy converges while per-task token cost varies nearly threefold. They formulate whole-system efficiency across Token Efficiency, Attention Efficiency, and Leverage Efficiency under a non-inferiority quality gate."
+    },
     {
       "date": "2026-12-04",
       "kind": "Model release",
@@ -20,28 +44,12 @@
       "why": "A controlled test across five models and three benchmarks separates an agent’s ability to solve tasks from its ability to improve other agents. Self-modification improved validation performance, but the resulting editors did not consistently make better edits. They used fewer tokens per edit."
     },
     {
-      "date": "2026-12-03",
-      "kind": "Paper",
-      "source": "Pan et al. · arXiv",
-      "title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
-      "url": "https://arxiv.org/abs/2612.05657",
-      "why": "A study of eight models, three coding harnesses and four benchmarks finds substantial cost differences for the same model. With Claude Fable 5 on Terminal-Bench 4.0, Claude Code cost 2.1× as much as Pi, with no statistically detectable success-rate gap. The study attributes much of the overhead to repeatedly sending prompts, tool schemas and context."
-    },
-    {
       "date": "2026-12-02",
       "kind": "Research release",
-      "source": "BAIR · UC Berkeley",
-      "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
-      "url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/",
-      "why": "BAIR publicly releases 48 paper-derived computer science R&D tasks across 13 domains with evaluators and trajectories, requiring agents to beat the authors’ deleted code on every held-out metric and workload. Across 20 evaluated models, the authors report Claude Opus 5.5 leading at 28 of 48 tasks passed (58%), with 16 tasks unsolved."
-    },
-    {
-      "date": "2026-12-02",
-      "kind": "Paper",
-      "source": "Sun et al. · arXiv",
-      "title": "ReproBoundary: How Reliably Can Coding Agents Reproduce AI Research Papers?",
-      "url": "https://arxiv.org/abs/2612.03381",
-      "why": "ReproBoundary tests 47 AI-paper replication tasks from seven conferences. The benchmark checks execution traces and recomputes metrics with frozen evaluators. Only 23.9% of 423 runs across nine agent configurations met the execution-success criteria."
+      "source": "Scale Labs",
+      "title": "Introducing RSI Bench: Measuring Whether AI Agents Can Improve Themselves",
+      "url": "https://labs.scale.com/blog/rsi-bench",
+      "why": "About 60 AI researchers contribute 45 open-ended AI R&D tasks across 10 areas running on Harbor with up to 12 H100-hours per trial and hidden test evaluators. Across 13 frontier models, Scale reports GPT-6.2 Astra leading by closing 29.7% of the baseline-to-best gap (Claude Fable 5.2 at 27.4%), while pre-training tasks average at most 6.2%."
     },
     {
       "date": "2026-12-01",
@@ -58,14 +66,6 @@
       "title": "Introducing Amazon Ergo",
       "url": "https://www.aboutamazon.com/amazon-ergo",
       "why": "Amazon releases a 1.1T-parameter mixture-of-experts model with 55B active parameters and a 1M-token context. It publishes the weights under the Amazon Ergo Open-Weights License and serves the model on Bedrock. Amazon reports throughput above 400 output tokens per second on Trainium3."
-    },
-    {
-      "date": "2026-11-23",
-      "kind": "Model release",
-      "source": "Z.ai",
-      "title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
-      "url": "https://z.ai/blog/glm-5.4?lang=en",
-      "why": "Z.ai introduces a 750B flagship that loops 28 shared layers twice, with per-token update gates and reused attention caches. Its controlled 30B ablation reports gains with about 10% extra training compute and 10–14% fewer output tokens. Z.ai now lists API and Coding Plan access, and Mistral Cloud added hosting on December 2."
     },
     {
       "date": "2026-11-18",

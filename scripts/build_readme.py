@@ -12,6 +12,7 @@ PAPERS = json.loads((ROOT / "data" / "papers.json").read_text())
 AUDIT = json.loads((ROOT / "data" / "closure_audit.json").read_text())
 WEEKLY = json.loads((ROOT / "data" / "weekly_picks.json").read_text())
 CATALOG_META = json.loads((ROOT / "data" / "catalog_meta.json").read_text())
+FEATURED_BLOGS = json.loads((ROOT / "data" / "featured_blogs.json").read_text())
 
 VENUE_MONTH = {
     "ICLR": "05", "NeurIPS": "12", "ACL": "07", "EMNLP": "11",
@@ -46,9 +47,11 @@ SECTION_ART = {
         "Model-side interventions across plan, execute, feedback, and repair",
     ),
 }
-COLLECTION_PREVIEW_LIMIT = 20
+COLLECTION_PREVIEW_LIMIT = 12
 COLLECTION_TABLE_BYTES = 225_000
 CATALOG_DIR = ROOT / "catalog"
+GITHUB_RANKING_LIMIT = 10
+GITHUB_RISING_WINDOW_MONTHS = 18
 VALID_SECTIONS = {
     "targets/data",
     "targets/weights",
@@ -117,6 +120,17 @@ def validate():
             )
         if item.get("url") and not item["url"].startswith("https://"):
             failures.append(f"weekly news item {index}: malformed URL")
+    required_blog = {"date", "source", "title", "url", "why"}
+    for index, item in enumerate(FEATURED_BLOGS.get("items", []), 1):
+        missing = sorted(required_blog - set(item))
+        if missing:
+            failures.append(
+                f"featured blog {index}: missing {', '.join(missing)}"
+            )
+        if item.get("url") and not item["url"].startswith("https://"):
+            failures.append(f"featured blog {index}: malformed URL")
+        if "|" in f"{item.get('title', '')}{item.get('why', '')}":
+            failures.append(f"featured blog {index}: title/why must not contain |")
     audit_keys = {record["bib_key"] for record in AUDIT["records"]}
     missing_audit = sorted(audit_keys - set(PAPERS))
     if missing_audit:
@@ -211,8 +225,38 @@ def months_since(value, today):
     return max(1, (today.year - year) * 12 + today.month - month)
 
 
+def github_slug(url):
+    match = re.fullmatch(
+        r"https://github\.com/([^/]+)/([^/#?]+?)(?:\.git)?/?", url or ""
+    )
+    return "/".join(match.groups()) if match else None
+
+
+def preview_sort_key(paper):
+    """Prefer papers with citations or adoption; fall back to recency."""
+    citations = paper.get("citations") or 0
+    stars = paper.get("github_stars") or 0
+    has_signal = citations > 0 or stars >= 100
+    return (
+        has_signal,
+        citations,
+        stars,
+        paper.get("first_public_date") or sort_date(paper),
+        paper["title"],
+    )
+
+
+def collection_preview(papers, limit=COLLECTION_PREVIEW_LIMIT):
+    """High-signal homepage preview; complete newest-first lists live in catalog/."""
+    return sorted(papers, key=preview_sort_key, reverse=True)[:limit]
+
+
 def rising_stars(limit=10, window=18):
-    today = date.fromisoformat(CATALOG_META["citations_as_of"])
+    as_of = (
+        CATALOG_META.get("metrics_refresh", {}).get("checked_on")
+        or CATALOG_META["citations_as_of"]
+    )
+    today = date.fromisoformat(as_of)
     ranked = []
     for paper in PAPERS.values():
         if not paper.get("collections"):
@@ -224,6 +268,58 @@ def rising_stars(limit=10, window=18):
         if age <= window and paper["citations"] > 0:
             ranked.append((paper["citations"] / age, paper))
     ranked.sort(key=lambda item: (-item[0], item[1]["title"]))
+    return ranked[:limit]
+
+
+def most_starred_repos(limit=GITHUB_RANKING_LIMIT):
+    best = {}
+    for paper in PAPERS.values():
+        if not paper.get("collections"):
+            continue
+        slug = github_slug(paper.get("code"))
+        stars = paper.get("github_stars")
+        if not slug or stars is None:
+            continue
+        previous = best.get(slug)
+        if previous is None or stars > previous[0] or (
+            stars == previous[0] and paper["title"] < previous[1]["title"]
+        ):
+            best[slug] = (stars, paper)
+    ranked = sorted(best.values(), key=lambda item: (-item[0], item[1]["title"]))
+    return ranked[:limit]
+
+
+def rising_github_repos(limit=GITHUB_RANKING_LIMIT, window=GITHUB_RISING_WINDOW_MONTHS):
+    snapshot = (
+        CATALOG_META.get("metrics_refresh", {}).get("checked_on")
+        or CATALOG_META.get("github_stars_as_of")
+        or CATALOG_META["citations_as_of"]
+    )
+    today = date.fromisoformat(snapshot)
+    best = {}
+    for paper in PAPERS.values():
+        if not paper.get("collections"):
+            continue
+        slug = github_slug(paper.get("code"))
+        stars = paper.get("github_stars")
+        if not slug or not stars:
+            continue
+        value = sort_date(paper)
+        if value == "0000-00":
+            continue
+        age = months_since(value, today)
+        if age > window:
+            continue
+        velocity = stars / age
+        previous = best.get(slug)
+        if previous is None or velocity > previous[0] or (
+            velocity == previous[0] and stars > previous[1]
+        ):
+            best[slug] = (velocity, stars, age, paper)
+    ranked = sorted(
+        best.values(),
+        key=lambda item: (-item[0], -item[1], item[3]["title"]),
+    )
     return ranked[:limit]
 
 
@@ -245,6 +341,28 @@ if header.count(featured_marker) != 1:
     raise SystemExit(f"scripts/header.md must contain exactly one {featured_marker} marker")
 header_lead, header_remainder = header.split(featured_marker)
 parts = [header_lead.rstrip(), ""]
+
+featured_items = FEATURED_BLOGS.get("items", [])
+if featured_items:
+    parts += [
+        '<a id="featured-blogs"></a>',
+        "",
+        "## 📰 Featured Engineering Blogs",
+        "",
+        f"> **Updated {FEATURED_BLOGS.get('updated', WEEKLY['updated'])}.** "
+        f"{FEATURED_BLOGS.get('selection', 'Primary-source engineering posts for builders.')}",
+        "",
+        "| Date · Source | Post | Why it matters |",
+        "|:--|:--|:--|",
+    ]
+    for item in sorted(featured_items, key=lambda blog: blog["date"], reverse=True):
+        blog_date = item["date"].replace("-", "‑")
+        parts.append(
+            f"| {blog_date}<br><sub>{item['source']}</sub> | "
+            f"[**{item['title']}**]({item['url']}) | "
+            f"{item['why']} |"
+        )
+    parts.append("")
 
 parts += [
     '<a id="monthly-news"></a>',
@@ -346,6 +464,65 @@ for year in years[:4]:
         "",
     ]
 
+github_checked_on = (
+    CATALOG_META.get("metrics_refresh", {}).get("checked_on")
+    or CATALOG_META["github_stars_as_of"]
+)
+parts += [
+    "### ⭐ Most-Starred Open-Source Projects",
+    "",
+    "> Unique GitHub repositories linked from the public catalog, ranked by current "
+    f"star count. Latest star check: **{github_checked_on}**.",
+    "",
+]
+starred = most_starred_repos()
+if starred:
+    parts += [
+        "| Project | Stars | Linked paper | Date |",
+        "|:--|:--:|:--|:--:|",
+    ]
+    for stars, paper in starred:
+        parts.append(
+            "| " + " | ".join([
+                f"[**{github_slug(paper['code'])}**]({paper['code']})",
+                f"**{stars:,}**",
+                title_cell(paper),
+                display_date(paper),
+            ]) + " |"
+        )
+else:
+    parts.append("_GitHub star data will appear after the next maintainer refresh._")
+
+parts += [
+    "",
+    "### 🚀 Rising Open-Source Projects",
+    "",
+    "> Unique repositories first appearing in the last "
+    f"{GITHUB_RISING_WINDOW_MONTHS} months, ranked by stars per month "
+    f"(stars ÷ months since first public appearance). Latest star check: "
+    f"**{github_checked_on}**.",
+    "",
+]
+rising_repos = rising_github_repos()
+if rising_repos:
+    parts += [
+        "| Project | Stars | ★ / month | Linked paper | Date |",
+        "|:--|:--:|:--:|:--|:--:|",
+    ]
+    for velocity, stars, _age, paper in rising_repos:
+        parts.append(
+            "| " + " | ".join([
+                f"[**{github_slug(paper['code'])}**]({paper['code']})",
+                f"{stars:,}",
+                f"**{velocity:,.0f}**",
+                title_cell(paper),
+                display_date(paper),
+            ]) + " |"
+        )
+else:
+    parts.append("_Rising open-source rankings will appear after the next maintainer refresh._")
+parts.append("")
+
 parts += [header_remainder.strip(), ""]
 CATALOG_DIR.mkdir(exist_ok=True)
 generated_collection_pages = set()
@@ -354,7 +531,8 @@ catalog_index = [
     "[← Repository overview, news and rankings](../README.md)", "",
     f"**{sum(bool(p.get('collections')) for p in PAPERS.values())} public papers**. "
     "Collections overlap; each full list is newest first. "
-    "The repository overview previews the latest 20 papers per collection.", "",
+    f"The repository overview previews {COLLECTION_PREVIEW_LIMIT} high-signal papers "
+    "per collection (citations and adoption first).", "",
 ]
 
 for section_group, section_title, subsections in SECTION_LAYOUT:
@@ -407,14 +585,16 @@ for section_group, section_title, subsections in SECTION_LAYOUT:
             page.write_text("\n".join(full_page))
             generated_collection_pages.add(page)
         catalog_index += [f"- [{section_title} · {len(papers)} papers]({section}.md)"]
+        preview = collection_preview(papers)
         parts += [
-            f"> **{len(papers)} papers** · Survey-curated collection, newest first. "
-            "Cross-collection papers may appear in more than one section.",
+            f"> **{len(papers)} papers** · Complete collection is newest first under "
+            f"[`catalog/{section}.md`]({collection_path}). The homepage preview below "
+            "ranks by citations and GitHub adoption so builders see high-signal work first.",
             "",
             f"**[Browse all {len(papers)} papers →]({collection_path})** · "
-            f"Latest {min(COLLECTION_PREVIEW_LIMIT, len(papers))} shown below.",
+            f"Top {len(preview)} high-signal papers shown below.",
             "",
-            paper_table(papers[:COLLECTION_PREVIEW_LIMIT], citations=True),
+            paper_table(preview, citations=True),
             "",
         ]
 
@@ -428,13 +608,18 @@ parts.append((ROOT / "scripts" / "footer.md").read_text().rstrip())
 readme = "\n".join(parts) + "\n"
 
 toc = [
+    "- [🚀 Start Here](#-start-here)",
+    "- [📰 Featured Engineering Blogs](#featured-blogs)",
     f"- [📅 Weekly News · Top {len(WEEKLY['items'])}](#weekly-news)",
     "- [📈 Live Rankings](#-live-rankings)",
     "  - [Top Ranking Papers by Average Monthly Citations](#top-ranking-papers-by-average-monthly-citations)",
     "  - [🏆 Most-Cited Papers by Year](#-most-cited-papers-by-year)",
+    "  - [⭐ Most-Starred Open-Source Projects](#-most-starred-open-source-projects)",
+    "  - [🚀 Rising Open-Source Projects](#-rising-open-source-projects)",
     "- [🧪 Benchmarks](#-benchmarks)",
     "- [🛠️ Harness Design](#-harness-design)",
     "- [🧠 Model Design](#-model-design)",
+    "- [🔬 Evidence Audit](#-evidence-audit)",
     "- [📚 How We Curate](#-how-we-curate)",
     "- [🔗 Related Lists](#-related-lists)",
     "- [📄 Citation](#-citation)",

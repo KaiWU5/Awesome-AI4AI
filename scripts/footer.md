@@ -1,3 +1,11 @@
+## 🔬 Evidence Audit
+
+> **35 systems** · stage ownership · improvement evidence (G/R/H/T) · frozen sample from the companion survey.
+
+The evidence audit is not a popularity ranking. It records what each system owns (goal, plan, execute, feedback, repair) and what kind of improvement evidence the primary source actually reports.
+
+**[Read the full audit →](EVIDENCE.md)** · CSV export in [`data/closure_audit.csv`](data/closure_audit.csv)
+
 ## 📚 How We Curate
 
 <p align="center">
@@ -7,7 +15,7 @@
 1. **Discover:** survey searches, backward/forward citation chaining, and community suggestions.
 2. **Verify:** exact title and identifier checks against primary scholarly sources.
 3. **Classify:** Benchmarks, Harness Design, and Model Design, allowing justified overlap.
-4. **Audit when evidence permits:** stage ownership plus independent G/R/H/T coordinates.
+4. **Audit when evidence permits:** stage ownership plus independent G/R/H/T coordinates — see [`EVIDENCE.md`](EVIDENCE.md).
 5. **Refresh weekly:** discover and deduplicate new papers, add them to the relevant collections, refresh citations and GitHub stars, and rebuild all collection lists and rankings alongside the selected research news. The growing catalog extends the original survey; its historical paper counts and fixed evidence-audit sample remain separately identified.
 
 ## 🔗 Related Lists
@@ -15,6 +23,7 @@
 - [awesome-agentic-ml](https://github.com/vicfei/awesome-agentic-ml) - Practice-oriented companion: systems and benchmarks for agents that automate data engineering, training runs, and distillation. (2026)
 - [awesome-self-improving-coding-agents](https://github.com/vicfei/awesome-self-improving-coding-agents) - Vertical map of RSI for software engineering. (2026)
 - [lobehub/awesome-rsi](https://github.com/lobehub/awesome-rsi) - The broad RSI research map. (2026)
+- [ai-boost/awesome-harness-engineering](https://github.com/ai-boost/awesome-harness-engineering) - Practice-oriented harness patterns, tools, and evals. (2026)
 
 ## 📄 Citation
 

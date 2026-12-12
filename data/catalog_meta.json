@@ -22,22 +22,22 @@
   "citation_policy": "For papers indexed as multiple versions, retain the largest title-verified count reported by the configured sources.",
   "year_grouping": "All yearly rankings use first public appearance year; a later venue year never moves a paper into a newer cohort.",
   "research_refresh": {
-    "date": "2026-12-05",
-    "added_papers": 289,
-    "coverage_start": "2026-11-05",
-    "coverage_end": "2026-12-05",
-    "historical_backfill_start": "2026-09-07",
-    "note": "Screened 4,062 unique recent arXiv titles in cs.AI, cs.CL, cs.RO and cs.LG, supplemented by topic searches in the trailing 30 days and checks for earlier omissions. Reconciled 929 primary-source papers and reports: 289 additions, 0 already in the catalog and 640 exclusions. The latest arXiv listings seen were dated December 4. The December 5 news edition includes five papers and five flagship model releases."
+    "date": "2026-12-11",
+    "added_papers": 48,
+    "coverage_start": "2026-12-04",
+    "coverage_end": "2026-12-11",
+    "note": "Added 48 primary-source Dec 4–10 arXiv papers and RSI benchmarks/frameworks (including RSI-Exam 1.0, MiniMax Code, FlashRSI, Scale RSI Bench, and FrontierRSI) across Benchmarks, Harness Design, and Model Design."
   },
   "metrics_refresh": {
-    "checked_on": "2026-12-06",
-    "citation_records_checked": 3014,
-    "citation_records_verified": 2978,
+    "checked_on": "2026-12-11",
+    "citation_records_checked": 3062,
+    "citation_records_verified": 3024,
     "citation_records_retained": [
       "anokhin2025herobench",
       "chen2026beyondweightupdatesevolving",
       "gaosurvey",
       "hu2026cuarecoverybenchmarkingerror",
+      "jalalirad2026fireantefficientondevice",
       "krishnamoorthy2026thinkingharderdoesnt",
       "lange2025shinkaevolve",
       "li2023behavior",
@@ -51,38 +51,41 @@
       "sha2026octopusonebrainmany",
       "starace2025paperbench",
       "wang2025hell",
+      "wang2026localfirstrsideterministic",
       "weng2026deepscientist",
+      "wu2026rsinferrearchitectingllm",
       "xiao2026agenticmobilityanopensource",
       "ye2025agentfold",
       "zhao2026withintaskhazardsof",
       "zhu2026evidenceguidedrecoveryfor"
     ],
     "citation_records_unindexed": [
+      "abundant2026frontierrsi",
+      "corra2026evidencequestawoven",
       "frontierswe2026",
+      "li2026betterattasks",
       "li2026harness",
-      "li2026selfsupervisedonpolicy",
-      "liu2026jailflowevalaworkflowsafety",
-      "minimax2026minimaxm4",
       "openai2024introducing",
+      "rucnlpir2026flashrsi",
       "speckhard2026keepingtheagentout",
-      "su2026doaisystemszone",
       "sushko2026molmoweb2",
-      "yang2026multiagentsystemfor",
+      "yi2026rsibench",
       "zeng2026cassetteeditoranagent",
-      "zeng2026thesecondhalfof",
       "zhou2026adeptexpertguidedpolicy",
       "zhu2026timeconsistentevidenceassembly"
     ],
-    "github_repositories_verified": 685,
-    "github_records_verified": 691,
+    "github_repositories_verified": 691,
+    "github_records_verified": 697,
     "github_repositories_unavailable": [
       "AIGNLAI/TokenWorth",
+      "Cygnux-Labs/PCM-protocol",
+      "Cygnux-Labs/Tracekit-box",
       "JugalGajjar/CausalSight",
       "Tom111-lhx/Dwell",
       "relai-ai/Continual-Learning-Terminal-Bench",
       "robonana/ego2sim2humanoid",
       "xu-hu-2002/CUA-Recovery"
     ],
-    "note": "Title-verified OpenAlex work-ID (2525 known works), arXiv/DOI batch, and title lookups; every configured GitHub repository queried via authenticated GitHub REST. The largest verified or prior citation count is retained. Considered all 3,014 records: 2,978 verified, 22 historical counts retained, and 14 remain without an indexed count. 6 repositories returned 404 and retained prior star counts."
+    "note": "Title-verified OpenAlex work-ID (2978 known works), arXiv/DOI batch, and title lookups; every configured GitHub repository queried via authenticated GitHub REST. The largest verified or prior citation count is retained. Considered all 3,062 records: 3,024 verified, 25 historical counts retained, and 13 remain without an indexed count. 8 repositories returned 404 and retained prior star counts."
   }
 }

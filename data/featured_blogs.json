@@ -1,0 +1,76 @@
+{
+  "updated": "2026-12-11",
+  "selection": "Primary-source engineering posts that change how builders design long-horizon agents, harnesses, sandboxes, and verification loops. Prefer lab posts with concrete architecture or failure modes over product announcements.",
+  "items": [
+    {
+      "date": "2026-05-08",
+      "source": "OpenAI",
+      "title": "Running Codex safely at OpenAI",
+      "url": "https://openai.com/index/running-codex-safely/",
+      "why": "Operational blueprint for sandbox and approval policies, network controls, telemetry, and audit trails."
+    },
+    {
+      "date": "2026-04-23",
+      "source": "Cognition",
+      "title": "What we learned building cloud agents",
+      "url": "https://cognition.ai/blog/what-we-learned-building-cloud-agents",
+      "why": "Field report on microVM isolation, full-state hypervisor snapshots, orchestration, and governance for cloud agents."
+    },
+    {
+      "date": "2026-04-08",
+      "source": "Anthropic",
+      "title": "Scaling managed agents: Decoupling the brain from the hands",
+      "url": "https://www.anthropic.com/engineering/managed-agents",
+      "why": "Describes a meta-harness that separates session logs, harness loops, and sandboxes for long-horizon agents."
+    },
+    {
+      "date": "2026-03-24",
+      "source": "Anthropic",
+      "title": "Harness design for long-running application development",
+      "url": "https://www.anthropic.com/engineering/harness-design-long-running-apps",
+      "why": "Follow-up field notes on structuring harnesses so agents can build full applications without collapsing mid-run."
+    },
+    {
+      "date": "2026-03-03",
+      "source": "Inngest",
+      "title": "Your agent needs a harness, not a framework",
+      "url": "https://www.inngest.com/blog/your-agent-needs-a-harness-not-a-framework",
+      "why": "Makes the reliability case for durable harness infrastructure over framework-only agent stacks."
+    },
+    {
+      "date": "2026-02-17",
+      "source": "LangChain",
+      "title": "Improving Deep Agents with harness engineering",
+      "url": "https://blog.langchain.com/improving-deep-agents-with-harness-engineering/",
+      "why": "Reports that harness changes alone can move benchmark scores when the model is held fixed."
+    },
+    {
+      "date": "2026-02-11",
+      "source": "OpenAI",
+      "title": "Harness engineering",
+      "url": "https://openai.com/index/harness-engineering/",
+      "why": "Argues that reliable agent-first software comes from harness constraints and verification, not model prompts alone."
+    },
+    {
+      "date": "2025-11-26",
+      "source": "Anthropic",
+      "title": "Effective harnesses for long-running agents",
+      "url": "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents",
+      "why": "Shows how initializer and coding agents, feature lists, progress files, and clean git handoffs keep work moving across many context windows."
+    },
+    {
+      "date": "2025-09-11",
+      "source": "Anthropic",
+      "title": "Writing effective tools for AI agents",
+      "url": "https://www.anthropic.com/engineering/writing-tools-for-agents",
+      "why": "Tool-interface design rules that reduce failed calls and make long-horizon tool use safer."
+    },
+    {
+      "date": "2024-12-19",
+      "source": "Anthropic",
+      "title": "Building effective AI agents",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "why": "Practical guidance on when to use workflows versus autonomous agents, and how to keep the loop simple."
+    }
+  ]
+}
