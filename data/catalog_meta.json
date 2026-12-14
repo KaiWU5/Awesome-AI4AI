@@ -22,16 +22,16 @@
   "citation_policy": "For papers indexed as multiple versions, retain the largest title-verified count reported by the configured sources.",
   "year_grouping": "All yearly rankings use first public appearance year; a later venue year never moves a paper into a newer cohort.",
   "research_refresh": {
-    "date": "2026-12-11",
-    "added_papers": 48,
-    "coverage_start": "2026-12-04",
-    "coverage_end": "2026-12-11",
-    "note": "Added 48 primary-source Dec 4–10 arXiv papers and RSI benchmarks/frameworks (including RSI-Exam 1.0, MiniMax Code, FlashRSI, Scale RSI Bench, and FrontierRSI) across Benchmarks, Harness Design, and Model Design."
+    "date": "2026-12-14",
+    "added_papers": 9,
+    "coverage_start": "2026-12-10",
+    "coverage_end": "2026-12-14",
+    "note": "Added 9 primary-source arXiv papers across Benchmarks, Harness Design, and Model Design (including CoEvo-RSI, S-Code Verified Experience & Shared Skills, TransHarness, and Dec 10 agent memory/verification/skill benchmarks)."
   },
   "metrics_refresh": {
-    "checked_on": "2026-12-11",
-    "citation_records_checked": 3062,
-    "citation_records_verified": 3024,
+    "checked_on": "2026-12-14",
+    "citation_records_checked": 3074,
+    "citation_records_verified": 3038,
     "citation_records_retained": [
       "anokhin2025herobench",
       "chen2026beyondweightupdatesevolving",
@@ -61,9 +61,7 @@
     ],
     "citation_records_unindexed": [
       "abundant2026frontierrsi",
-      "corra2026evidencequestawoven",
       "frontierswe2026",
-      "li2026betterattasks",
       "li2026harness",
       "openai2024introducing",
       "rucnlpir2026flashrsi",
@@ -74,18 +72,16 @@
       "zhou2026adeptexpertguidedpolicy",
       "zhu2026timeconsistentevidenceassembly"
     ],
-    "github_repositories_verified": 691,
-    "github_records_verified": 697,
+    "github_repositories_verified": 697,
+    "github_records_verified": 703,
     "github_repositories_unavailable": [
       "AIGNLAI/TokenWorth",
-      "Cygnux-Labs/PCM-protocol",
-      "Cygnux-Labs/Tracekit-box",
       "JugalGajjar/CausalSight",
       "Tom111-lhx/Dwell",
       "relai-ai/Continual-Learning-Terminal-Bench",
       "robonana/ego2sim2humanoid",
       "xu-hu-2002/CUA-Recovery"
     ],
-    "note": "Title-verified OpenAlex work-ID (2978 known works), arXiv/DOI batch, and title lookups; every configured GitHub repository queried via authenticated GitHub REST. The largest verified or prior citation count is retained. Considered all 3,062 records: 3,024 verified, 25 historical counts retained, and 13 remain without an indexed count. 8 repositories returned 404 and retained prior star counts."
+    "note": "Title-verified OpenAlex work-ID (3024 known works), arXiv/DOI batch, and title lookups; every configured GitHub repository queried via authenticated GitHub REST. The largest verified or prior citation count is retained. Considered all 3,074 records: 3,038 verified, 25 historical counts retained, and 11 remain without an indexed count. 6 repositories returned 404 and retained prior star counts."
   }
 }

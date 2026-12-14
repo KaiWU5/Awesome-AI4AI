@@ -2,7 +2,7 @@
 
 [← All collections](README.md) · [News and rankings](../README.md)
 
-**831 papers** · Complete collection, newest first. Cross-collection papers appear once in each assigned collection.
+**832 papers** · Complete collection, newest first. Cross-collection papers appear once in each assigned collection.
 
 | Paper | Date | Citations | Code |
 |:--|:--:|:--:|:--:|
@@ -12,7 +12,8 @@
 | [**Self-Improving Agentic Data Generation**](https://arxiv.org/abs/2612.09394) | 2026-12 | 0 | — |
 | [**Making Self-Play Generalize for LLM Recursive Self-Improvement**](https://arxiv.org/abs/2612.09570) | 2026-12 | 1 | — |
 | [**Learned Hindsight Credit Assignment for Long-Horizon LLM Agents**](https://arxiv.org/abs/2612.09361) | 2026-12 | 0 | — |
-| [**MiniMax-M4: Scaling Model Intelligence Under Compute Constraints**](https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf)<br><sub>MiniMax Technical Report</sub> | 2026-12 | 1 | [GitHub](https://github.com/MiniMax-AI/MiniMax-M4) · ★ 1,294 |
+| [**MiniMax-M4: Scaling Model Intelligence Under Compute Constraints**](https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf)<br><sub>MiniMax Technical Report</sub> | 2026-12 | 2 | [GitHub](https://github.com/MiniMax-AI/MiniMax-M4) · ★ 1,311 |
+| [**CoEvo-RSI: A Recursive Self-Improvement Framework for Long-Horizon Model--Harness Co-Evolution**](https://arxiv.org/abs/2612.06756) | 2026-12 | 0 | — |
 | [**MMSearchArt: Training Unified Multimodal Deep Research Agents with Scalable Synthetic Task Mixtures**](https://arxiv.org/abs/2612.05121) | 2026-12 | 0 | — |
 | [**Learning Along the Way: Student-State Supervision for Interactive Gigapixel Pathology Image Reasoning**](https://arxiv.org/abs/2612.05599) | 2026-12 | 0 | — |
 | [**VAI-1.3: Sovereign Vietnamese LLMs through Frontier-Scale Post-Training**](https://arxiv.org/abs/2612.05507) | 2026-12 | 0 | — |
@@ -25,12 +26,12 @@
 | [**From Solving Ability to Solvability: A Two-Stage Verifiable Reward-based Policy Optimization Framework for Math Word Problem Generation**](https://arxiv.org/abs/2612.03981) | 2026-12 | 0 | — |
 | [**Target-Entropy Direct Preference Optimization**](https://arxiv.org/abs/2612.03195) | 2026-12 | 0 | — |
 | [**LOCAL: Local-Curvature Advantage Logit Regression for Scalable Policy Optimization**](https://arxiv.org/abs/2612.04462) | 2026-12 | 0 | — |
-| [**MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning**](https://allenai.org/papers/molmoweb2)<br><sub>Ai2 Technical Report</sub> | 2026-12 | — | [GitHub](https://github.com/allenai/molmoweb) · ★ 675 |
+| [**MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning**](https://allenai.org/papers/molmoweb2)<br><sub>Ai2 Technical Report</sub> | 2026-12 | — | [GitHub](https://github.com/allenai/molmoweb) · ★ 676 |
 | [**Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving**](https://arxiv.org/abs/2612.02720) | 2026-12 | 0 | — |
 | [**Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games**](https://arxiv.org/abs/2612.02332) | 2026-12 | 1 | [Project](https://lumine2-ai.org/) |
 | [**World Decision Model: Decision-Aware World Modeling for Reliable Long-Horizon Agents**](https://arxiv.org/abs/2612.00802) | 2026-12 | 0 | — |
 | [**Personalized Query Suggestion via Reinforcement Learning with a Production Search Engine in the Loop**](https://arxiv.org/abs/2612.02013) | 2026-12 | 0 | — |
-| [**DR Tulu 2: Scaling Simulated Environments for Deep Research Agents**](https://arxiv.org/abs/2612.02821) | 2026-12 | 0 | [GitHub](https://github.com/allenai/dr-tulu2) · ★ 108 |
+| [**DR Tulu 2: Scaling Simulated Environments for Deep Research Agents**](https://arxiv.org/abs/2612.02821) | 2026-12 | 0 | [GitHub](https://github.com/allenai/dr-tulu2) · ★ 111 |
 | [**Learning to Redirect and Stop: Self-Teaching Control for Reasoning Models**](https://arxiv.org/abs/2612.00480) | 2026-11 | 0 | — |
 | [**Separating Base-Model and RL Contributions to Math Reasoning Gains**](https://arxiv.org/abs/2612.00364) | 2026-11 | 0 | — |
 | [**EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training**](https://arxiv.org/abs/2611.41901) | 2026-11 | 0 | — |
@@ -57,7 +58,7 @@
 | [**RoDeL: Role-Decoupled Learning for Context Distillation**](https://arxiv.org/abs/2611.37263) | 2026-11 | 0 | — |
 | [**KwaiSQL: Preference-Optimized Selection for Enhanced Text-to-SQL Generation**](https://arxiv.org/abs/2611.37106) | 2026-11 | 0 | [Project](https://huggingface.co/Kwai-AutoSQL/Kwai-AutoSQL-27B) |
 | [**More Informed Teachers, Less Reliable Supervision: An Empirical Analysis of Privileged On-Policy Distillation for Retrieval-Augmented Generation**](https://arxiv.org/abs/2611.36826) | 2026-11 | 0 | — |
-| [**PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090**](https://arxiv.org/abs/2611.37942) | 2026-11 | 1 | [GitHub](https://github.com/dualverse-ai/pocketrl) · ★ 148 |
+| [**PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090**](https://arxiv.org/abs/2611.37942) | 2026-11 | 1 | [GitHub](https://github.com/dualverse-ai/pocketrl) · ★ 151 |
 | [**Scaling Laws for LLM Memory Sparsity**](https://arxiv.org/abs/2611.37471) | 2026-11 | 0 | — |
 | [**Self-Supervised On-Policy Distillation for Omni-Modal Video Captioning**](https://arxiv.org/abs/2611.36990) | 2026-11 | 0 | — |
 | [**Pisco Sour: Blending Distillation and Demonstrations for End-to-End Driving**](https://arxiv.org/abs/2611.37909) | 2026-11 | 0 | — |
@@ -66,7 +67,7 @@
 | [**Gated Recursive Self-Improvement for Robot Policies: From Self-Practice to Program Adaptation**](https://arxiv.org/abs/2611.36868) | 2026-11 | 0 | [Project](https://gated-rsi.pages.dev) |
 | [**SReWAM: JEPA-Written TTT-Memory for One-Step World-Action Models**](https://arxiv.org/abs/2611.36798) | 2026-11 | 0 | — |
 | [**RTAQ: Reasoning Termination Aware Quantization for Mixture of Experts Architectures**](https://arxiv.org/abs/2611.37751) | 2026-11 | 1 | — |
-| [**Solver-as-Teacher: Solver-Guided On-Policy Post-Training Framework for PDE Foundation Models**](https://arxiv.org/abs/2611.37497) | 2026-11 | 0 | [GitHub](https://github.com/tum-pbs/Solver-as-Teacher) · ★ 6 |
+| [**Solver-as-Teacher: Solver-Guided On-Policy Post-Training Framework for PDE Foundation Models**](https://arxiv.org/abs/2611.37497) | 2026-11 | 0 | [GitHub](https://github.com/tum-pbs/Solver-as-Teacher) · ★ 7 |
 | [**IdeaReward: Benchmarking and Training Reward Models for Research Idea Generation**](https://arxiv.org/abs/2611.36487) | 2026-11 | 0 | — |
 | [**G3PO: Leveraging a Hybrid Use of Verifiability and Preference in Reinforcement Learning**](https://arxiv.org/abs/2611.36404) | 2026-11 | 0 | — |
 | [**AbstentionOPSD: One Example Is Enough to Change When a Reasoning Model Abstains**](https://arxiv.org/abs/2611.36016) | 2026-11 | 1 | — |
@@ -93,7 +94,7 @@
 | [**On-Policy Self-Distillation Does Not Require Verified Privileged Information**](https://arxiv.org/abs/2611.35936) | 2026-11 | 0 | — |
 | [**Behavioral Traits as Privileged Supervision for Self-Distilled Reasoning**](https://arxiv.org/abs/2611.35669) | 2026-11 | 0 | — |
 | [**MotionMEM: Self-Supervised Motion Tokens as Memory for Vision-Language-Action Policies**](https://arxiv.org/abs/2611.36715) | 2026-11 | 0 | [Project](https://hongzefu.github.io/motionmem) |
-| [**RoboExpand: A Real2Sim2Real Data Engine with Agentic Reconstruction and Multi-View Video Generation**](https://arxiv.org/abs/2611.36418) | 2026-11 | 0 | — |
+| [**RoboExpand: A Real2Sim2Real Data Engine with Agentic Reconstruction and Multi-View Video Generation**](https://arxiv.org/abs/2611.36418) | 2026-11 | 1 | — |
 | [**GeoAlign: Distilling Geometric Priors for Real-Time Robot Manipulation**](https://arxiv.org/abs/2611.35867) | 2026-11 | 0 | — |
 | [**Anchoring Attention in Clutter: Mask-Guided Latent Distillation for Vision-Language-Action Towards Dexterous Grasping**](https://arxiv.org/abs/2611.35840) | 2026-11 | 0 | — |
 | [**Mem-TTT: Plug-in Memory for Pretrained VLAs via Recall-Supervised Test-Time Training**](https://arxiv.org/abs/2611.35793) | 2026-11 | 0 | [Project](https://mem-ttt.github.io/) |
@@ -121,14 +122,14 @@
 | [**Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning**](https://arxiv.org/abs/2611.34703) | 2026-11 | 0 | — |
 | [**Find the Clue, Not the Scene: Rethinking Reasoning for Entity Recognition in Vision-Language Models**](https://arxiv.org/abs/2611.34681) | 2026-11 | 0 | — |
 | [**RoboEvo$^2$: Recursive Robot Self-Improvement via Harness-Policy Co-Evolution**](https://arxiv.org/abs/2611.34675) | 2026-11 | 2 | [GitHub](https://github.com/kaiknower/RoboEvo2) · ★ 20 |
-| [**DemoFoundry: Toward Scalable Photorealistic Robot Data with Coding Agents and Generative Rendering**](https://arxiv.org/abs/2611.34671) | 2026-11 | 1 | [GitHub](https://github.com/RobbinW/DemoFoundry) · ★ 19 |
+| [**DemoFoundry: Toward Scalable Photorealistic Robot Data with Coding Agents and Generative Rendering**](https://arxiv.org/abs/2611.34671) | 2026-11 | 2 | [GitHub](https://github.com/RobbinW/DemoFoundry) · ★ 19 |
 | [**Do We Still Need Reinforcement Learning When We Can Read the World Model?**](https://arxiv.org/abs/2611.34656) | 2026-11 | 0 | — |
 | [**WebVibe: Multimodal Interactive Website Generation via Reverse Synthesis and Visual Self-Distillation**](https://arxiv.org/abs/2611.34292) | 2026-11 | 0 | — |
 | [**Post-Training Policy Replication for Strategy-Following Multi-Agent Deep Reinforcement Learning across Team Sizes**](https://arxiv.org/abs/2611.34035) | 2026-11 | 0 | — |
 | [**Kolpona: An Agentic Framework with Gradient-Free Neuron Programming for RTL Generation**](https://arxiv.org/abs/2611.33973) | 2026-11 | 0 | — |
 | [**InstructTTS-OPD: On-Policy Distillation for Multi-Objective Instruction-Following TTS**](https://arxiv.org/abs/2611.33937) | 2026-11 | 0 | — |
 | [**Teaching Students to Stand on Their Own: Distilling Vision Foundation Models for Fine-Grained Few-Shot Class-Incremental Learning**](https://arxiv.org/abs/2611.33749) | 2026-11 | 0 | — |
-| [**Rethinking Sequential Locate-Then-Edit: Optimality and Stability**](https://arxiv.org/abs/2611.33692) | 2026-11 | 0 | — |
+| [**Rethinking Sequential Locate-Then-Edit: Optimality and Stability**](https://arxiv.org/abs/2611.33692) | 2026-11 | 1 | — |
 | [**Read Before You Use: Improving Visual Memory Utilization in Vision-Language Models**](https://arxiv.org/abs/2611.33687) | 2026-11 | 0 | — |
 | [**Learning from Unreliable Operator References: Claim-Level Rewards for Customer Support Agents**](https://arxiv.org/abs/2611.34341) | 2026-11 | 0 | — |
 | [**Lightweight Reasoning Transfer via Chain-of-Thought Vector Projection**](https://arxiv.org/abs/2611.34183) | 2026-11 | 0 | — |
@@ -145,14 +146,14 @@
 | [**WISER-RL: A Wake-Sleep Learning Mechanism for Robot Reinforcement Learning from One Demonstration**](https://arxiv.org/abs/2611.34043) | 2026-11 | 1 | — |
 | [**Hetero-Associative Visuomotor Memory: Soft Recall as a Base for Learned Residuals in Few-Demonstration Imitation**](https://arxiv.org/abs/2611.34014) | 2026-11 | 0 | — |
 | [**iMFPO: Improving Mean Flow Policy Optimization with Drift-Aware Velocity Alignment for Embodied Control**](https://arxiv.org/abs/2611.33922) | 2026-11 | 0 | [GitHub](https://github.com/AIGeeksGroup/iMFPO) · ★ 0 |
-| [**FailPoint-X: A Policy-Matched, Failure-Anchored Benchmark for Offline VLA Post-Training from Human Takeovers**](https://arxiv.org/abs/2611.33769) | 2026-11 | 2 | — |
+| [**FailPoint-X: A Policy-Matched, Failure-Anchored Benchmark for Offline VLA Post-Training from Human Takeovers**](https://arxiv.org/abs/2611.33769) | 2026-11 | 3 | — |
 | [**$\mathrm{M}^{2}$-WAM: Efficient Hierarchical Memory Across Modalities and Timescales for World-Action Models**](https://arxiv.org/abs/2611.33710) | 2026-11 | 0 | — |
 | [**BRIAR: Martingale Belief Smoothing on Bifurcation-Guided Reasoning Trees**](https://arxiv.org/abs/2611.34746) | 2026-11 | 0 | — |
 | [**Distractor-Robust Reinforcement Learning via Variational Bisimulation**](https://arxiv.org/abs/2611.34641) | 2026-11 | 1 | — |
 | [**BReD: Block Replay Dithering for Stable Low-Bit EMA Optimizer States**](https://arxiv.org/abs/2611.33951) | 2026-11 | 0 | [GitHub](https://github.com/ZhanHeshen/BReD) · ★ 36 |
 | [**PRIOR: Pre-Call Reasoning in SFT and Its Influence on Tool-Use Retention under RL**](https://arxiv.org/abs/2611.33648) | 2026-11 | 0 | — |
 | [**Projector Subspace Optimization for Multimodal Continual Instruction Tuning**](https://arxiv.org/abs/2611.34078) | 2026-11 | 0 | — |
-| [**Do We Really Need an LLM for Weight-Space Programming? A Unified Forward-Only Optimization Framework and Its Capability Boundaries**](https://arxiv.org/abs/2611.34612) | 2026-11 | 0 | — |
+| [**Do We Really Need an LLM for Weight-Space Programming? A Unified Forward-Only Optimization Framework and Its Capability Boundaries**](https://arxiv.org/abs/2611.34612) | 2026-11 | 1 | — |
 | [**Inference-Time Weak-to-Strong Transfer for Efficient Distillation**](https://arxiv.org/abs/2611.35245) | 2026-11 | 0 | — |
 | [**Dynamic Reasoning in Next-Gen Detection and Response: An Empirical Study of LLM Triage, Reinforcement Tuning, and Adversarial Evasion**](https://arxiv.org/abs/2611.33470) | 2026-11 | 2 | [Project](https://jeremycanale.com/google-nextgen-detection/) |
 | [**Certify What You Plant: Shortcut-Free Proof Depth in Logical Reasoning Data**](https://arxiv.org/abs/2611.33303) | 2026-11 | 0 | [GitHub](https://github.com/sileod/semforge) · ★ 2 |
@@ -168,7 +169,7 @@
 | [**MXFP4 for LLM Inference: Complementary Post-Training Quantization Techniques and Their Interactions**](https://arxiv.org/abs/2611.32873) | 2026-11 | 0 | — |
 | [**Are We Rewarding the Wrong Module? Module-Specific Policy Optimization for Multimodal Reinforcement Learning**](https://arxiv.org/abs/2611.32687) | 2026-11 | 0 | — |
 | [**Bathys: Advancing Deep Search Agents**](https://arxiv.org/abs/2611.32660) | 2026-11 | 0 | [Project](https://huggingface.co/Bathys) |
-| [**TeamFlowRL: Online Policy Optimization of Decentralized Flow Policies for Multi-Agent Coordination**](https://arxiv.org/abs/2611.32645) | 2026-11 | 0 | [GitHub](https://github.com/teamflowrl/TeamFlowRL) · ★ 159 |
+| [**TeamFlowRL: Online Policy Optimization of Decentralized Flow Policies for Multi-Agent Coordination**](https://arxiv.org/abs/2611.32645) | 2026-11 | 0 | [GitHub](https://github.com/teamflowrl/TeamFlowRL) · ★ 179 |
 | [**ReFocus: Progress-Guided Adaptive Practice for Long-Horizon Robotic Manipulation Reinforcement Learning**](https://arxiv.org/abs/2611.32639) | 2026-11 | 1 | [GitHub](https://github.com/ReFocus-Robotics/ReFocus) · ★ 5 |
 | [**RoboRecast: Intent-Preserving Demonstration Augmentation via Diagnosis-Driven Optimization**](https://arxiv.org/abs/2611.32622) | 2026-11 | 0 | — |
 | [**MXI-MemICL: Towards In-Context Robot Manipulation through Self-Retrieved Interaction Memory**](https://arxiv.org/abs/2611.32564) | 2026-11 | 0 | — |
@@ -192,7 +193,7 @@
 | [**STAR: Counterfactual Dual-World Rollouts and Spatial Target Adaptive Reconstruction for Visual On-Policy Distillation**](https://arxiv.org/abs/2611.32472) | 2026-11 | 0 | — |
 | [**An Adversarial Multi-Agent Pursuit Game for Locomotor Agility Pretraining**](https://arxiv.org/abs/2611.33407) | 2026-11 | 0 | — |
 | [**Effect-Driven Skill Abstractions for Offline Reinforcement Learning**](https://arxiv.org/abs/2611.33229) | 2026-11 | 0 | [Project](https://burcukilic.github.io/projects/effect-driven-skill-abstractions/) |
-| [**PyRUA-Dex: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents**](https://arxiv.org/abs/2611.33144) | 2026-11 | 3 | [GitHub](https://github.com/DAGroup-PKU/PyRUA-Lean) · ★ 386 |
+| [**PyRUA-Dex: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents**](https://arxiv.org/abs/2611.33144) | 2026-11 | 4 | [GitHub](https://github.com/DAGroup-PKU/PyRUA-Lean) · ★ 445 |
 | [**Atomic Policy: Composing Atomic Manipulation Skills with Agentic Reasoning**](https://arxiv.org/abs/2611.32813) | 2026-11 | 0 | [Project](https://aaronzkd.github.io/atomic-policy/) |
 | [**ViTacLab: Physically Consistent Visuo-Tactile Simulation, Benchmarking, and Representation Learning for Robotic Manipulation**](https://arxiv.org/abs/2611.32476) | 2026-11 | 1 | — |
 | [**OVOK: A Recursive Self-Improving Agentic Framework for Video-Based Articulated Robot State Estimation**](https://arxiv.org/abs/2611.32185) | 2026-11 | 0 | — |
@@ -216,7 +217,7 @@
 | [**Learning What vs. Learning How: Decomposing Task and Interface Competence in Agentic Training**](https://arxiv.org/abs/2611.31427) | 2026-11 | 0 | [GitHub](https://github.com/chaeeunlee-io/harness-competence) · ★ 1 |
 | [**Right Destination, Wrong Journey: Synthetic Counseling Dialogues Miss Human Interactional Dynamics**](https://arxiv.org/abs/2611.31686) | 2026-11 | 0 | — |
 | [**Habitats: A Framework for Open-Ended Evolution of Agent Objectives**](https://arxiv.org/abs/2611.31160) | 2026-11 | 0 | — |
-| [**Self-Upgrading Embodied Agents**](https://arxiv.org/abs/2611.31117) | 2026-11 | 2 | — |
+| [**Self-Upgrading Embodied Agents**](https://arxiv.org/abs/2611.31117) | 2026-11 | 3 | — |
 | [**LiveLoRA: Exact KV Cache Migration Across LoRA Updates for LLM Agents**](https://arxiv.org/abs/2611.31105) | 2026-11 | 0 | — |
 | [**MedUIGym: Evaluating and Training GUI Agents for Clinical Workflows**](https://arxiv.org/abs/2611.30983) | 2026-11 | 1 | [GitHub](https://github.com/yitong-qiao/MedUIGym) · ★ 1 |
 | [**Learning What to Change: State-Verified Reinforcement Learning for Educational Agents**](https://arxiv.org/abs/2611.30559) | 2026-11 | 0 | — |
@@ -228,7 +229,7 @@
 | [**SAEPO: Sparse-Autoencoder-Guided Credit Assignment for Policy Optimization**](https://arxiv.org/abs/2611.29936) | 2026-11 | 0 | — |
 | [**Reward Blindness: A Theoretical Framework for Diagnosing Reinforcement Learning Reward Limitations in Text-to-SQL**](https://arxiv.org/abs/2611.29930) | 2026-11 | 0 | — |
 | [**Particle Belief Representations for Reinforcement Learning under Partial Observability**](https://arxiv.org/abs/2611.29884) | 2026-11 | 0 | — |
-| [**MobileGrail: Learning Compact Guardrails for On-Device deployable Mobile GUI Agent Safety**](https://arxiv.org/abs/2611.29847) | 2026-11 | 0 | — |
+| [**MobileGrail: Learning Compact Guardrails for On-Device deployable Mobile GUI Agent Safety**](https://arxiv.org/abs/2611.29847) | 2026-11 | 1 | — |
 | [**CO-GRAFT: Attributing Reinforcement Learning Gains in Search Agents via Role-Level Policy Grafting**](https://arxiv.org/abs/2611.31185) | 2026-11 | 0 | — |
 | [**Can Latent Reasoning Drive LLM Outputs Without a Trace?**](https://arxiv.org/abs/2611.31015) | 2026-11 | 0 | — |
 | [**DelayOPSD: On-Policy Self-Distillation from a Synchronous Teacher for Real-time Asynchronous Policies**](https://arxiv.org/abs/2611.30534) | 2026-11 | 0 | [GitHub](https://github.com/present091/DelayOPSD) · ★ 1 |
@@ -241,12 +242,12 @@
 | [**From Rewarding What Models Say to How They Think: Attention Process Reward Model for LLM Reinforcement Learning**](https://arxiv.org/abs/2611.30627) | 2026-11 | 0 | — |
 | [**VADE: A Verifiable Agent Data Engine from Professional Sources**](https://arxiv.org/abs/2611.30202) | 2026-11 | 0 | [Project](https://tiger-ai-lab.github.io/VADE/) |
 | [**Precision-Aware Learning Rate Transfer Across Block Count in LLM Post-Training**](https://arxiv.org/abs/2611.31166) | 2026-11 | 0 | — |
-| [**RoboUniverse-10K: Toward the Scaling Era of Agentic Robotics via Real-to-Sim Environments**](https://arxiv.org/abs/2611.31002) | 2026-11 | 6 | [GitHub](https://github.com/Einsia/RoboUniverse-10K) · ★ 149 |
+| [**RoboUniverse-10K: Toward the Scaling Era of Agentic Robotics via Real-to-Sim Environments**](https://arxiv.org/abs/2611.31002) | 2026-11 | 6 | [GitHub](https://github.com/Einsia/RoboUniverse-10K) · ★ 150 |
 | [**One Phase Is Enough: Sim-to-Real Transfer with Direct Visual Reinforcement Learning**](https://arxiv.org/abs/2611.31588) | 2026-11 | 0 | [Project](https://jmarangola.github.io/one-phase-visual-rl/) |
-| [**Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation**](https://arxiv.org/abs/2611.31098) | 2026-11 | 3 | — |
-| [**ReWeave: Emergent Physical Task Topologies for Embodied Harness Optimization and Cross-Task Meta-Distillation**](https://arxiv.org/abs/2611.31053) | 2026-11 | 0 | [GitHub](https://github.com/xuyicheng-zju/ReWeave) · ★ 10 |
+| [**Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation**](https://arxiv.org/abs/2611.31098) | 2026-11 | 5 | — |
+| [**ReWeave: Emergent Physical Task Topologies for Embodied Harness Optimization and Cross-Task Meta-Distillation**](https://arxiv.org/abs/2611.31053) | 2026-11 | 1 | [GitHub](https://github.com/xuyicheng-zju/ReWeave) · ★ 10 |
 | [**Generalizing Agentic Robotics via Multi-Teacher On-Policy Distillation**](https://arxiv.org/abs/2611.30997) | 2026-11 | 0 | — |
-| [**AgentMoT: An Agentic Mixture-of-Transformers for End-to-End Autonomous Driving**](https://arxiv.org/abs/2611.30389) | 2026-11 | 2 | — |
+| [**AgentMoT: An Agentic Mixture-of-Transformers for End-to-End Autonomous Driving**](https://arxiv.org/abs/2611.30389) | 2026-11 | 3 | — |
 | [**Innata-0: A Native Embodied World System with Model-Agent Co-Design**](https://arxiv.org/abs/2611.30254) | 2026-11 | 0 | [GitHub](https://github.com/baai-eai/innata-framework-inference) · ★ 14 |
 | [**Calibrating World Action Models: From Adaptive System 2 Takeover to Self-Evolution**](https://arxiv.org/abs/2611.30188) | 2026-11 | 1 | — |
 | [**PushMimic: Learning Adaptive Humanoid Box Pushing via Dynamic Motion Augmentation and Reference Distillation**](https://arxiv.org/abs/2611.30077) | 2026-11 | 0 | [Project](https://silvery107.github.io/pushmimic/) |
@@ -298,7 +299,7 @@
 | [**Reducing Permutation Sensitivity in Multimodal Large Language Models via Shared Positions and Attention-Only Distillation**](https://arxiv.org/abs/2611.28612) | 2026-11 | 0 | — |
 | [**Muted Distillation: Sealing Reasoning from Teacher Unlocks Token-Efficient Agents**](https://arxiv.org/abs/2611.28445) | 2026-11 | 0 | — |
 | [**Understanding and Mitigating the Fragility of Self-Rewarding Optimization**](https://arxiv.org/abs/2611.28582) | 2026-11 | 0 | — |
-| [**SANA-Robot: Efficient World Action Model with Hybrid Memory**](https://arxiv.org/abs/2611.28943) | 2026-11 | 2 | [GitHub](https://github.com/NVlabs/Sana) · ★ 10,023 |
+| [**SANA-Robot: Efficient World Action Model with Hybrid Memory**](https://arxiv.org/abs/2611.28943) | 2026-11 | 2 | [GitHub](https://github.com/NVlabs/Sana) · ★ 10,031 |
 | [**Distilling Touch into Vision-Only Policies for Contact-Rich Manipulation**](https://arxiv.org/abs/2611.28697) | 2026-11 | 0 | [GitHub](https://github.com/PIER-Lab/SimpleTouch) · ★ 50 |
 | [**AgriManager: A Framework and Benchmark for LLM-RL Generalization in Agricultural Management**](https://arxiv.org/abs/2611.28844) | 2026-11 | 0 | [GitHub](https://github.com/AgriManager-Framework/AgriManager) · ★ 0 |
 | [**DRAM: Memory-Efficient Muon via Rank Reallocation in Principal-Random Subspaces**](https://arxiv.org/abs/2611.28595) | 2026-11 | 1 | — |
@@ -314,12 +315,12 @@
 | [**NavTTT: Adaptive Parametric Memory via Hierarchical Test-Time Training for Vision-and-Language Navigation**](https://arxiv.org/abs/2611.27219) | 2026-11 | 0 | [Project](https://gamepeopleplay.github.io/NavTTT/) |
 | [**Correct Precedents Induce Policy Violations in On-Device LLM Agents**](https://arxiv.org/abs/2611.27216) | 2026-11 | 0 | — |
 | [**MemOnce: A Scalable Memory Architecture for Large Language Models**](https://arxiv.org/abs/2611.27973) | 2026-11 | 0 | [GitHub](https://github.com/Clare-Nie/MemOnce) · ★ 44 |
-| [**Composable Soft-Prompt Distillation of RL Experts: Toward Continual Post-Training**](https://arxiv.org/abs/2611.27376) | 2026-11 | 0 | — |
+| [**Composable Soft-Prompt Distillation of RL Experts: Toward Continual Post-Training**](https://arxiv.org/abs/2611.27376) | 2026-11 | 1 | — |
 | [**Beyond Future Views: Exploring Future-State World Models for Vision-Language Navigation**](https://arxiv.org/abs/2611.27418) | 2026-11 | 1 | — |
 | [**Learning from Incomplete Actions: Interval Motion Supervision for Vision-Language-Action Policies**](https://arxiv.org/abs/2611.27171) | 2026-11 | 0 | — |
 | [**FoRe: A Force-Guided Framework for Autonomous Grasp Recovery in Vision-Language-Action Models**](https://arxiv.org/abs/2611.27011) | 2026-11 | 0 | — |
 | [**Efficient Natural Language to Temporal Logic Translation for Real-Time Physical AI**](https://arxiv.org/abs/2611.27489) | 2026-11 | 0 | — |
-| [**Language Model Harnesses can be Compositional Generalizers**](https://arxiv.org/abs/2611.28298) | 2026-11 | 1 | [GitHub](https://github.com/alexzhang13/harness-cg) · ★ 35 |
+| [**Language Model Harnesses can be Compositional Generalizers**](https://arxiv.org/abs/2611.28298) | 2026-11 | 1 | [GitHub](https://github.com/alexzhang13/harness-cg) · ★ 36 |
 | [**When Students Fail to Learn from Teachers: Learning Dynamics of On-Policy Distillation**](https://arxiv.org/abs/2611.27125) | 2026-11 | 0 | — |
 | [**Writing Weights or Training Them? Spatial Reasoning through Weight-Space Programming and Low-Rank Adaptation**](https://arxiv.org/abs/2611.27089) | 2026-11 | 1 | — |
 | [**Model Carving: Training Transformers That Optimize Their Own Topology**](https://arxiv.org/abs/2611.27962) | 2026-11 | 0 | [Project](https://kadenzheng.com/model-carving/) |
@@ -387,8 +388,8 @@
 | [**Thinking Fast, Anywhere: One System-1 for the Decision Points of Any Agent Workflow**](https://arxiv.org/abs/2611.23751) | 2026-11 | 1 | [GitHub](https://github.com/middle-chunjie/AnyS1) · ★ 56 |
 | [**Openhagen Worlds: Calibrated Environments for Measuring and Training Scientific Discovery Agents**](https://arxiv.org/abs/2611.24711) | 2026-11 | 1 | [Project](https://eval.openhagen.ai) |
 | [**Piccolo: Co-Evolving Decision Models and Data through Recursive Self-Improvement**](https://arxiv.org/abs/2611.24651) | 2026-11 | 0 | [GitHub](https://github.com/agentscope-ai/Piccolo) · ★ 89 |
-| [**BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization**](https://arxiv.org/abs/2611.24578) | 2026-11 | 0 | [GitHub](https://github.com/beita6969/BaseRSI) · ★ 72 |
-| [**AeroRSI: Recursive Self-Improvement for Aerial Vision-Language Navigation**](https://arxiv.org/abs/2611.24077) | 2026-11 | 0 | [GitHub](https://github.com/starsholic/AeroRSI) · ★ 24 |
+| [**BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization**](https://arxiv.org/abs/2611.24578) | 2026-11 | 0 | [GitHub](https://github.com/beita6969/BaseRSI) · ★ 73 |
+| [**AeroRSI: Recursive Self-Improvement for Aerial Vision-Language Navigation**](https://arxiv.org/abs/2611.24077) | 2026-11 | 0 | [GitHub](https://github.com/starsholic/AeroRSI) · ★ 25 |
 | [**How Complete Must an Environment Be to Train a Capable GUI Agent?**](https://arxiv.org/abs/2611.23946) | 2026-11 | 0 | — |
 | [**In Situ Training of Optical Neural Networks by Coding Agents**](https://arxiv.org/abs/2611.23875) | 2026-11 | 0 | [Project](https://ioguz.github.io/optics-as-code/) |
 | [**Verify2Act: Critic-Guided Latent World Models for Verifying Language-Conditioned Manipulation Plans**](https://arxiv.org/abs/2611.25243) | 2026-11 | 0 | — |
@@ -399,7 +400,7 @@
 | [**A Hierarchical Onboard Vision-Language-Navigation Framework for Aerial Robots in Complex Environments**](https://arxiv.org/abs/2611.23930) | 2026-11 | 0 | [Project](https://wyz000.github.io/VLN-AR/) |
 | [**LAGR: Language-Aware Grasp Re-Ranking for Task Oriented Grasping**](https://arxiv.org/abs/2611.23858) | 2026-11 | 0 | — |
 | [**CoT-WAM: Collaborative Training of Vision-Language Models and World-Action Models via Plan Latents**](https://arxiv.org/abs/2611.23803) | 2026-11 | 0 | [GitHub](https://github.com/jhz1192/CoT-WAM) · ★ 2 |
-| [**TrajWAM: Trajectory-Conditioned Future Learning for Vision-Language Driving**](https://arxiv.org/abs/2611.24192) | 2026-11 | 0 | [GitHub](https://github.com/FangWD520/TrajWAM) · ★ 1 |
+| [**TrajWAM: Trajectory-Conditioned Future Learning for Vision-Language Driving**](https://arxiv.org/abs/2611.24192) | 2026-11 | 0 | [GitHub](https://github.com/FangWD520/TrajWAM) · ★ 2 |
 | [**Rethinking Fixed-Horizon Latent Reasoning**](https://arxiv.org/abs/2611.24001) | 2026-11 | 0 | — |
 | [**Kernel Ridge Attention: Nonlinear Memory with Selective Forgetting**](https://arxiv.org/abs/2611.23896) | 2026-11 | 0 | — |
 | [**Communicative On-Policy Distillation: Distilling Black-Box Teacher Capabilities through Communication for Long-Horizon Tasks**](https://arxiv.org/abs/2611.23673) | 2026-11 | 0 | [Project](https://liruiluo.github.io/communicative-opsd/) |
@@ -422,7 +423,7 @@
 | [**EviDARL: Evidence-Centric Dual-Agent Reasoning via Alternating Reinforcement Learning for Multi-Table Question Answering**](https://arxiv.org/abs/2611.22310) | 2026-11 | 0 | — |
 | [**Learning to Edit IFC Building Models: Verifiable Checkers as the Training Signal for Dependency-Aware Editing Agents**](https://arxiv.org/abs/2611.22307) | 2026-11 | 0 | — |
 | [**TeleChat to Xing4: Advancing Frontier Agentic Models on Domestic Chips and Frameworks**](https://arxiv.org/abs/2611.22115) | 2026-11 | 1 | — |
-| [**Do LLM Agents Still Need to Be Told How to Self-Improve?**](https://arxiv.org/abs/2611.23219) | 2026-11 | 0 | [GitHub](https://github.com/ssundaram21/self-org) · ★ 6 |
+| [**Do LLM Agents Still Need to Be Told How to Self-Improve?**](https://arxiv.org/abs/2611.23219) | 2026-11 | 0 | [GitHub](https://github.com/ssundaram21/self-org) · ★ 7 |
 | [**Runtime Verification of Multiple Natural Language Criteria for Agent Governance**](https://arxiv.org/abs/2611.23074) | 2026-11 | 0 | — |
 | [**Learning Agent-Centric Vision-Language-Action World Models for Autonomous Driving**](https://arxiv.org/abs/2611.22880) | 2026-11 | 2 | — |
 | [**NexSight: Verifiable Tasks for Fine-Grained Agentic Long-Video Understanding**](https://arxiv.org/abs/2611.22790) | 2026-11 | 0 | — |
@@ -442,7 +443,7 @@
 | [**Eyes in the Update? Learning Where Rewards Land in Multimodal Reasoning**](https://arxiv.org/abs/2611.22438) | 2026-11 | 0 | — |
 | [**Perception into Imagination: Executable Memory for World Models**](https://arxiv.org/abs/2611.22294) | 2026-11 | 0 | — |
 | [**RLDE: A Reinforcement Learning Framework for Interpretable Iterative Document Editing**](https://arxiv.org/abs/2611.22039) | 2026-11 | 0 | — |
-| [**Distilling World Action Models for Efficient Bimanual Manipulation via Anchored Path Matching**](https://arxiv.org/abs/2611.22592) | 2026-11 | 0 | [GitHub](https://github.com/JIAlonglong/Anchored-Path-Matching) · ★ 10 |
+| [**Distilling World Action Models for Efficient Bimanual Manipulation via Anchored Path Matching**](https://arxiv.org/abs/2611.22592) | 2026-11 | 1 | [GitHub](https://github.com/JIAlonglong/Anchored-Path-Matching) · ★ 10 |
 | [**VideoGym: An Adaptive RL Environment for Long-Video Agents**](https://arxiv.org/abs/2611.28102) | 2026-11 | 0 | — |
 | [**System 1 agents: a method for local, reliable and fast agentic AI**](https://arxiv.org/abs/2611.21053) | 2026-11 | 0 | [GitHub](https://github.com/eltzanis/SystemOneAgents) · ★ 16 |
 | [**SWE-OPD: On-Policy Distillation for Agentic Coding**](https://arxiv.org/abs/2611.21020) | 2026-11 | 1 | — |
@@ -479,7 +480,7 @@
 | [**Can an Agent Rethink What It Knows? Selective Scene Memory Updates in a Changing World**](https://arxiv.org/abs/2611.19227) | 2026-11 | 0 | — |
 | [**Ego2Sim2Humanoid: Agentic Real-to-Sim for Learning Loco-Manipulation VLAs without Robot Demonstrations**](https://arxiv.org/abs/2611.19196) | 2026-11 | 1 | [GitHub](https://github.com/robonana/ego2sim2humanoid) · ★ 2 |
 | [**SuperGlance: Driving at a Glance with a Vision-Language Model**](https://arxiv.org/abs/2611.19138) | 2026-11 | 0 | [GitHub](https://github.com/GuobaPei/SuperGlance) · ★ 9 |
-| [**RoboCoEvo: Expanding Robot Capabilities through Agent-Policy Co-Evolution**](https://arxiv.org/abs/2611.19081) | 2026-11 | 0 | — |
+| [**RoboCoEvo: Expanding Robot Capabilities through Agent-Policy Co-Evolution**](https://arxiv.org/abs/2611.19081) | 2026-11 | 1 | — |
 | [**Program Distillation: Transferring LLM Capability from System 2 to System 0**](https://arxiv.org/abs/2611.19461) | 2026-11 | 0 | — |
 | [**SARGO: Agreement-Gated Reinforcement and Suppression via On-Policy Self-Guidance for Visual Hallucination Mitigation**](https://arxiv.org/abs/2611.19388) | 2026-11 | 0 | — |
 | [**Policy Optimization With Multiple Verifiers via Pareto Rankings**](https://arxiv.org/abs/2611.19064) | 2026-11 | 0 | — |
@@ -492,9 +493,9 @@
 | [**Experts Across Schemas: Agent-Guided Mixture-of-Relational-Experts for Cross-Database Generalization**](https://arxiv.org/abs/2611.18315) | 2026-11 | 0 | — |
 | [**G-CAST: Governed Continual Self-Training for E-Commerce Agents under Evolving Demands**](https://arxiv.org/abs/2611.17814) | 2026-11 | 0 | — |
 | [**AutoRL: A Multi-Agent System towards Autonomous Reinforcement Learning**](https://arxiv.org/abs/2611.17790) | 2026-11 | 0 | — |
-| [**Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agent**](https://arxiv.org/abs/2611.18397) | 2026-11 | 4 | — |
+| [**Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agent**](https://arxiv.org/abs/2611.18397) | 2026-11 | 6 | — |
 | [**CarryOn: Learning What to Keep in Context for Long-Horizon LLM Agents**](https://arxiv.org/abs/2611.17808) | 2026-11 | 0 | — |
-| [**LuthorSQL: A One-Pass Text-to-SQL Model as System 1 for a Slower LLM Agent**](https://arxiv.org/abs/2611.17780) | 2026-11 | 0 | [GitHub](https://github.com/IAMIbrahimmemon/luthorsql) · ★ 1 |
+| [**LuthorSQL: A One-Pass Text-to-SQL Model as System 1 for a Slower LLM Agent**](https://arxiv.org/abs/2611.17780) | 2026-11 | 0 | [GitHub](https://github.com/IAMIbrahimmemon/luthorsql) · ★ 2 |
 | [**RAG-FGO: Dynamic Optimization of Query-Rewriting Agents for Generative RAG**](https://arxiv.org/abs/2611.17788) | 2026-11 | 0 | — |
 | [**ESI: An Embodied Self-Improvement Flywheel for LLM-VLA Agents**](https://arxiv.org/abs/2611.18176) | 2026-11 | 4 | — |
 | [**Bring Back Language to Actions: Restoring VLM capabilities in VLA Models via Parameter Merging**](https://arxiv.org/abs/2611.18891) | 2026-11 | 0 | — |
@@ -515,7 +516,7 @@
 | [**Experience-Handoff Reinforcement Learning for Recursive Self-Improvement**](https://arxiv.org/abs/2611.16409) | 2026-11 | 0 | — |
 | [**Agentic-Teacher: An Agentic Data Engine for Failure-Driven VLA Post-Training**](https://arxiv.org/abs/2611.17394) | 2026-11 | 6 | — |
 | [**HEIR: Harness Egocentric Intent for Human-Robot Interactions**](https://arxiv.org/abs/2611.17238) | 2026-11 | 0 | — |
-| [**Physics of Language Models: Part 4.2, Canon Layers at Scale where Synthetic Pretraining Resonates in Reality**](https://arxiv.org/abs/2611.24963) | 2026-11 | 1 | [GitHub](https://github.com/facebookresearch/PhysicsLM4) · ★ 368 |
+| [**Physics of Language Models: Part 4.2, Canon Layers at Scale where Synthetic Pretraining Resonates in Reality**](https://arxiv.org/abs/2611.24963) | 2026-11 | 1 | [GitHub](https://github.com/facebookresearch/PhysicsLM4) · ★ 369 |
 | [**Reward-Driven Collider Physics Challenges for Self-Improving Agentic AI via Reinforcement Learning**](https://arxiv.org/abs/2611.15885) | 2026-11 | 0 | — |
 | [**MemCredit: From Relevance to Utility for Decision-Time Memory in Long-Horizon Web Agents**](https://arxiv.org/abs/2611.15600) | 2026-11 | 0 | — |
 | [**Trained on What Screen Readers Cannot Read: Accessibility Debt in the GUI Corpora Behind Computer-Use Agents**](https://arxiv.org/abs/2611.16107) | 2026-11 | 0 | — |
@@ -542,7 +543,7 @@
 | [**Steering Emergent Behavior in Multi-Agent LLM Systems via Information Networks**](https://arxiv.org/abs/2611.11714) | 2026-11 | 0 | — |
 | [**NCP: Verifier-Guided Optimization of Weight-Space Control Policies**](https://arxiv.org/abs/2611.13236) | 2026-11 | 1 | — |
 | [**Third Eye: Beyond Immediate Gains in Recursive Self-Improvement**](https://arxiv.org/abs/2611.12988) | 2026-11 | 0 | — |
-| [**InfraRSI: Harnessing Recursive Self-Improvement for Training Infrastructure**](https://arxiv.org/abs/2611.11558) | 2026-11 | 3 | [GitHub](https://github.com/TokenRhythm/InfraRSI) · ★ 119 |
+| [**InfraRSI: Harnessing Recursive Self-Improvement for Training Infrastructure**](https://arxiv.org/abs/2611.11558) | 2026-11 | 3 | [GitHub](https://github.com/TokenRhythm/InfraRSI) · ★ 120 |
 | [**Review the Episodes, Refine the Lessons: Simple Memory Evolution for Embodied Agents**](https://arxiv.org/abs/2611.11509) | 2026-11 | 2 | — |
 | [**JoMoHa: Joint Model--Harness Optimization with Reinforcement Learning**](https://arxiv.org/abs/2611.11499) | 2026-11 | 0 | — |
 | [**T2T Technical Report: Synthesizing GUI Agent Trajectories at Scale from Video Tutorials**](https://arxiv.org/abs/2611.18715) | 2026-11 | 0 | — |
@@ -550,7 +551,7 @@
 | [**What Broke & Why: Practical Lessons from Reinforcement Learning Post-Training**](https://arxiv.org/abs/2611.10844) | 2026-11 | 0 | — |
 | [**PatternBloom: Empowering Agentic RAG with Externalized RL-Distilled Graph Patterns**](https://arxiv.org/abs/2611.10477) | 2026-11 | 0 | [GitHub](https://github.com/EllenYiGe/PatternBloom) · ★ 1 |
 | [**BunshinRL: Whole-Workspace Forking for Agentic Reinforcement Learning Rollouts**](https://arxiv.org/abs/2611.10453) | 2026-11 | 2 | — |
-| [**Trustworthy Recursive Self-Improvement with Statistical Guarantees**](https://arxiv.org/abs/2611.10787) | 2026-11 | 5 | — |
+| [**Trustworthy Recursive Self-Improvement with Statistical Guarantees**](https://arxiv.org/abs/2611.10787) | 2026-11 | 6 | — |
 | [**REINS: A Self-Evolving Agent Harness for Real-Time Trajectory Planning**](https://arxiv.org/abs/2611.10748) | 2026-11 | 0 | [GitHub](https://github.com/ZhihongCui/REINS) · ★ 0 |
 | [**When Experience Becomes a Backdoor: Poisoning Self-Evolving LLM Agents via Failure-Aware Task Optimization**](https://arxiv.org/abs/2611.10542) | 2026-11 | 0 | [GitHub](https://github.com/ventr1c/BadEvolve) · ★ 0 |
 | [**Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction**](https://arxiv.org/abs/2611.10439) | 2026-11 | 0 | — |
@@ -595,7 +596,7 @@
 | [**Goal-Driven Autonomous Optical Experimentation via a Self-Recursive Hardware-Software Harness**](https://arxiv.org/abs/2611.04481) | 2026-11 | 0 | — |
 | [**Drift No More: Spectral Locking for Long-Horizon Open-Weight Multi-Agent AI**](https://arxiv.org/abs/2611.04315) | 2026-11 | 0 | — |
 | [**Harness-S: Learning from Sibling Harnesses for Generalizable Agent Training**](https://arxiv.org/abs/2611.04277) | 2026-11 | 0 | [GitHub](https://github.com/DeepExperience/Harness-S) · ★ 78 |
-| [**PyRUA-DataFarm: LLM Agent as a Cost-Efficient Teleoperator for Real-Ready Robot Data**](https://arxiv.org/abs/2611.05320) | 2026-11 | 6 | [GitHub](https://github.com/DAGroup-PKU/PyRUA-Lean) · ★ 386 |
+| [**PyRUA-DataFarm: LLM Agent as a Cost-Efficient Teleoperator for Real-Ready Robot Data**](https://arxiv.org/abs/2611.05320) | 2026-11 | 7 | [GitHub](https://github.com/DAGroup-PKU/PyRUA-Lean) · ★ 445 |
 | [**LLMs as MDP Designers: A Dependency-Aware Agentic Framework for Automated Robot Policy Generation**](https://arxiv.org/abs/2611.04974) | 2026-11 | 1 | — |
 | [**Shuffled OPSD: When Semantic Consistency Hurts On-Policy Self-Distillation?**](https://arxiv.org/abs/2611.04958) | 2026-11 | 0 | — |
 | [**Octopus: One Brain, Many Branches for Latent-KV Multi-Agent Reinforcement Learning**](https://arxiv.org/abs/2611.06956) | 2026-11 | 0 | — |
@@ -683,14 +684,14 @@
 | [**Distilling the Shape of Uncertainty: What On-Policy Distillation Learns and How to Predict It**](https://arxiv.org/abs/2610.39020) | 2026-10 | 1 | [GitHub](https://github.com/maybenotime/opd-esc) · ★ 1 |
 | [**On-Policy Self-Distillation with Teacher Evolution**](https://arxiv.org/abs/2610.38637) | 2026-10 | 1 | — |
 | [**WeVisCut: The Whole Editing Room in One Agent From Narration to Long-Form Video**](https://arxiv.org/abs/2610.38352) | 2026-10 | 1 | — |
-| [**Nemotron 3.5 Super and Lightning: Open, Efficient Mixture-of-Experts Hybrid Mamba-Transformer Models for Agentic AI**](https://arxiv.org/abs/2610.38095) | 2026-10 | 26 | — |
+| [**Nemotron 3.5 Super and Lightning: Open, Efficient Mixture-of-Experts Hybrid Mamba-Transformer Models for Agentic AI**](https://arxiv.org/abs/2610.38095) | 2026-10 | 27 | — |
 | [**CoSTA: Co-Evolving Self-Play Timeline Agents for Complex Temporal Knowledge Graph Question Answering**](https://arxiv.org/abs/2610.38450) | 2026-10 | 0 | — |
 | [**Two Birds with One Stone: Skill-Augmented Generation via Unified Retrieval and Utilization**](https://arxiv.org/abs/2610.38204) | 2026-10 | 0 | — |
 | [**ATI-OPD: Adaptive Teacher Intervention for Stable Long-Sequence On-Policy Distillation**](https://arxiv.org/abs/2610.38160) | 2026-10 | 0 | — |
 | [**How Much Do Teacher Bridges Matter in Interleaved On-Policy Distillation?**](https://arxiv.org/abs/2610.38383) | 2026-10 | 0 | — |
 | [**GARDEN: Generalist Autonomous Reward Design Through Evidence Navigation for Cooperative Multi-Agent Reinforcement Learning**](https://arxiv.org/abs/2610.37926) | 2026-10 | 1 | [GitHub](https://github.com/DoganUrgun/GARDEN) · ★ 1 |
 | [**Clearing the FoG: Training KG Agents to Retrieve the Evidence Behind Their Answers**](https://arxiv.org/abs/2610.37405) | 2026-10 | 0 | — |
-| [**WorkFactory: Turning Professional Intents into Executable Work for Scalable Agent Training**](https://arxiv.org/abs/2610.37161) | 2026-10 | 0 | [GitHub](https://github.com/IQuestLab/WorkFactory) · ★ 23 |
+| [**WorkFactory: Turning Professional Intents into Executable Work for Scalable Agent Training**](https://arxiv.org/abs/2610.37161) | 2026-10 | 0 | [GitHub](https://github.com/IQuestLab/WorkFactory) · ★ 24 |
 | [**Action-Value Calibration via Continuation Sharing for Long-Horizon Agentic Reinforcement Learning**](https://arxiv.org/abs/2610.37195) | 2026-10 | 0 | [GitHub](https://github.com/Yingjian-Chen/ConCal) · ★ 2 |
 | [**Agentic Backdoors via Pretraining Poisoning**](https://arxiv.org/abs/2610.37741) | 2026-10 | 5 | [GitHub](https://github.com/safety-research/agentic-backdoor) · ★ 26 |
 | [**EnvSched: Environment-Aware Scheduling for Rollout-Efficient Agent Reinforcement Learning**](https://arxiv.org/abs/2610.37609) | 2026-10 | 1 | — |
@@ -729,7 +730,7 @@
 | [**ParetoRSI-Gym: Can AI Agents Improve Language Models Across Multiple Domains?**](https://arxiv.org/abs/2610.34386) | 2026-10 | 0 | — |
 | [**AndroidFlux: Evaluating and Reward Modeling Failure Recovery Capabilities in Mobile Use Multimodal Agents**](https://arxiv.org/abs/2610.34384) | 2026-10 | 1 | — |
 | [**Steering the Teacher: Improving On-Policy Self-Distillation for Thinking Models**](https://arxiv.org/abs/2610.34005) | 2026-10 | 1 | — |
-| [**Build, Don't Play: Self-Improving LLM Research Agents Develop a Hearthstone Battlegrounds AI That Rivals Top Players**](https://arxiv.org/abs/2610.33845) | 2026-10 | 2 | [GitHub](https://github.com/MCG-NJU/AutoTavern) · ★ 373 |
+| [**Build, Don't Play: Self-Improving LLM Research Agents Develop a Hearthstone Battlegrounds AI That Rivals Top Players**](https://arxiv.org/abs/2610.33845) | 2026-10 | 2 | [GitHub](https://github.com/MCG-NJU/AutoTavern) · ★ 378 |
 | [**More: Mode-Optimized Reasoning with Self-Adaptive Effort for Self-Evolving Agents**](https://arxiv.org/abs/2610.33684) | 2026-10 | 0 | — |
 | [**ProtAgent: Post-Training Compact Protein Tool Agents with Interaction-Level Credit Assignment**](https://arxiv.org/abs/2610.33746) | 2026-10 | 0 | — |
 | [**RSI Arena: Towards Recursive Self-Improvement with Human Feedback**](https://arxiv.org/abs/2610.33624) | 2026-10 | 4 | [Project](https://rsiarena.org) |
@@ -763,7 +764,7 @@
 | [**MELD: Recursive Self-Improvement via Hierarchical Coordination for Multi-Agent Scientific Discovery**](https://arxiv.org/abs/2610.24454) | 2026-10 | 2 | — |
 | [**Train Locally, Learn Together: Distributed Multi-Agent Training via ADMM**](https://arxiv.org/abs/2610.24380) | 2026-10 | 0 | — |
 | [**Arctic-SWE: Revisiting the Long Horizon Agent Training by Modeling-System Co-Design**](https://arxiv.org/abs/2610.24914) | 2026-10 | 2 | — |
-| [**Self-Evolving Coding Agents via Harness-Policy Optimization**](https://arxiv.org/abs/2610.22791) | 2026-10 | 6 | [GitHub](https://github.com/MSR-Orchard/Self-HPO) · ★ 76 |
+| [**Self-Evolving Coding Agents via Harness-Policy Optimization**](https://arxiv.org/abs/2610.22791) | 2026-10 | 6 | [GitHub](https://github.com/MSR-Orchard/Self-HPO) · ★ 77 |
 | [**Not Every User Says It All: Training Tool-Using Agents Beyond Ideal Simulated Users**](https://arxiv.org/abs/2610.24294) | 2026-10 | 2 | — |
 | [**Self-Improving Video-to-Action Models**](https://arxiv.org/abs/2610.24177) | 2026-10 | 0 | — |
 | [**WebCoder: Scaling General Frontend Development with Artifact-Grounded Agentic Reinforcement Learning**](https://arxiv.org/abs/2610.23104) | 2026-10 | 1 | — |
@@ -781,7 +782,7 @@
 | [**Coupled Harness--Model Evolution for Scientific Equation Discovery**](https://arxiv.org/abs/2610.17740) | 2026-10 | 0 | — |
 | [**Drafting Agents, Not Just Tokens: Speculative Recursive Self-Improvement for Agentic Systems**](https://arxiv.org/abs/2610.16491) | 2026-10 | 10 | [GitHub](https://github.com/SpecRSI-GPR/SpecRSI) · ★ 7 |
 | [**Proactive Agentic Orchestration**](https://arxiv.org/abs/2610.13485) | 2026-10 | 0 | [GitHub](https://github.com/XueyangFeng/POrchestra) · ★ 4 |
-| [**RSI-Anything: Unlocking Recursive Self-Improvement with World Models**](https://arxiv.org/abs/2610.13912) | 2026-10 | 6 | [GitHub](https://github.com/Gen-Verse/RSI-Anything) · ★ 1,244 |
+| [**RSI-Anything: Unlocking Recursive Self-Improvement with World Models**](https://arxiv.org/abs/2610.13912) | 2026-10 | 6 | [GitHub](https://github.com/Gen-Verse/RSI-Anything) · ★ 1,248 |
 | [**Harness Evolution Hits a Ceiling: When Weight Training Should Begin**](https://arxiv.org/abs/2610.11655) | 2026-10 | 6 | — |
 | [**Recursive Self-Improvement through Multi-Agent Self-Supervision**](https://arxiv.org/abs/2610.12176) | 2026-10 | 16 | — |
 | [**How Data Scales in Agentic Reinforcement Learning: Laws and Synthesis Strategies**](https://arxiv.org/abs/2610.23946) | 2026-10 | 0 | — |
@@ -801,41 +802,41 @@
 | [**Self-Play Pretraining with Zero Data**](https://arxiv.org/abs/2609.30063) | 2026-09 | 4 | — |
 | [**Breaking the Environment Wall: A Unified Framework for Preparing and Evolving Agent-Native Environments**](https://arxiv.org/abs/2609.29773) | 2026-09 | 2 | — |
 | [**Harness-Zero: Harness Distillation via Agent-as-Harness**](https://arxiv.org/abs/2609.24974) | 2026-09 | 18 | — |
-| [**FlashREINFORCE: Critic-Free Single-Rollout Asynchronous RL for Agentic Language Models**](https://arxiv.org/abs/2611.18627) | 2026-09 | 9 | [GitHub](https://github.com/NVIDIA-NeMo/labs-molt) · ★ 1,425 |
+| [**FlashREINFORCE: Critic-Free Single-Rollout Asynchronous RL for Agentic Language Models**](https://arxiv.org/abs/2611.18627) | 2026-09 | 9 | [GitHub](https://github.com/NVIDIA-NeMo/labs-molt) · ★ 1,428 |
 | [**NeoHorse-1: Towards Recursive Self-Improvement via Agentic Post-Training with Routing Harness**](https://arxiv.org/abs/2609.08183) | 2026-09 | 12 | [GitHub](https://github.com/TokenRhythm/NeoHorse) · ★ 1,718 |
 | [**Scrub Data: A Framework for Reproducible Data Curation with AI Coding Agents**](https://arxiv.org/abs/2611.28003) | 2026-09 | 1 | [GitHub](https://github.com/justinkay/scrubdata) · ★ 31 |
 | [**WHALE: A Simple Recipe for Joint Harness-Weight Optimization**](https://arxiv.org/abs/2609.00196) | 2026-08 | 28 | [GitHub](https://github.com/krafton-ai/WHALE) · ★ 71 |
 | [**Agent Lightning v1.0: Towards Harnessed Agentic RL**](https://arxiv.org/abs/2608.17528) | 2026-08 | 19 | — |
 | [**Self-Evolving Agents with Anytime-Valid Certificates**](https://arxiv.org/abs/2607.00871) | 2026-07 | 20 | — |
 | [**Single-Rollout Asynchronous Optimization for Agentic Reinforcement Learning**](https://arxiv.org/abs/2607.07508) | 2026-07 | 66 | — |
-| [**Kimi K3: Open Frontier Intelligence**](https://arxiv.org/abs/2607.24653) | 2026-07 | 659 | [GitHub](https://github.com/MoonshotAI/Kimi-K3) · ★ 9,178 |
-| [**Frontis-MA1: Training an AI4AI Model towards Recursive Self-Improvement in Machine Learning Engineering**](https://arxiv.org/abs/2607.28568) | 2026-07 | 26 | [GitHub](https://github.com/FrontisAI/OpenRSI) · ★ 947 |
+| [**Kimi K3: Open Frontier Intelligence**](https://arxiv.org/abs/2607.24653) | 2026-07 | 662 | [GitHub](https://github.com/MoonshotAI/Kimi-K3) · ★ 9,190 |
+| [**Frontis-MA1: Training an AI4AI Model towards Recursive Self-Improvement in Machine Learning Engineering**](https://arxiv.org/abs/2607.28568) | 2026-07 | 26 | [GitHub](https://github.com/FrontisAI/OpenRSI) · ★ 948 |
 | [**Autodata: An Agentic Data Scientist to Create High Quality Synthetic Data**](https://arxiv.org/abs/2606.25996) | 2026-06 | 36 | — |
-| [**AutoLLMResearch: Training Research Agents for Automating LLM Experiment Configuration - Learning from Cheap, Optimizing Expensive**](https://arxiv.org/abs/2605.11518) | 2026-05 | 8 | — |
+| [**AutoLLMResearch: Training Research Agents for Automating LLM Experiment Configuration - Learning from Cheap, Optimizing Expensive**](https://arxiv.org/abs/2605.11518) | 2026-05 | 9 | — |
 | [**TREX: Automating LLM Fine-tuning via Agent-Driven Tree-based Exploration**](https://arxiv.org/abs/2604.14116) | 2026-04 | 13 | — |
 | [**CAPO: Critic-Guided Action-Aligned Policy Optimization for Advancing LLM Agent Capabilities**](https://arxiv.org/abs/2604.18401) | 2026-04 | 19 | [GitHub](https://github.com/AgentR1/Agent-R1) · ★ 1,730 |
-| [**PostTrainBench: Can LLM Agents Automate LLM Post-Training?**](https://arxiv.org/abs/2603.08640) | 2026-03 | 141 | [GitHub](https://github.com/aisa-group/PostTrainBench) · ★ 634 |
+| [**PostTrainBench: Can LLM Agents Automate LLM Post-Training?**](https://arxiv.org/abs/2603.08640) | 2026-03 | 143 | [GitHub](https://github.com/aisa-group/PostTrainBench) · ★ 634 |
 | [**Hindsight Credit Assignment for Long-Horizon LLM Agents**](https://arxiv.org/abs/2603.08754) | 2026-03 | 90 | — |
-| [**ASI-Evolve: AI Accelerates AI**](https://arxiv.org/abs/2603.29640) | 2026-03 | 13 | [GitHub](https://github.com/GAIR-NLP/ASI-Evolve) · ★ 872 |
+| [**ASI-Evolve: AI Accelerates AI**](https://arxiv.org/abs/2603.29640) | 2026-03 | 13 | [GitHub](https://github.com/GAIR-NLP/ASI-Evolve) · ★ 873 |
 | [**Fast Catch-Up, Late Switching: Optimal Batch Size Scheduling via Functional Scaling Laws**](https://arxiv.org/abs/2602.14208) | 2026-02 | 12 | — |
 | [**Web Agent Agentic Reinforcement Learning Decision Model Under Multi-Cost and Failure Risk**](https://arxiv.org/abs/2610.23857) | 2026-01 | 8 | — |
 | [**Towards Execution-Grounded Automated AI Research**](https://arxiv.org/abs/2601.14525) | 2026-01 | 51 | [GitHub](https://github.com/NoviScl/Automated-AI-Researcher) · ★ 91 |
-| [**IterResearch: Rethinking Long-Horizon Agents with Interaction Scaling**](https://arxiv.org/abs/2511.07327) | 2025-11 | 58 | [GitHub](https://github.com/Alibaba-NLP/DeepResearch) · ★ 20,213 |
+| [**IterResearch: Rethinking Long-Horizon Agents with Interaction Scaling**](https://arxiv.org/abs/2511.07327) | 2025-11 | 58 | [GitHub](https://github.com/Alibaba-NLP/DeepResearch) · ★ 20,214 |
 | [**Stabilizing Off-Policy Training for Long-Horizon LLM Agent via Turn-Level Importance Sampling and Clipping-Triggered Normalization**](https://arxiv.org/abs/2511.20718) | 2025-11 | 16 | [GitHub](https://github.com/Cloud0723/SORL) · ★ 0 |
 | [**SALT: Step-level Advantage Assignment for Long-horizon Agents via Trajectory Graph**](https://arxiv.org/abs/2510.20022)<br><sub>Findings of the Association for Computational Linguistics: EACL 2026</sub> | 2025-10 | 41 | — |
 | [**LLM-Enhanced Self-Evolving Reinforcement Learning for Multi-Step E-Commerce Payment Fraud Risk Detection**](https://arxiv.org/abs/2509.18719) | 2025-09 | 12 | — |
 | [**AgentGym-RL: Training LLM Agents for Long-Horizon Decision Making through Multi-Turn Reinforcement Learning**](https://arxiv.org/abs/2509.08755) | 2025-09 | 129 | [GitHub](https://github.com/WooooDyy/AgentGym-RL) · ★ 897 |
-| [**AlphaEvolve: A coding agent for scientific and algorithmic discovery**](https://arxiv.org/abs/2506.13131) | 2025-06 | 1917 | — |
-| [**Group-in-Group Policy Optimization for LLM Agent Training**](https://arxiv.org/abs/2505.10978)<br><sub>Advances in Neural Information Processing Systems</sub> | 2025-05 | 731 | [GitHub](https://github.com/langfengQ/verl-agent) · ★ 2,474 |
+| [**AlphaEvolve: A coding agent for scientific and algorithmic discovery**](https://arxiv.org/abs/2506.13131) | 2025-06 | 1930 | — |
+| [**Group-in-Group Policy Optimization for LLM Agent Training**](https://arxiv.org/abs/2505.10978)<br><sub>Advances in Neural Information Processing Systems</sub> | 2025-05 | 732 | [GitHub](https://github.com/langfengQ/verl-agent) · ★ 2,476 |
 | [**Plan-and-Act: Improving Planning of Agents for Long-Horizon Tasks**](https://arxiv.org/abs/2503.09572)<br><sub>International Conference on Machine Learning</sub> | 2025-03 | 321 | [GitHub](https://github.com/SqueezeAILab/plan-and-act) · ★ 47 |
-| [**Reinforcement Learning for Long-Horizon Interactive LLM Agents**](https://arxiv.org/abs/2502.01600) | 2025-02 | 149 | — |
-| [**Self-rewarding language models**](https://proceedings.mlr.press/v235/yuan24d.html) | 2024-01 | 1310 | — |
-| [**Language Agent Tree Search Unifies Reasoning Acting and Planning in Language Models**](https://arxiv.org/abs/2310.04406)<br><sub>International Conference on Machine Learning</sub> | 2023-10 | 877 | [GitHub](https://github.com/andyz245/LanguageAgentTreeSearch) · ★ 871 |
-| [**Gorilla: Large Language Model Connected with Massive APIs**](https://arxiv.org/abs/2305.15334)<br><sub>Advances in Neural Information Processing Systems</sub> | 2023-05 | 2266 | [GitHub](https://github.com/ShishirPatil/gorilla) · ★ 13,099 |
-| [**Tree of Thoughts: Deliberate Problem Solving with Large Language Models**](https://arxiv.org/abs/2305.10601)<br><sub>Advances in Neural Information Processing Systems</sub> | 2023-05 | 8955 | [GitHub](https://github.com/princeton-nlp/tree-of-thought-llm) · ★ 6,097 |
-| [**Toolformer: Language Models Can Teach Themselves to Use Tools**](https://arxiv.org/abs/2302.04761)<br><sub>Advances in Neural Information Processing Systems</sub> | 2023-02 | 8711 | — |
-| [**ReAct: Synergizing Reasoning and Acting in Language Models**](https://arxiv.org/abs/2210.03629)<br><sub>International Conference on Learning Representations (ICLR)</sub> | 2022-10 | 15431 | [GitHub](https://github.com/ysymyth/ReAct) · ★ 4,314 |
-| [**STaR: Bootstrapping reasoning with reasoning**](https://proceedings.neurips.cc/paper_files/paper/2022/hash/639a9a172c044fbb64175b5fad42e9a5-Abstract-Conference.html)<br><sub>NeurIPS 2022</sub> | 2022-03 | 2422 | — |
-| [**Chain-Of-Thought Prompting Elicits Reasoning in Large Language Models**](https://arxiv.org/abs/2201.11903)<br><sub>Advances in Neural Information Processing Systems</sub> | 2022-01 | 41116 | [GitHub](https://github.com/jasonwei20/chain-of-thought-prompting) · ★ 41 |
+| [**Reinforcement Learning for Long-Horizon Interactive LLM Agents**](https://arxiv.org/abs/2502.01600) | 2025-02 | 150 | — |
+| [**Self-rewarding language models**](https://proceedings.mlr.press/v235/yuan24d.html) | 2024-01 | 1316 | — |
+| [**Language Agent Tree Search Unifies Reasoning Acting and Planning in Language Models**](https://arxiv.org/abs/2310.04406)<br><sub>International Conference on Machine Learning</sub> | 2023-10 | 878 | [GitHub](https://github.com/andyz245/LanguageAgentTreeSearch) · ★ 870 |
+| [**Gorilla: Large Language Model Connected with Massive APIs**](https://arxiv.org/abs/2305.15334)<br><sub>Advances in Neural Information Processing Systems</sub> | 2023-05 | 2273 | [GitHub](https://github.com/ShishirPatil/gorilla) · ★ 13,104 |
+| [**Tree of Thoughts: Deliberate Problem Solving with Large Language Models**](https://arxiv.org/abs/2305.10601)<br><sub>Advances in Neural Information Processing Systems</sub> | 2023-05 | 9004 | [GitHub](https://github.com/princeton-nlp/tree-of-thought-llm) · ★ 6,095 |
+| [**Toolformer: Language Models Can Teach Themselves to Use Tools**](https://arxiv.org/abs/2302.04761)<br><sub>Advances in Neural Information Processing Systems</sub> | 2023-02 | 8747 | — |
+| [**ReAct: Synergizing Reasoning and Acting in Language Models**](https://arxiv.org/abs/2210.03629)<br><sub>International Conference on Learning Representations (ICLR)</sub> | 2022-10 | 15595 | [GitHub](https://github.com/ysymyth/ReAct) · ★ 4,314 |
+| [**STaR: Bootstrapping reasoning with reasoning**](https://proceedings.neurips.cc/paper_files/paper/2022/hash/639a9a172c044fbb64175b5fad42e9a5-Abstract-Conference.html)<br><sub>NeurIPS 2022</sub> | 2022-03 | 2432 | — |
+| [**Chain-Of-Thought Prompting Elicits Reasoning in Large Language Models**](https://arxiv.org/abs/2201.11903)<br><sub>Advances in Neural Information Processing Systems</sub> | 2022-01 | 41163 | [GitHub](https://github.com/jasonwei20/chain-of-thought-prompting) · ★ 41 |
 
 [← All collections](README.md) · [Repository overview](../README.md)

@@ -1,8 +1,16 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "cadence": "Weekly news picks, refreshed every Monday alongside citation rankings.",
   "selection": "The top stories from the trailing 30 days, scored on publisher authority, discussion volume, whether a concrete verifiable result is reported, whether it changes what agent builders do now, whether an artifact was released, and expected durability. Only primary sources are cited, and performance claims remain attributed to their publishers.",
   "items": [
+    {
+      "date": "2026-12-11",
+      "kind": "Model release",
+      "source": "OpenAI",
+      "title": "Introducing GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "why": "OpenAI releases its 1.05M-context flagship with native audio and video understanding, 25% faster API serving at unchanged $8/$40 pricing, and a new persistent mode in Codex and the Responses API that runs autonomously for hours to over a day. OpenAI reports 67.3% on Terminal-Bench 4.1 (at one-tenth Claude Fable 5.2's task cost), 78.9% on Terminal-Bench-Science, and persistent-mode jumps to 76.5% on KernelGen 1P and 78.5% on internal open math research."
+    },
     {
       "date": "2026-12-08",
       "kind": "Paper",
@@ -74,14 +82,6 @@
       "title": "Introducing Gemini 4 Neon",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
       "why": "Google reports 65.2% on Terminal-Bench 4.1, 75.8% on Agents’ Last Exam 1.1 and 70.5% on Terminal-Bench-Science. On SWE-sweep, it reports 12.8% with mini-SWE-agent versus 39% with Antigravity, underscoring the influence of the harness. The November 23 page update does not reset its November 18 launch date."
-    },
-    {
-      "date": "2026-11-17",
-      "kind": "Model release",
-      "source": "OpenAI",
-      "title": "Introducing GPT-6.2 Astra and Sol",
-      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
-      "why": "OpenAI releases its new frontier and efficient models in ChatGPT Work, Codex and the API. It reports Astra gains of 5.2 points on Agents’ Last Exam and 9 points on Terminal-Bench-Science versus GPT-6 Astra, at less than one third of the benchmark task cost."
     }
   ]
 }
