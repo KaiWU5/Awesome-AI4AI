@@ -2,10 +2,23 @@
 
 [← All collections](README.md) · [News and rankings](../README.md)
 
-**1305 papers** · Complete collection, newest first. Cross-collection papers appear once in each assigned collection.
+**1318 papers** · Complete collection, newest first. Cross-collection papers appear once in each assigned collection.
 
 | Paper | Date | Citations | Code |
 |:--|:--:|:--:|:--:|
+| [**SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks**](https://arxiv.org/abs/2612.21946) | 2026-12 | — | — |
+| [**From Tasks to Projects: Long-Horizon Software Engineering Agents**](https://arxiv.org/abs/2612.21569) | 2026-12 | — | — |
+| [**LangState: Evaluating What Multilingual Agent Memory Keeps After a Correction**](https://arxiv.org/abs/2612.21429) | 2026-12 | — | — |
+| [**RSI-Drift: Do Recursively Self-Improving Agents Evolve in the Right Direction When the World Changes?**](https://arxiv.org/abs/2612.21771) | 2026-12 | — | — |
+| [**CLOVER: Verifying Recursive Self-Improvement in Open-Ended Question Answering**](https://arxiv.org/abs/2612.21750) | 2026-12 | — | — |
+| [**Consensus Without Verification: When Does Multi-Agent Debate Outperform Majority Voting?**](https://arxiv.org/abs/2612.20577) | 2026-12 | — | — |
+| [**SILICONBENCH-V1.0: Benchmarking Agents on Full-Stack Front-to-Back Silicon Engineering**](https://arxiv.org/abs/2612.20526) | 2026-12 | — | — |
+| [**SWE-OpenHarmony: Benchmarking AI Coding Agents for Implementing OpenHarmony Apps**](https://arxiv.org/abs/2612.20489) | 2026-12 | — | — |
+| [**CAESR-Bench: Benchmarking Coding Agents for Executable Scene Replication**](https://arxiv.org/abs/2612.19738) | 2026-12 | — | — |
+| [**CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery**](https://arxiv.org/abs/2612.18102) | 2026-12 | — | — |
+| [**A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies**](https://arxiv.org/abs/2612.19026) | 2026-12 | — | — |
+| [**RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement**](https://arxiv.org/abs/2612.18769) | 2026-12 | — | [GitHub](https://github.com/hypervolve-ai/rsi-compass) · ★ 24 |
+| [**Beyond Recall: A Fine-Grained Multimodal Benchmark for Agent Memory across Images, Videos, and Documents**](https://arxiv.org/abs/2612.18117) | 2026-12 | — | — |
 | [**EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents**](https://arxiv.org/abs/2612.16826) | 2026-12 | 0 | — |
 | [**Screenshot or Text Memory for GUI Agents? Public Benchmarks Almost Never Test When Pixels Matter**](https://arxiv.org/abs/2612.16433) | 2026-12 | 0 | — |
 | [**MM-SkillBench & MM-SkillRouter: Benchmarking and Routing Multimodal Skills for Agents**](https://arxiv.org/abs/2612.17174) | 2026-12 | 0 | [GitHub](https://github.com/HiDream-ai/MM-SkillRouter) · ★ 3 |
@@ -18,7 +31,7 @@
 | [**AutoResearch Arena: An Evidence-Linked Benchmark for Auto-research Agents**](https://arxiv.org/abs/2612.10395) | 2026-12 | 0 | — |
 | [**Remembering Is Not Being Right: Long-Horizon Agents Hold State but Do Not Check It**](https://arxiv.org/abs/2612.11030) | 2026-12 | 0 | — |
 | [**DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?**](https://arxiv.org/abs/2612.10884) | 2026-12 | 0 | — |
-| [**RSI4S-Bench: Benchmarking Recursive Self-Improvement for Science**](https://arxiv.org/abs/2612.10785) | 2026-12 | 0 | [GitHub](https://github.com/PKU-YuanGroup/RSI4S) · ★ 31 |
+| [**RSI4S-Bench: Benchmarking Recursive Self-Improvement for Science**](https://arxiv.org/abs/2612.10785) | 2026-12 | 0 | [GitHub](https://github.com/PKU-YuanGroup/RSI4S) · ★ 32 |
 | [**More Than Just a Model: Evaluating the Effect of Agent Harnesses on Safety**](https://arxiv.org/abs/2612.09954) | 2026-12 | 0 | — |
 | [**RudderBench: Benchmarking Loss of Control in Autonomous Task Execution by LLM Agents**](https://arxiv.org/abs/2612.09477) | 2026-12 | 1 | — |
 | [**HER-Bench: Can Agents Build and Evolve a Research Agent Harness?**](https://arxiv.org/abs/2612.09903) | 2026-12 | 0 | [GitHub](https://github.com/kekekawaii2839/her-bench) · ★ 0 |
@@ -26,7 +39,7 @@
 | [**Waiting for Gödel: Do Self-Improving Agents Improve at Improving?**](https://arxiv.org/abs/2612.06167) | 2026-12 | 1 | — |
 | [**CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering Workflows**](https://arxiv.org/abs/2612.06015) | 2026-12 | 2 | — |
 | [**Cheap Date? Measuring The Cost of Agentic AI Romance Scam**](https://arxiv.org/abs/2612.06014) | 2026-12 | 0 | — |
-| [**TraceMetis: Towards Agent Comprehensibility**](https://arxiv.org/abs/2612.05953) | 2026-12 | 0 | [GitHub](https://github.com/Tencent/TraceMetis) · ★ 66 |
+| [**TraceMetis: Towards Agent Comprehensibility**](https://arxiv.org/abs/2612.05953) | 2026-12 | 0 | [GitHub](https://github.com/Tencent/TraceMetis) · ★ 72 |
 | [**Diagnosing State Validity in Agent-Generated Code**](https://arxiv.org/abs/2612.05893) | 2026-12 | 0 | — |
 | [**Trace-Aligned Diagnostics for Agentic AI Pipelines**](https://arxiv.org/abs/2612.05659) | 2026-12 | 0 | — |
 | [**HarnessTax: How Much Does the Harness Matter for Coding Agents?**](https://arxiv.org/abs/2612.05657) | 2026-12 | 1 | — |
@@ -79,7 +92,7 @@
 | [**Does Multi-Agent Debate Beat Sampling? Correction, Dependence and Measurement Error**](https://arxiv.org/abs/2612.04570) | 2026-12 | 0 | — |
 | [**LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems**](https://arxiv.org/abs/2612.03355) | 2026-12 | 2 | — |
 | [**Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research**](https://arxiv.org/abs/2612.03329) | 2026-12 | 3 | — |
-| [**RSI Bench: Measuring Whether AI Agents Can Improve Themselves**](https://labs.scale.com/blog/rsi-bench)<br><sub>Scale Labs</sub> | 2026-12 | — | [GitHub](https://github.com/scaleapi/rsi-benchmark) · ★ 168 |
+| [**RSI Bench: Measuring Whether AI Agents Can Improve Themselves**](https://labs.scale.com/blog/rsi-bench)<br><sub>Scale Labs</sub> | 2026-12 | — | [GitHub](https://github.com/scaleapi/rsi-benchmark) · ★ 169 |
 | [**Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?**](https://arxiv.org/abs/2612.04093) | 2026-12 | 0 | [GitHub](https://github.com/HeartyHaven/Bench-DoReMi) · ★ 3 |
 | [**Layer duplication and redundancy in Bielik models on Polish benchmarks: 4.5B, 7B and 11B**](https://arxiv.org/abs/2612.02900) | 2026-12 | 0 | — |
 | [**Teacher Replay: Effective and Verifiable Auditing of Prompt Use in Distilled Language Models**](https://arxiv.org/abs/2612.02822) | 2026-12 | 0 | [GitHub](https://github.com/ZhongliangGuo/TeacherReplay) · ★ 0 |
@@ -88,7 +101,7 @@
 | [**CUMath: A Benchmark for Evaluating LLM Step-by-Step Reasoning in Undergraduate Mathematics**](https://arxiv.org/abs/2612.02761) | 2026-12 | 0 | — |
 | [**Auditing VideoQA Benchmarks**](https://arxiv.org/abs/2612.02628) | 2026-12 | 1 | [Project](https://henrytsui000.github.io/AuditVideoQA/) |
 | [**Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents**](https://arxiv.org/abs/2612.02456) | 2026-12 | 0 | [Project](https://huggingface.co/datasets/John1208/InSite-Bench) |
-| [**Freehand: The Bitter Lesson Comes to Agent Harnesses**](https://arxiv.org/abs/2612.02442) | 2026-12 | 3 | [GitHub](https://github.com/microsoft/FreeHand) · ★ 11,372 |
+| [**Freehand: The Bitter Lesson Comes to Agent Harnesses**](https://arxiv.org/abs/2612.02442) | 2026-12 | 3 | [GitHub](https://github.com/microsoft/FreeHand) · ★ 11,932 |
 | [**The 48 Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent Advice**](https://arxiv.org/abs/2612.02409) | 2026-12 | 0 | — |
 | [**Benchmarks' First Exam: 13 Levels of AI Benchmarks**](https://arxiv.org/abs/2612.02337) | 2026-12 | 0 | — |
 | [**When Does Feedback Help? Evaluating Feedback for Iterative Refinement in Coding Agents**](https://arxiv.org/abs/2612.02313) | 2026-12 | 0 | — |
@@ -99,9 +112,9 @@
 | [**VideoCoEvo: Co-Evolving Diagnostic Policies and Solver Harnesses for Long-Video Understanding**](https://arxiv.org/abs/2612.01732) | 2026-12 | 0 | — |
 | [**DC-Bench: Does Agent Memory Keep What Decisions Depend On?**](https://arxiv.org/abs/2612.01503) | 2026-12 | 0 | [Project](https://dc-bench-memory.github.io/) |
 | [**3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities**](https://arxiv.org/abs/2612.01413) | 2026-12 | 2 | — |
-| [**MobSys1-Bench: Benchmarking Decision Models for Next-Location Prediction**](https://arxiv.org/abs/2612.01275) | 2026-12 | 0 | — |
+| [**MobSys1-Bench: Benchmarking Decision Models for Next-Location Prediction**](https://arxiv.org/abs/2612.01275) | 2026-12 | 1 | — |
 | [**Benchmarking Small Language Models for Legal Retrieval-Augmented Generation: Structural Validity, Citation Compliance, and Inference Efficiency**](https://arxiv.org/abs/2612.01130) | 2026-12 | 0 | — |
-| [**HandsOffBench: Can Agents Autonomously Complete Everyday Projects from Start to Finish?**](https://arxiv.org/abs/2612.01122) | 2026-12 | 0 | — |
+| [**HandsOffBench: Can Agents Autonomously Complete Everyday Projects from Start to Finish?**](https://arxiv.org/abs/2612.01122) | 2026-12 | 1 | — |
 | [**Do AI Systems Zone Out? Functional Homeostasis and Graceful Degradation in LLM Agents under Cognitive Load**](https://arxiv.org/abs/2612.01076) | 2026-12 | 0 | — |
 | [**SmartGridBench: MCP-Based Industrial Agent Benchmarking for Smart Grid Transformer Operations**](https://arxiv.org/abs/2612.00963) | 2026-12 | 0 | — |
 | [**Evaluating KV-Cache Eviction Policies for LLM Agents: The Effect on the Shared System Prompt**](https://arxiv.org/abs/2612.00909) | 2026-12 | 0 | [GitHub](https://github.com/hriday1231/agent-kv-eviction) · ★ 0 |
@@ -116,7 +129,7 @@
 | [**Benchmarking Membership Privacy Risks in Preference-Based LLM Post-Training**](https://arxiv.org/abs/2612.02551) | 2026-12 | 0 | — |
 | [**NNbench: Benchmarking White-Box Interpretability Systems**](https://arxiv.org/abs/2612.00974) | 2026-12 | 0 | — |
 | [**The Placebo Improvement: Stress-Testing False Claims by Autonomous Research Agents**](https://arxiv.org/abs/2612.02507) | 2026-11 | 0 | — |
-| [**MergeReady-Bench: Evaluating and Improving Coding Agents Beyond Test Passing**](https://arxiv.org/abs/2612.02506) | 2026-11 | 0 | [GitHub](https://github.com/relai-ai/agent-eval-loop) · ★ 243 |
+| [**MergeReady-Bench: Evaluating and Improving Coding Agents Beyond Test Passing**](https://arxiv.org/abs/2612.02506) | 2026-11 | 0 | [GitHub](https://github.com/relai-ai/agent-eval-loop) · ★ 250 |
 | [**FormalClaw: Reliable Agent Communication through Verification-Grounded Protocol**](https://arxiv.org/abs/2612.00411) | 2026-11 | 0 | — |
 | [**AuditMap: Self-Auditing Spatial Video Agents with Persistent Map**](https://arxiv.org/abs/2612.00260) | 2026-11 | 0 | [GitHub](https://github.com/weixingW/AuditMap) · ★ 1 |
 | [**AVCodeEdit: Benchmarking Coding Agents on Audio-Video Editing**](https://arxiv.org/abs/2611.41298) | 2026-11 | 1 | [Project](https://avcodeedit.github.io) |
@@ -138,7 +151,7 @@
 | [**FrontierCowork: Benchmarking LLM Agents at the Frontier of Real-World Professional Work**](https://arxiv.org/abs/2611.41685) | 2026-11 | 0 | — |
 | [**No Reset: Evaluating and Training Persistent Agents on Task Sequences**](https://arxiv.org/abs/2611.41417) | 2026-11 | 0 | [Project](https://romainfrog.github.io/no-reset/) |
 | [**Context2Agent Bench: Can an AI Agent Learn and Adapt to Changing Business Context?**](https://arxiv.org/abs/2611.40555) | 2026-11 | 0 | [GitHub](https://github.com/c2a-bench/c2a-bench) · ★ 10 |
-| [**WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation**](https://arxiv.org/abs/2611.41757) | 2026-11 | 0 | [GitHub](https://github.com/alibaba-damo-academy/WorldOlympiad) · ★ 70 |
+| [**WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation**](https://arxiv.org/abs/2611.41757) | 2026-11 | 0 | [GitHub](https://github.com/alibaba-damo-academy/WorldOlympiad) · ★ 71 |
 | [**Look Before You Jump In: A Closed-Loop Benchmark of Household Hazards for VLM Agents and VLAs**](https://arxiv.org/abs/2611.41406) | 2026-11 | 1 | [GitHub](https://github.com/TrustAIRLab/LBJ-Bench) · ★ 0 |
 | [**RoboBuilder: A Precision Assembly Benchmark for Robot Foundation Models**](https://arxiv.org/abs/2611.41336) | 2026-11 | 0 | [Project](https://vineet2104.github.io/RoboBuilder/) |
 | [**Tracing the Decline in Harmful-Prompt Refusal During Post-Training**](https://arxiv.org/abs/2612.00274) | 2026-11 | 0 | — |
@@ -170,8 +183,8 @@
 | [**DSArena: Evaluating LLMs as Data Science Agents through Human Preferences**](https://arxiv.org/abs/2611.36888) | 2026-11 | 1 | — |
 | [**Crowded at the Frontier: Model Advantage and Herding among LLM Agents in the Minority Game**](https://arxiv.org/abs/2611.36764) | 2026-11 | 0 | — |
 | [**Bench the Weights: Can AI Agents Debug Neural Networks?**](https://arxiv.org/abs/2611.37936) | 2026-11 | 2 | [GitHub](https://github.com/Rhine-AI-Lab/BenchTheWeights) · ★ 8 |
-| [**What an RL agent relearns, retains and overlooks when its world is patched**](https://arxiv.org/abs/2611.37737) | 2026-11 | 0 | [GitHub](https://github.com/void-echo/sls2-rl) · ★ 1 |
-| [**When Does Temporal Grounding Help Video Reasoning?**](https://arxiv.org/abs/2611.37452) | 2026-11 | 1 | [GitHub](https://github.com/shuyansy/TGR-Reliance) · ★ 53 |
+| [**What an RL agent relearns, retains and overlooks when its world is patched**](https://arxiv.org/abs/2611.37737) | 2026-11 | 0 | [GitHub](https://github.com/void-echo/sls2-rl) · ★ 2 |
+| [**When Does Temporal Grounding Help Video Reasoning?**](https://arxiv.org/abs/2611.37452) | 2026-11 | 1 | [GitHub](https://github.com/shuyansy/TGR-Reliance) · ★ 54 |
 | [**EvidenceAgentBench: rubric-scored evaluation of LLM agents on clinical evidence synthesis**](https://arxiv.org/abs/2611.37125) | 2026-11 | 0 | — |
 | [**Spontaneous reasoning reorders language models' gains from chain-of-thought**](https://arxiv.org/abs/2611.37660) | 2026-11 | 0 | [GitHub](https://github.com/deanariel-md/spontaneous-reasoning) · ★ 0 |
 | [**To Optimize or Not to Optimize: When Input Optimization Helps and Hurts LLM Agents**](https://arxiv.org/abs/2611.37373) | 2026-11 | 0 | — |
@@ -194,7 +207,7 @@
 | [**AgriGym: Benchmarking Evidence-Grounded Tool-Use in Multimodal Agents for Agricultural Consultations**](https://arxiv.org/abs/2611.36217) | 2026-11 | 0 | — |
 | [**PSE: Analyzing Long-Horizon LLM Agents by Decomposing Tool Use into Planning, Selection, and Execution**](https://arxiv.org/abs/2611.36134) | 2026-11 | 0 | — |
 | [**LIVE: An LLM-assisted Multi-Image Visual Hallucination Evaluation Benchmark**](https://arxiv.org/abs/2611.35892) | 2026-11 | 0 | — |
-| [**DeltaScience: Benchmarking AI Agents on Real Scientific Problems**](https://arxiv.org/abs/2611.35868) | 2026-11 | 2 | [GitHub](https://github.com/deepmodeling/DeltaScience) · ★ 9 |
+| [**DeltaScience: Benchmarking AI Agents on Real Scientific Problems**](https://arxiv.org/abs/2611.35868) | 2026-11 | 2 | [GitHub](https://github.com/deepmodeling/DeltaScience) · ★ 11 |
 | [**Bayesian Evidence Fusion for Uncertainty Quantification of AI Agents**](https://arxiv.org/abs/2611.35777) | 2026-11 | 0 | — |
 | [**Multi-agent LLM consultation increases agreement but weakens it as a deferral signal in medical question answering**](https://arxiv.org/abs/2611.35773) | 2026-11 | 0 | — |
 | [**Fine-MFA: Towards Fine-grained Failure Attribution for Multimodal Agents**](https://arxiv.org/abs/2611.35768) | 2026-11 | 0 | — |
@@ -228,7 +241,7 @@
 | [**EvoLink-Bench: A Benchmark for Evaluating Self-Evolving Agents in Long-Horizon Interdependent Task Streams**](https://arxiv.org/abs/2611.34400) | 2026-11 | 0 | — |
 | [**Crucible: Evaluating LLM Agents in Executable Chemistry Research Environments**](https://arxiv.org/abs/2611.34254) | 2026-11 | 0 | — |
 | [**MedSkill-E$^{2}$: Evaluating and Evolving Skills for Medical Agents**](https://arxiv.org/abs/2611.34250) | 2026-11 | 0 | — |
-| [**PROVE: Mitigating Long-Horizon LLM Collusion with Reinforcement Learning from Verified Evidence**](https://arxiv.org/abs/2611.34215) | 2026-11 | 0 | [GitHub](https://github.com/Haochen-Luo/PROVE) · ★ 2 |
+| [**PROVE: Mitigating Long-Horizon LLM Collusion with Reinforcement Learning from Verified Evidence**](https://arxiv.org/abs/2611.34215) | 2026-11 | 0 | [GitHub](https://github.com/Haochen-Luo/PROVE) · ★ 3 |
 | [**Budget, Readout or Reasoning? Where Small Reasoning Models Lose Value in Auction Bidding**](https://arxiv.org/abs/2611.34068) | 2026-11 | 0 | [GitHub](https://github.com/DataismLab/bid-reasoning) · ★ 0 |
 | [**Keep or Roll Back? Out-of-Loop Judges for Self-Improving VLA and End-to-End Embodied Policies**](https://arxiv.org/abs/2611.33794) | 2026-11 | 0 | [GitHub](https://github.com/zilin-huang/SealedLoop) · ★ 1 |
 | [**Asset4D-Bench: Benchmarking Coding Agents for Editable 3D and 4D Reconstruction**](https://arxiv.org/abs/2611.33728) | 2026-11 | 0 | — |
@@ -359,7 +372,7 @@
 | [**CONCOR: Benchmarking Contrastive Decoding for Visual Hallucination Mitigation Beyond Final-Output Performance**](https://arxiv.org/abs/2611.30460) | 2026-11 | 0 | — |
 | [**When Does Reasoning Help Entity Disambiguation? Small LLMs In-Domain and Under Shift**](https://arxiv.org/abs/2611.30334) | 2026-11 | 0 | — |
 | [**VADE: A Verifiable Agent Data Engine from Professional Sources**](https://arxiv.org/abs/2611.30202) | 2026-11 | 0 | [Project](https://tiger-ai-lab.github.io/VADE/) |
-| [**RoboUniverse-10K: Toward the Scaling Era of Agentic Robotics via Real-to-Sim Environments**](https://arxiv.org/abs/2611.31002) | 2026-11 | 6 | [GitHub](https://github.com/Einsia/RoboUniverse-10K) · ★ 150 |
+| [**RoboUniverse-10K: Toward the Scaling Era of Agentic Robotics via Real-to-Sim Environments**](https://arxiv.org/abs/2611.31002) | 2026-11 | 6 | [GitHub](https://github.com/Einsia/RoboUniverse-10K) · ★ 153 |
 | [**FabricBench: A Standardized Policy Benchmark for Bimanual Fabric Manipulation with a Contact-Driven Deformable Simulator**](https://arxiv.org/abs/2611.31577) | 2026-11 | 0 | [Project](https://fabricbench.github.io/) |
 | [**Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness**](https://arxiv.org/abs/2611.31201) | 2026-11 | 1 | [GitHub](https://github.com/DravenALG/Embo-Harness) · ★ 91 |
 | [**WorldLeague: Benchmarking Physical Agency**](https://arxiv.org/abs/2611.30989) | 2026-11 | 2 | [GitHub](https://github.com/xyangzhou/WorldLeague) · ★ 27 |
@@ -412,7 +425,7 @@
 | [**LIBERO-MOR: A Multimodal Robustness Benchmark Across the Vision-Language-Action Pipeline**](https://arxiv.org/abs/2611.28867) | 2026-11 | 0 | — |
 | [**AgriManager: A Framework and Benchmark for LLM-RL Generalization in Agricultural Management**](https://arxiv.org/abs/2611.28844) | 2026-11 | 0 | [GitHub](https://github.com/AgriManager-Framework/AgriManager) · ★ 0 |
 | [**When a Permitted Action Completes a Forbidden Workflow: Designing Consequence-Oriented Approval for LLM Agents**](https://arxiv.org/abs/2611.28454) | 2026-11 | 0 | — |
-| [**Benchmarks' Last Exam**](https://arxiv.org/abs/2611.27622) | 2026-11 | 1 | [GitHub](https://github.com/ZekkiCat/Benchmarks-Last-Exam) · ★ 31 |
+| [**Benchmarks' Last Exam**](https://arxiv.org/abs/2611.27622) | 2026-11 | 1 | [GitHub](https://github.com/ZekkiCat/Benchmarks-Last-Exam) · ★ 38 |
 | [**$\gamma$-Scape: An Agent-Centric World for Mobile Embodied Intelligence**](https://arxiv.org/abs/2611.27306) | 2026-11 | 1 | — |
 | [**CoEvoBench: Can LLMs Drive Recursive Co-Evolution of Agentic Systems?**](https://arxiv.org/abs/2611.27116) | 2026-11 | 0 | [GitHub](https://github.com/AlibabaResearch/CoEvoBench) · ★ 6 |
 | [**Actions Speak Louder than Words: Stateful Privacy Sniffing of LLM Agents via Behavioral Covert Channels in Web Interactions**](https://arxiv.org/abs/2611.27046) | 2026-11 | 0 | — |
@@ -424,7 +437,7 @@
 | [**Schema-Validated LLM Workflows: A Benchmark Protocol and Comparative Evaluation Across Six Python Implementations**](https://arxiv.org/abs/2611.27106) | 2026-11 | 0 | [GitHub](https://github.com/ULDataProfessor/schema-validated-llm-workflows) · ★ 0 |
 | [**Separating Automation Gains from Agent Contributions in AI-Assisted Model Validation**](https://arxiv.org/abs/2611.27094) | 2026-11 | 0 | — |
 | [**Exercised, Rarely Recovered: What Public Reports Say About Recovery in 50 AI Agent Harnesses and Runtimes**](https://arxiv.org/abs/2611.27090) | 2026-11 | 0 | — |
-| [**AutoOntologyBench: A Task-Grounded Benchmark for Agentic Knowledge Engineering**](https://arxiv.org/abs/2611.27734) | 2026-11 | 0 | [GitHub](https://github.com/VinyehShaw/AutoOntologyBench) · ★ 114 |
+| [**AutoOntologyBench: A Task-Grounded Benchmark for Agentic Knowledge Engineering**](https://arxiv.org/abs/2611.27734) | 2026-11 | 0 | [GitHub](https://github.com/VinyehShaw/AutoOntologyBench) · ★ 133 |
 | [**Mem-X: A Memory-Dependent Cross-Episode Benchmark for Vision-and-Language Navigation**](https://arxiv.org/abs/2611.27166) | 2026-11 | 0 | [GitHub](https://github.com/NJU-R-L-Group-Embodied-Lab/Mem-X) · ★ 5 |
 | [**Analysis of Multi-Client Inference Techniques for Vision-Language-Action Models**](https://arxiv.org/abs/2611.26944) | 2026-11 | 0 | — |
 | [**SLP-Bench: Evaluating and Improving Acoustic Claims of Reasoning Audio Language Models on Clinical Speech**](https://arxiv.org/abs/2611.27810) | 2026-11 | 0 | — |
@@ -458,7 +471,7 @@
 | [**Validation-driven Deployment of LLM Inference Platforms for Agentic Workloads**](https://arxiv.org/abs/2611.25905) | 2026-11 | 0 | — |
 | [**CompAct-Bench: A Benchmark for Working-Context Compaction in Long-Horizon Agent Tasks**](https://arxiv.org/abs/2611.25673) | 2026-11 | 1 | — |
 | [**SiliconGym: A Versatile Reinforcement Learning Environment for Agentic EDA**](https://arxiv.org/abs/2611.25658) | 2026-11 | 0 | — |
-| [**How Feedback-Free Self-Evolution Reshapes Agent Skills: A Systematic Study**](https://arxiv.org/abs/2611.25534) | 2026-11 | 0 | [GitHub](https://github.com/EnVision-Research/SkillDiff) · ★ 27 |
+| [**How Feedback-Free Self-Evolution Reshapes Agent Skills: A Systematic Study**](https://arxiv.org/abs/2611.25534) | 2026-11 | 0 | [GitHub](https://github.com/EnVision-Research/SkillDiff) · ★ 29 |
 | [**When Should a Voice Agent Speak? End-of-Turn Detection in Turkish**](https://arxiv.org/abs/2611.25489) | 2026-11 | 0 | — |
 | [**AppSci-Bench: Can LLMs Build AI Agents and Make Them Better?**](https://arxiv.org/abs/2611.25360) | 2026-11 | 0 | [GitHub](https://github.com/sanjari-orb/appsci-bench) · ★ 3 |
 | [**Pandora's Toolbox Or Why Agent Safety Cannot Be Verified**](https://arxiv.org/abs/2611.25325) | 2026-11 | 1 | — |
@@ -478,7 +491,7 @@
 | [**Realized versus Population Reliability: Anytime-Valid Self-Consistency Certification under Correlated Reasoning**](https://arxiv.org/abs/2611.26592) | 2026-11 | 0 | — |
 | [**The Stability Gap in Continual Reinforcement Learning**](https://arxiv.org/abs/2611.26252) | 2026-11 | 0 | — |
 | [**ChronoDossier: Long-Form Personas as Temporal Memory Representations**](https://arxiv.org/abs/2611.25407) | 2026-11 | 0 | [Project](https://anonymous.4open.science/r/ICLR_CHRONODOSSIER-4BCF) |
-| [**LocoMuJoCo: A Comprehensive Imitation Learning Benchmark for Whole-Body Control**](https://arxiv.org/abs/2611.26293) | 2026-11 | 1 | [GitHub](https://github.com/robfiras/loco-mujoco) · ★ 1,517 |
+| [**LocoMuJoCo: A Comprehensive Imitation Learning Benchmark for Whole-Body Control**](https://arxiv.org/abs/2611.26293) | 2026-11 | 1 | [GitHub](https://github.com/robfiras/loco-mujoco) · ★ 1,518 |
 | [**Measuring and Teaching Language Model Agents to Act on Delayed Consequences**](https://arxiv.org/abs/2611.28158) | 2026-11 | 0 | [Project](https://oroagents.com/benchmarks/smb-bench) |
 | [**What One Sample Cannot See: Why Fewer Denoising Steps Can Score Higher on Physics Benchmarks**](https://arxiv.org/abs/2611.25632) | 2026-11 | 1 | — |
 | [**MKA: Evaluating Multimodal Knowledge Agents on end-to-end professional tasks**](https://arxiv.org/abs/2611.25228) | 2026-11 | 1 | — |
@@ -488,16 +501,16 @@
 | [**Benchmarking LLM abilities on postdoc-level natural science problems**](https://arxiv.org/abs/2611.24321) | 2026-11 | 0 | — |
 | [**3D GameDev Arena: Benchmarking Coding Agents That Plan, Build, and Playtest extreme Long-Horizon Browser Games**](https://arxiv.org/abs/2611.24073) | 2026-11 | 2 | — |
 | [**A Capability Framework for Evaluating Agentic AI Platforms in Regulated Enterprises**](https://arxiv.org/abs/2611.24039) | 2026-11 | 0 | — |
-| [**RoboBuilder: Agentic Robot Co-Design with Real-world Video Feedback in the Loop**](https://arxiv.org/abs/2611.23855) | 2026-11 | 4 | [GitHub](https://github.com/ghadinehme/RoboBuilder) · ★ 13 |
+| [**RoboBuilder: Agentic Robot Co-Design with Real-world Video Feedback in the Loop**](https://arxiv.org/abs/2611.23855) | 2026-11 | 4 | [GitHub](https://github.com/ghadinehme/RoboBuilder) · ★ 15 |
 | [**Openhagen Worlds: Calibrated Environments for Measuring and Training Scientific Discovery Agents**](https://arxiv.org/abs/2611.24711) | 2026-11 | 1 | [Project](https://eval.openhagen.ai) |
 | [**Probing agent overeagerness in realistic settings with continuation audits**](https://arxiv.org/abs/2611.24491) | 2026-11 | 1 | — |
 | [**PIPETTE: Prompt Injection Purple-Teaming for Robust LLM Agents**](https://arxiv.org/abs/2611.24362) | 2026-11 | 0 | — |
 | [**AutoPI: Taxonomy-Guided Adaptive Red Teaming for Prompt Injection in LLM Agents**](https://arxiv.org/abs/2611.24313) | 2026-11 | 0 | [GitHub](https://github.com/stevendamianakis/autopi) · ★ 10 |
 | [**VideoACE: Benchmarking Agentic Video Understanding through High-Frame-Rate Actions**](https://arxiv.org/abs/2611.24184) | 2026-11 | 0 | — |
-| [**How Complete Must an Environment Be to Train a Capable GUI Agent?**](https://arxiv.org/abs/2611.23946) | 2026-11 | 0 | — |
+| [**How Complete Must an Environment Be to Train a Capable GUI Agent?**](https://arxiv.org/abs/2611.23946) | 2026-11 | 1 | — |
 | [**Safe Personal RSI: Evaluating and Repairing Personal-Agent Updates**](https://arxiv.org/abs/2611.23651) | 2026-11 | 0 | — |
 | [**Teaching VLMs What to Say, Not How to Reason: Rethinking Counterfactual Reasoning in Autonomous Driving**](https://arxiv.org/abs/2611.24376) | 2026-11 | 0 | [GitHub](https://github.com/OPhD-hahao/Rethink-CF) · ★ 5 |
-| [**Assessing Vision-Language Models for Early Prediction of Unsafe Situations in Robotics**](https://arxiv.org/abs/2611.24146) | 2026-11 | 0 | — |
+| [**Assessing Vision-Language Models for Early Prediction of Unsafe Situations in Robotics**](https://arxiv.org/abs/2611.24146) | 2026-11 | 1 | — |
 | [**ExecGap: Exploiting Command-Execution Gap for Patch Attacks on Vision-Language-Action Models**](https://arxiv.org/abs/2611.23714) | 2026-11 | 0 | — |
 | [**Modeling LLM Reasoning Dynamics with Structural Representations**](https://arxiv.org/abs/2611.23749) | 2026-11 | 0 | — |
 | [**Phantom Success, Silent Failure: Auditing the Success Checkers of Simulated Manipulation Benchmarks**](https://arxiv.org/abs/2611.25179) | 2026-11 | 0 | — |
@@ -546,7 +559,7 @@
 | [**Simplicity Goes Far: Auditing Prompt Optimizers with Demonstration-Conditioned Prompt Search**](https://arxiv.org/abs/2611.22605) | 2026-11 | 0 | [GitHub](https://github.com/bhc6/DCPS) · ★ 2 |
 | [**The Fragility of Reasoning-Importance Attribution for Pruning Language Models**](https://arxiv.org/abs/2611.22234) | 2026-11 | 0 | — |
 | [**Say Less, Hallucinate Less? Diagnosing and Restoring Object Coverage in Preference-Optimized Vision-Language Models**](https://arxiv.org/abs/2611.23179) | 2026-11 | 0 | — |
-| [**From Imperfective Paradox to Moorean Absurdity: Single-Chain Reasoning Lock-In and Multi-Candidate Verbalization Across Aspectual and Pragmatic Ambiguity**](https://arxiv.org/abs/2611.22188) | 2026-11 | 0 | [GitHub](https://github.com/asj252/llm-judgment-studies) · ★ 0 |
+| [**From Imperfective Paradox to Moorean Absurdity: Single-Chain Reasoning Lock-In and Multi-Candidate Verbalization Across Aspectual and Pragmatic Ambiguity**](https://arxiv.org/abs/2611.22188) | 2026-11 | 1 | [GitHub](https://github.com/asj252/llm-judgment-studies) · ★ 0 |
 | [**VidRouteBench: A Benchmark for Budgeted Video-Generation Routing**](https://arxiv.org/abs/2611.28099) | 2026-11 | 0 | — |
 | [**DiagTrace: An Interactive Benchmark for Clinical Decision Making**](https://arxiv.org/abs/2611.22009) | 2026-11 | 0 | — |
 | [**Eight in Ten LLMs Leak System-Prompt Secrets: Nevan, an Agentic Capture-the-Flag Study**](https://arxiv.org/abs/2611.21956) | 2026-11 | 0 | — |
@@ -554,7 +567,7 @@
 | [**Can Coding Agents Write and Transpile Unit Tests**](https://arxiv.org/abs/2611.21797) | 2026-11 | 0 | — |
 | [**Revisiting the Survival of Agent-Attributed Code: How Measurement Choices Decide the Verdict**](https://arxiv.org/abs/2611.21784) | 2026-11 | 0 | — |
 | [**Bookkeeping Is Not Judgement: EJBench, an Engineering Judgement Benchmark Built from a Conjugate Heat Transfer Design Campaign**](https://arxiv.org/abs/2611.21707) | 2026-11 | 0 | — |
-| [**SciResearch-Eval: Evaluating Scientific Judgment in Autonomous Experimental Agents**](https://arxiv.org/abs/2611.21541) | 2026-11 | 1 | [GitHub](https://github.com/Btwestyo/sciresearch-eval) · ★ 1 |
+| [**SciResearch-Eval: Evaluating Scientific Judgment in Autonomous Experimental Agents**](https://arxiv.org/abs/2611.21541) | 2026-11 | 1 | [GitHub](https://github.com/Btwestyo/sciresearch-eval) · ★ 2 |
 | [**Safe Resemblance, Silent Propagation: Limits of Text-Similarity Guardrails for AI Agent Safety**](https://arxiv.org/abs/2611.21520) | 2026-11 | 0 | — |
 | [**Harness Leverage Across Model Size: A Ladder of Five Local Agent Harnesses from 0.75B to 4.7B**](https://arxiv.org/abs/2611.21407) | 2026-11 | 0 | — |
 | [**Benchleaking Is Accelerating: Benchmark contamination has worsened sharply in the past month -- from post-training down to pre-training base models**](https://arxiv.org/abs/2611.21315) | 2026-11 | 1 | [GitHub](https://github.com/GAIR-NLP/Benchleaking) · ★ 5 |
@@ -581,13 +594,13 @@
 | [**Instructions Before Actions: Prospective and Retrospective Language Supervision for Driving Vision-Language-Action Data**](https://arxiv.org/abs/2611.20631) | 2026-11 | 0 | — |
 | [**Does the Model Use What It Cites? Counterfactual Tests of Grounded Reasoning Chains in Small Video-Language Models**](https://arxiv.org/abs/2611.21940) | 2026-11 | 0 | [GitHub](https://github.com/JugalGajjar/CausalSight) · ★ 1 |
 | [**Jev-as-a-Reward: Validating Probabilistic Safety Judges for Reinforcement Learning**](https://arxiv.org/abs/2611.20955) | 2026-11 | 1 | — |
-| [**Razavi-Bench: Tracking AI Progress in Analog Circuit Reasoning**](https://arxiv.org/abs/2611.20935) | 2026-11 | 1 | [GitHub](https://github.com/Arcadia-1/razavi-bench) · ★ 118 |
+| [**Razavi-Bench: Tracking AI Progress in Analog Circuit Reasoning**](https://arxiv.org/abs/2611.20935) | 2026-11 | 1 | [GitHub](https://github.com/Arcadia-1/razavi-bench) · ★ 120 |
 | [**Optimistic Verifiers Get Hacked: Reward Hacking Under an Exact Process Oracle**](https://arxiv.org/abs/2611.21538) | 2026-11 | 0 | — |
 | [**MemEmo: Evaluating Emotion in Memory Systems**](https://arxiv.org/abs/2611.20733) | 2026-11 | 0 | — |
 | [**Solver to System: LLM Reasoning Across Representations and Execution in Scientific Simulation**](https://arxiv.org/abs/2611.21964) | 2026-11 | 1 | — |
 | [**ExtremeDrive: A Real-World Dataset and Benchmark for Critical Driving**](https://arxiv.org/abs/2611.20574) | 2026-11 | 0 | — |
 | [**HydroMind: A Checkable Agent for Autonomous Hydrological Research**](https://arxiv.org/abs/2611.23323) | 2026-11 | 0 | — |
-| [**HEAMS: Holistic Evaluation of Agent Memory Systems**](https://arxiv.org/abs/2611.20144) | 2026-11 | 0 | [GitHub](https://github.com/milatechtransfer/heams) · ★ 15 |
+| [**HEAMS: Holistic Evaluation of Agent Memory Systems**](https://arxiv.org/abs/2611.20144) | 2026-11 | 0 | [GitHub](https://github.com/milatechtransfer/heams) · ★ 16 |
 | [**Interactive Structured Environment Scaling for Large Language Model Agentic Reasoning**](https://arxiv.org/abs/2611.19871) | 2026-11 | 0 | — |
 | [**When Facts Change, Which Decisions Break? Dependency-Aware Context Graphs for Agents**](https://arxiv.org/abs/2611.19859) | 2026-11 | 1 | — |
 | [**SWE-CoWork: Benchmarking Coding Agents as Digital Employees in Organizations**](https://arxiv.org/abs/2611.20218) | 2026-11 | 2 | — |
@@ -598,8 +611,8 @@
 | [**Risk-certified prompt optimization for LLM-as-a-judge guardrails**](https://arxiv.org/abs/2611.20156) | 2026-11 | 0 | — |
 | [**DynLimit: A Simulation Benchmark for Dynamics-Critical Planning and Control**](https://arxiv.org/abs/2611.19785) | 2026-11 | 0 | [GitHub](https://github.com/Yang2581/dynlimit) · ★ 1 |
 | [**A Hierarchical Statistical Framework for Evaluating Agent Reliability**](https://arxiv.org/abs/2611.19614) | 2026-11 | 0 | — |
-| [**Behavioral Assurance for Socially Deployed AI Agents**](https://arxiv.org/abs/2611.19564) | 2026-11 | 0 | — |
-| [**LLM Trading Agents Earn Beta, Not Alpha: A Look-Ahead-Free Benchmark**](https://arxiv.org/abs/2611.19530) | 2026-11 | 2 | [GitHub](https://github.com/jackson-cmd/risk-aware-trading-agents) · ★ 553 |
+| [**Behavioral Assurance for Socially Deployed AI Agents**](https://arxiv.org/abs/2611.19564) | 2026-11 | 1 | — |
+| [**LLM Trading Agents Earn Beta, Not Alpha: A Look-Ahead-Free Benchmark**](https://arxiv.org/abs/2611.19530) | 2026-11 | 3 | [GitHub](https://github.com/jackson-cmd/risk-aware-trading-agents) · ★ 555 |
 | [**Does a completed simulation run mean a usable urban wind result for AI agents?**](https://arxiv.org/abs/2611.19385) | 2026-11 | 0 | — |
 | [**One Run Is Not Enough: Reminding a small Gemma 4 coding agent of its last finding made no measurable difference in a paired test**](https://arxiv.org/abs/2611.19359) | 2026-11 | 0 | [GitHub](https://github.com/renorai/gemma4-memory-study) · ★ 0 |
 | [**Macro Control and Capability Evaluation of Black-Box World Models: A Two-Regime Framework for LLM-Agent Markets**](https://arxiv.org/abs/2611.19311) | 2026-11 | 0 | — |
@@ -665,7 +678,7 @@
 | [**Termination Lag: Coding Agents Solve Early but Stop Late**](https://arxiv.org/abs/2611.14960) | 2026-11 | 1 | — |
 | [**RSI-PDEbench: A Benchmark for Self-Improving Agents in PDE Solving**](https://arxiv.org/abs/2611.14949) | 2026-11 | 1 | — |
 | [**Trained on What Screen Readers Cannot Read: Accessibility Debt in the GUI Corpora Behind Computer-Use Agents**](https://arxiv.org/abs/2611.16107) | 2026-11 | 0 | — |
-| [**JustRUA: A Controlled Study of GPT-6 Robot-Use Agents**](https://arxiv.org/abs/2611.16009) | 2026-11 | 10 | [GitHub](https://github.com/ZefanW/JustRUA) · ★ 23 |
+| [**JustRUA: A Controlled Study of GPT-6 Robot-Use Agents**](https://arxiv.org/abs/2611.16009) | 2026-11 | 10 | [GitHub](https://github.com/ZefanW/JustRUA) · ★ 25 |
 | [**VibePrevisBench: Evaluating Agentic Coding for 4D Scene Generation in Blender**](https://arxiv.org/abs/2611.15789) | 2026-11 | 6 | [GitHub](https://github.com/vibeprevisbench/vibeprevisbench) · ★ 39 |
 | [**GHAgentCI: A Dataset of Coding-Agent Invocations in CI Workflow Histories**](https://arxiv.org/abs/2611.15522) | 2026-11 | 0 | — |
 | [**DecArena: Evaluating Large-Scale Decentralized Multi-Agent Collaboration**](https://arxiv.org/abs/2611.15521) | 2026-11 | 1 | — |
@@ -729,7 +742,7 @@
 | [**Agent Architecture Cost-Success Trade-offs: A Controlled Evaluation across Enterprise-Style SOPs**](https://arxiv.org/abs/2611.12953) | 2026-11 | 0 | — |
 | [**DFT-Agent Bench: Scaffold Effects and Execution Provenance in Autonomous DFT**](https://arxiv.org/abs/2611.10629) | 2026-11 | 0 | [Project](https://anonymous.4open.science/r/231e31re91287h/README.md) |
 | [**Towards Identity-Preserving LLM Agents under Model Transition**](https://arxiv.org/abs/2611.10628) | 2026-11 | 2 | — |
-| [**Agentic discrete-event simulation for manufacturing system design: an open 3D simulator, a benchmark and an industrial case**](https://arxiv.org/abs/2611.10602) | 2026-11 | 0 | [GitHub](https://github.com/simulean/SimuLean) · ★ 11 |
+| [**Agentic discrete-event simulation for manufacturing system design: an open 3D simulator, a benchmark and an industrial case**](https://arxiv.org/abs/2611.10602) | 2026-11 | 0 | [GitHub](https://github.com/simulean/SimuLean) · ★ 13 |
 | [**InfoOrgBench: Can Agents Turn Scattered Information into Coherent Hierarchies?**](https://arxiv.org/abs/2611.10600) | 2026-11 | 0 | — |
 | [**Sampling Is Not Curiosity: Why LLM Agents Should Investigate**](https://arxiv.org/abs/2611.10501) | 2026-11 | 0 | — |
 | [**Represented but Not Used: Value-Policy Dissociation in LLM Agents**](https://arxiv.org/abs/2611.10457) | 2026-11 | 0 | — |
@@ -821,7 +834,7 @@
 | [**Voluntary Servitude: Weaponized Safety Warning Mechanisms for Controlling AI Agents**](https://arxiv.org/abs/2611.04393) | 2026-11 | 0 | — |
 | [**When Debate Amplifies Risk: Social-Bias Vulnerabilities in Multi-Agent Safety Deliberation**](https://arxiv.org/abs/2611.04289) | 2026-11 | 0 | — |
 | [**When the Consumer Is an Agent: Execution-Grounded Service-Level Agreements**](https://arxiv.org/abs/2611.04182) | 2026-11 | 1 | — |
-| [**Prospective Memory for Proactive LLM Agents**](https://arxiv.org/abs/2611.05731) | 2026-11 | 0 | — |
+| [**Prospective Memory for Proactive LLM Agents**](https://arxiv.org/abs/2611.05731) | 2026-11 | 1 | — |
 | [**Cognitive Bias Signatures in Search-Equipped LLM Agents: A Stage-Resolved Analysis**](https://arxiv.org/abs/2611.05720) | 2026-11 | 0 | — |
 | [**ToolSpace: Scaling Tool-Centric Environment Synthesis for Long-Horizon Agents**](https://arxiv.org/abs/2611.05036) | 2026-11 | 3 | — |
 | [**Verifier strength does not buy discovery quality: a pre-registered two-domain test of LLM-based automated research, with post-hoc evidence pointing to proposer-pool composition**](https://arxiv.org/abs/2611.04420) | 2026-11 | 0 | — |
@@ -876,8 +889,8 @@
 | [**Can Large Language Model Agents Learn by Watching Tutorial Videos?**](https://arxiv.org/abs/2611.01460) | 2026-11 | 0 | — |
 | [**Decision Models as Policy Gates for Coding Agents: Explicit Policy Boundaries Improve Detection and Reduce False Alarms**](https://arxiv.org/abs/2611.02155) | 2026-11 | 2 | [GitHub](https://github.com/agentapprove/decision-policy-rules) · ★ 2 |
 | [**Multi-Agent Collusion and the J-Space**](https://arxiv.org/abs/2611.02153) | 2026-11 | 1 | — |
-| [**Switch-SWE: Do Coding Agents Hold Focus When Switching Between Unfinished Tasks?**](https://arxiv.org/abs/2611.02017) | 2026-11 | 1 | [GitHub](https://github.com/Miraclecsc/Switch-SWE) · ★ 27 |
-| [**RSI-Env: An Open-Ended Environment for Recursive Self-Improvement of Agents**](https://arxiv.org/abs/2611.01736) | 2026-11 | 4 | — |
+| [**Switch-SWE: Do Coding Agents Hold Focus When Switching Between Unfinished Tasks?**](https://arxiv.org/abs/2611.02017) | 2026-11 | 1 | [GitHub](https://github.com/Miraclecsc/Switch-SWE) · ★ 25 |
+| [**RSI-Env: An Open-Ended Environment for Recursive Self-Improvement of Agents**](https://arxiv.org/abs/2611.01736) | 2026-11 | 5 | — |
 | [**Decision-Centric Research: A Calibrated Decision Model and Benchmark for Scientific Agents**](https://arxiv.org/abs/2611.00774) | 2026-10 | 0 | — |
 | [**Designing Informative Actions: Action Construction for Long-Horizon Research Agents**](https://arxiv.org/abs/2611.00773) | 2026-10 | 1 | — |
 | [**When LLMs Modify Themselves: Convergence, Values, and Stopping in Iterative Self-Improvement**](https://arxiv.org/abs/2611.01304) | 2026-10 | 0 | — |
@@ -937,7 +950,7 @@
 | [**Before the Next Rollout: Diagnosing Skill Utility Shifts from Policy Updates**](https://arxiv.org/abs/2610.39358) | 2026-10 | 0 | — |
 | [**What Does "Now" Mean to Your Computer-Use Agent? Stale Screenshots, Page Loads, and Which Check to Run Before a Click**](https://arxiv.org/abs/2610.39282) | 2026-10 | 0 | [GitHub](https://github.com/multimodal-ai-engineering/preflight-bench) · ★ 1 |
 | [**When to Assist and What to Suggest: Joint Gating and Memory-Grounded Hint Generation in One Compact Decoder**](https://arxiv.org/abs/2610.40611) | 2026-10 | 0 | — |
-| [**Gym-Anything for Robotics: Scaling physical simulations with digital agents**](https://arxiv.org/abs/2610.40565) | 2026-10 | 6 | [Project](https://gym-anything.github.io/robotics) |
+| [**Gym-Anything for Robotics: Scaling physical simulations with digital agents**](https://arxiv.org/abs/2610.40565) | 2026-10 | 7 | [Project](https://gym-anything.github.io/robotics) |
 | [**Practical Assessment of Agentic Systems in Acoustics**](https://arxiv.org/abs/2610.39685) | 2026-10 | 0 | — |
 | [**Judging Before Propagation: Task-Graph Contextual Integrity for Multi-Agent Privacy**](https://arxiv.org/abs/2610.39532) | 2026-10 | 1 | — |
 | [**Soei: Structured Observability of Evidence and Intent for Multi-Agent AI Software Engineering**](https://arxiv.org/abs/2610.39468) | 2026-10 | 1 | — |
@@ -945,7 +958,7 @@
 | [**HERA: Assessing an Autonomous Agent for Quantum Device Measurement**](https://arxiv.org/abs/2610.39074) | 2026-10 | 2 | [GitHub](https://github.com/sharpelab/hera-paper-data) · ★ 0 |
 | [**HALO: Human-Grounded Granular Evaluation of Proactive Agents**](https://arxiv.org/abs/2610.39086) | 2026-10 | 0 | — |
 | [**AgentHeal: Evaluating Goal-Preserving Resource Recovery of Web Agents under Access Barriers**](https://arxiv.org/abs/2610.39234) | 2026-10 | 0 | [GitHub](https://github.com/Lzzzzzzzzzzy/AgentHeal) · ★ 2 |
-| [**Training LLM Agents to Automate LLM Post-Training with RSI-Dojo**](https://arxiv.org/abs/2611.03698) | 2026-10 | 1 | — |
+| [**Training LLM Agents to Automate LLM Post-Training with RSI-Dojo**](https://arxiv.org/abs/2611.03698) | 2026-10 | 2 | — |
 | [**SideTaskBench: Measuring Unauthorized Side-Task Delivery in Coding Agents**](https://arxiv.org/abs/2611.14548) | 2026-10 | 0 | [GitHub](https://github.com/xywen97/SideTaskBench) · ★ 1 |
 | [**Aligning Autoresearch: Co-Improvement between Agents and Humans**](https://arxiv.org/abs/2610.38882) | 2026-10 | 1 | — |
 | [**Beyond fabrication: Misattributed numbers in papers written by AI research agents**](https://arxiv.org/abs/2610.38691) | 2026-10 | 3 | [GitHub](https://github.com/mos3b-faqeeh/agent-integrity-analysis) · ★ 1 |
@@ -953,7 +966,7 @@
 | [**Masked Erosion: How Acceptance Gates Lose Redundant Safeguards in Self-Improving Agents**](https://arxiv.org/abs/2610.38392) | 2026-10 | 1 | — |
 | [**DecompGym: Benchmarking LLM Agents on Designing Decomposition Algorithms**](https://arxiv.org/abs/2610.38175) | 2026-10 | 3 | [GitHub](https://github.com/SIKAI-C/DecompGym) · ★ 3 |
 | [**SkillCT: A Multidimensional Benchmark and Execution-Free Baseline for Agent Skill Assessment**](https://arxiv.org/abs/2610.38147) | 2026-10 | 0 | — |
-| [**How Deterministic SAST and AI Security Agents Divide the Work: Coverage, Harness Policy and Cost in Snyk VulnBench 2.0**](https://arxiv.org/abs/2610.38617) | 2026-10 | 0 | [GitHub](https://github.com/snyk-labs/snyk-vulnbench) · ★ 14 |
+| [**How Deterministic SAST and AI Security Agents Divide the Work: Coverage, Harness Policy and Cost in Snyk VulnBench 2.0**](https://arxiv.org/abs/2610.38617) | 2026-10 | 1 | [GitHub](https://github.com/snyk-labs/snyk-vulnbench) · ★ 14 |
 | [**EPSBench: Benchmarking LLM Agents for Earnings Forecasting**](https://arxiv.org/abs/2610.38293) | 2026-10 | 0 | — |
 | [**TreasuryQA Bench: Can AI Agents Work an Archive of Scanned Financial Records?**](https://arxiv.org/abs/2610.38924) | 2026-10 | 0 | — |
 | [**Where You Inject Matters: The Trust Region Effect in LLM Agents**](https://arxiv.org/abs/2610.38867) | 2026-10 | 0 | — |
@@ -992,8 +1005,8 @@
 | [**Concordat: Typed Sessions for LLM Agents**](https://arxiv.org/abs/2610.37461) | 2026-10 | 0 | [GitHub](https://github.com/miladsikaroudi/concordat) · ★ 2 |
 | [**M4Bench: Evaluating Procedural Specification for Clinical EHR Derivation Agents**](https://arxiv.org/abs/2610.37459) | 2026-10 | 0 | [GitHub](https://github.com/hannesill/m4) · ★ 54 |
 | [**Does Your Generalist Skill Optimizer Really Incentivize Agentic Tasks? Rethinking Skill Optimization via Bipartite Attribution**](https://arxiv.org/abs/2610.37201) | 2026-10 | 0 | [GitHub](https://github.com/valleysprings/BiPA) · ★ 4 |
-| [**God Does Not Play Dice: Enforcing Batch Invariance in Agentic Kernel Generation**](https://arxiv.org/abs/2610.36623) | 2026-10 | 1 | — |
-| [**InfraDev: Can Coding Agents Develop AI Infrastructure, and How Can We Tell?**](https://arxiv.org/abs/2610.36589) | 2026-10 | 1 | — |
+| [**God Does Not Play Dice: Enforcing Batch Invariance in Agentic Kernel Generation**](https://arxiv.org/abs/2610.36623) | 2026-10 | 2 | — |
+| [**InfraDev: Can Coding Agents Develop AI Infrastructure, and How Can We Tell?**](https://arxiv.org/abs/2610.36589) | 2026-10 | 2 | — |
 | [**CASEL: Consequence-Aware Selective Execution for Reliable Long-Horizon Tool-Using Agents**](https://arxiv.org/abs/2610.36570) | 2026-10 | 3 | — |
 | [**Monitor Accuracy Isn't the Answer: A Decision-Value Framework for Evaluating AI Agent Restart Monitors**](https://arxiv.org/abs/2610.36544) | 2026-10 | 1 | — |
 | [**When to Intervene? An Empirical Study of Errors and Self-Recovery in LLM Agents**](https://arxiv.org/abs/2610.36471) | 2026-10 | 1 | [Project](https://method-notes.github.io/ReCoF/) |
@@ -1061,7 +1074,7 @@
 | [**Task Success Is Not Enough: Side-effect-Aware Evaluation of Tool-Using Language Model Agents**](https://arxiv.org/abs/2610.34167) | 2026-10 | 5 | [GitHub](https://github.com/hjj194/sabench-artifact) · ★ 3 |
 | [**LLM WikiLeaks: Uncovering URL-Based Capability Extension and Security Circumvention in Agentic Message Boards**](https://arxiv.org/abs/2610.34542) | 2026-10 | 0 | — |
 | [**The Price of Scale in Proactive Memory Recall**](https://arxiv.org/abs/2610.34507) | 2026-10 | 0 | [GitHub](https://github.com/RiverChenStillCompiling/price-of-scale) · ★ 0 |
-| [**ParetoRSI-Gym: Can AI Agents Improve Language Models Across Multiple Domains?**](https://arxiv.org/abs/2610.34386) | 2026-10 | 0 | — |
+| [**ParetoRSI-Gym: Can AI Agents Improve Language Models Across Multiple Domains?**](https://arxiv.org/abs/2610.34386) | 2026-10 | 1 | — |
 | [**Outcome-Aware Agents: When Does Causal Structure Help a Forward Model Foresee the Consequences of Actions?**](https://arxiv.org/abs/2610.34385) | 2026-10 | 0 | [GitHub](https://github.com/mplusm/AC-LSCM-Outcome-Aware-Research-Paper) · ★ 0 |
 | [**AndroidFlux: Evaluating and Reward Modeling Failure Recovery Capabilities in Mobile Use Multimodal Agents**](https://arxiv.org/abs/2610.34384) | 2026-10 | 1 | — |
 | [**SEEK: Skill Extraction with Evolving Knowledge against Frontier Science Agents**](https://arxiv.org/abs/2610.34365) | 2026-10 | 0 | — |
@@ -1070,7 +1083,7 @@
 | [**Memory Tax: Dissecting the Net Value of Agent Memory**](https://arxiv.org/abs/2610.34073) | 2026-10 | 4 | [Project](https://hexuan21.github.io/MemoryTax/) |
 | [**How Do Small Coding Agents Use Code Graphs and Embeddings?**](https://arxiv.org/abs/2610.33958) | 2026-10 | 0 | — |
 | [**LOLPlay: Benchmarking Real-Time Visual Agents in League of Legends**](https://arxiv.org/abs/2611.03685) | 2026-10 | 2 | — |
-| [**Build, Don't Play: Self-Improving LLM Research Agents Develop a Hearthstone Battlegrounds AI That Rivals Top Players**](https://arxiv.org/abs/2610.33845) | 2026-10 | 2 | [GitHub](https://github.com/MCG-NJU/AutoTavern) · ★ 378 |
+| [**Build, Don't Play: Self-Improving LLM Research Agents Develop a Hearthstone Battlegrounds AI That Rivals Top Players**](https://arxiv.org/abs/2610.33845) | 2026-10 | 2 | [GitHub](https://github.com/MCG-NJU/AutoTavern) · ★ 382 |
 | [**PACE: Research Proving Agent for Adaptive Conjecture Exploration**](https://arxiv.org/abs/2610.33690) | 2026-10 | 0 | — |
 | [**SkillShift-Bench: Benchmarking Skill Learning under Environment Evolution for Web Agents**](https://arxiv.org/abs/2610.33528) | 2026-10 | 0 | [Project](https://skillshift-bench.github.io/) |
 | [**Build or Adopt? Custom-Built vs. General-Purpose LLM Agent Harnesses for Automotive GUI Testing**](https://arxiv.org/abs/2610.33636) | 2026-10 | 0 | — |
@@ -1107,7 +1120,7 @@
 | [**IFC-MCQ: Automatically Generating Multiple-Choice Benchmarks for Evaluating LLM Agents on IFC Data Retrieval**](https://arxiv.org/abs/2610.30533) | 2026-10 | 0 | — |
 | [**AhaPro: A Process-level Rebus benchmark for probing Aha moments in LLM reasoning**](https://arxiv.org/abs/2611.31268) | 2026-10 | 0 | — |
 | [**Agentic Systems Need Multi-Run Evaluation: A Study of Retrieval and Response Variability in a Deployed Enterprise RAG System**](https://arxiv.org/abs/2611.31266) | 2026-10 | 0 | — |
-| [**FrontierCS 2: A Benchmark for Computer Science R&D**](https://arxiv.org/abs/2610.29932) | 2026-10 | 5 | [GitHub](https://github.com/FrontierCS/FrontierCS-2) · ★ 107 |
+| [**FrontierCS 2: A Benchmark for Computer Science R&D**](https://arxiv.org/abs/2610.29932) | 2026-10 | 5 | [GitHub](https://github.com/FrontierCS/FrontierCS-2) · ★ 108 |
 | [**AgentPolicyForge: From Executable Environments to Policy Benchmarks and Adaptive Guards**](https://arxiv.org/abs/2610.28989) | 2026-10 | 1 | — |
 | [**RSI Control: Can AI Models Perform Covert Sabotage in the Self-Improvement Process?**](https://arxiv.org/abs/2610.27735) | 2026-10 | 3 | — |
 | [**CUA-Recovery: Benchmarking Error Recovery in Long-Horizon Computer-Use Agents**](https://arxiv.org/abs/2610.27645) | 2026-10 | 1 | [GitHub](https://github.com/xu-hu-2002/CUA-Recovery) · ★ 2 |
@@ -1124,13 +1137,13 @@
 | [**ReuF2F: Benchmarking Coding Agents on Formalized Undergraduate Research Problems**](https://arxiv.org/abs/2610.27046) | 2026-10 | 2 | [GitHub](https://github.com/cmu-l3/reuF2F) · ★ 26 |
 | [**LoWAgent: A Low-Resource Multilingual Benchmark for Web Agents**](https://arxiv.org/abs/2610.27205) | 2026-10 | 1 | — |
 | [**When the harness decides success: state that cannot be re-observed**](https://arxiv.org/abs/2610.26632) | 2026-10 | 0 | [GitHub](https://github.com/raimondasl/persistgym) · ★ 1 |
-| [**VibeTraining-Bench: Data-Trainer-Harness Co-Design for Iterative System Improvement**](https://arxiv.org/abs/2610.26342) | 2026-10 | 1 | [GitHub](https://github.com/D2I-ai/VibeTraining-Bench) · ★ 7 |
+| [**VibeTraining-Bench: Data-Trainer-Harness Co-Design for Iterative System Improvement**](https://arxiv.org/abs/2610.26342) | 2026-10 | 1 | [GitHub](https://github.com/D2I-ai/VibeTraining-Bench) · ★ 8 |
 | [**Reliable Before Profitable: QuantHarness for Governing Financial Strategy Development with LLM Agents**](https://arxiv.org/abs/2610.26101) | 2026-10 | 0 | — |
 | [**CXBench: A Benchmark for Process-Compliant LLM Agents in Regulated Customer-Experience Workflows**](https://arxiv.org/abs/2610.25954) | 2026-10 | 3 | — |
 | [**When Should AI Chime In? Benchmarking Timely Contribution of Proactive Agents in Multi-Party Chat**](https://arxiv.org/abs/2610.25896) | 2026-10 | 0 | — |
 | [**Are Self-Evolving Agents Continual Learners?**](https://arxiv.org/abs/2610.25858) | 2026-10 | 11 | — |
 | [**RefCraft: Benchmarking Visual-Reference-Conditioned Agentic Generation through Web Development**](https://arxiv.org/abs/2610.26826) | 2026-10 | 1 | — |
-| [**AdaExploreBench: Benchmarking LLM Agents for Proactive Exploration and Test-time Adaptation in Evolving Environments**](https://arxiv.org/abs/2610.25950) | 2026-10 | 2 | — |
+| [**AdaExploreBench: Benchmarking LLM Agents for Proactive Exploration and Test-time Adaptation in Evolving Environments**](https://arxiv.org/abs/2610.25950) | 2026-10 | 3 | — |
 | [**RealControlBench: A Benchmark for Interpretability-Informed Fine-Grained Control of LLMs and Agents**](https://arxiv.org/abs/2610.27295) | 2026-10 | 1 | — |
 | [**Does Item Response Theory Generalize Across Languages? Evidence from Cross-Lingual LLM Benchmarks**](https://arxiv.org/abs/2611.31261) | 2026-10 | 1 | — |
 | [**What Can't Jev Decide? Probing the Limits of One-Pass Decision Models**](https://arxiv.org/abs/2610.24929) | 2026-10 | 3 | — |
@@ -1200,14 +1213,14 @@
 | [**HarnessOpt-Bench: Evaluating LLMs at Harness Optimization**](https://arxiv.org/abs/2608.06301) | 2026-08 | 18 | — |
 | [**When History Lies: Evaluating and Improving Tool Use under Misleading Multi-Turn Histories**](https://arxiv.org/abs/2608.06057) | 2026-08 | 0 | — |
 | [**A Control System, a Dataset, and a Recipe for Making Frozen LLM Agents Learn a Domain**](https://arxiv.org/abs/2607.25415) | 2026-07 | 1 | [GitHub](https://github.com/dpaul0501/context-optimization-rl) · ★ 2 |
-| [**DeepSWE: Measuring Frontier Coding Agents on Original, Long-Horizon Engineering Tasks**](https://arxiv.org/abs/2607.07946) | 2026-07 | 145 | [GitHub](https://github.com/datacurve-ai/deep-swe) · ★ 1,948 |
+| [**DeepSWE: Measuring Frontier Coding Agents on Original, Long-Horizon Engineering Tasks**](https://arxiv.org/abs/2607.07946) | 2026-07 | 145 | [GitHub](https://github.com/datacurve-ai/deep-swe) · ★ 1,950 |
 | [**ChainSWE: Benchmarking Coding Agents on Multi-Bug Software Maintenance**](https://arxiv.org/abs/2607.02606) | 2026-07 | 17 | — |
-| [**Kimi K3: Open Frontier Intelligence**](https://arxiv.org/abs/2607.24653) | 2026-07 | 662 | [GitHub](https://github.com/MoonshotAI/Kimi-K3) · ★ 9,190 |
+| [**Kimi K3: Open Frontier Intelligence**](https://arxiv.org/abs/2607.24653) | 2026-07 | 667 | [GitHub](https://github.com/MoonshotAI/Kimi-K3) · ★ 9,193 |
 | [**Can AI Agents Conduct Open-Ended AI Research? Early Evidence from Two Case Studies**](https://arxiv.org/abs/2607.27191) | 2026-07 | 30 | — |
 | [**RSIBench-Data: Benchmarking Data-Centric Research for Recursive Self-Improvement**](https://arxiv.org/abs/2607.25886) | 2026-07 | 52 | [GitHub](https://github.com/evolvent-ai/RSIBench-Data) · ★ 189 |
 | [**Do Agent Benchmarks Measure Capability? Protocol Validity in the Age of Agentic AI**](https://arxiv.org/abs/2607.22368) | 2026-07 | 13 | — |
 | [**Do Agent Optimizers Compound? A Continual-Learning Evaluation on Terminal-Bench 2.0**](https://arxiv.org/abs/2607.14004) | 2026-07 | 11 | [GitHub](https://github.com/relai-ai/Continual-Learning-Terminal-Bench) · ★ 8 |
-| [**Frontis-MA1: Training an AI4AI Model towards Recursive Self-Improvement in Machine Learning Engineering**](https://arxiv.org/abs/2607.28568) | 2026-07 | 26 | [GitHub](https://github.com/FrontisAI/OpenRSI) · ★ 948 |
+| [**Frontis-MA1: Training an AI4AI Model towards Recursive Self-Improvement in Machine Learning Engineering**](https://arxiv.org/abs/2607.28568) | 2026-07 | 26 | [GitHub](https://github.com/FrontisAI/OpenRSI) · ★ 950 |
 | [**PerspectiveGap: A Benchmark for Multi-Agent Orchestration Prompting**](https://arxiv.org/abs/2606.08878) | 2026-06 | 12 | [GitHub](https://github.com/WhymustIhaveaname/PerspectiveGap) · ★ 6 |
 | [**FrontierSWE**](https://frontierswe.com/blog)<br><sub>Proximal Blog</sub> | 2026 | — | [GitHub](https://github.com/Proximal-Labs/frontier-swe) · ★ 240 |
 | [**WeaveBench: A Long-Horizon, Real-World Benchmark for Computer-Use Agents with Hybrid Interfaces**](https://arxiv.org/abs/2606.09426) | 2026-06 | 22 | — |
@@ -1217,28 +1230,28 @@
 | [**SWE-InfraBench: Evaluating Language Models on Cloud Infrastructure Code**](https://arxiv.org/abs/2606.05249) | 2026-06 | 4 | — |
 | [**SWE-Marathon: Can Agents Autonomously Complete Ultra-Long-Horizon Software Work?**](https://arxiv.org/abs/2606.07682) | 2026-06 | 46 | — |
 | [**FARS: A Fully Automated Research System Deployed at Scale**](https://arxiv.org/abs/2606.31651) | 2026-06 | 14 | — |
-| [**DeskCraft: Benchmarking Desktop Agents on Professional Workflows and Human-in-the-Loop Collaboration**](https://arxiv.org/abs/2606.03103) | 2026-06 | 10 | [GitHub](https://github.com/mrwwk/DeskCraft) · ★ 91 |
-| [**NatureBench: Can Coding Agents Match the Published SOTA of Nature-Family Papers?**](https://arxiv.org/abs/2606.24530) | 2026-06 | 33 | [GitHub](https://github.com/FrontisAI/NatureBench) · ★ 146 |
-| [**OSWorld 2.0: Benchmarking Computer Use Agents on Long-Horizon Real-World Tasks**](https://arxiv.org/abs/2606.29537) | 2026-06 | 126 | [GitHub](https://github.com/xlang-ai/OSWorld-V2) · ★ 455 |
+| [**DeskCraft: Benchmarking Desktop Agents on Professional Workflows and Human-in-the-Loop Collaboration**](https://arxiv.org/abs/2606.03103) | 2026-06 | 10 | [GitHub](https://github.com/mrwwk/DeskCraft) · ★ 86 |
+| [**NatureBench: Can Coding Agents Match the Published SOTA of Nature-Family Papers?**](https://arxiv.org/abs/2606.24530) | 2026-06 | 34 | [GitHub](https://github.com/FrontisAI/NatureBench) · ★ 147 |
+| [**OSWorld 2.0: Benchmarking Computer Use Agents on Long-Horizon Real-World Tasks**](https://arxiv.org/abs/2606.29537) | 2026-06 | 127 | [GitHub](https://github.com/xlang-ai/OSWorld-V2) · ★ 463 |
 | [**MLS-Bench: A Holistic and Rigorous Assessment of AI Systems on Building Better AI**](https://arxiv.org/abs/2605.08678) | 2026-05 | 49 | [GitHub](https://github.com/Imbernoulli/MLS-Bench) · ★ 137 |
-| [**ProgramBench: Can Language Models Rebuild Programs From Scratch?**](https://arxiv.org/abs/2605.03546) | 2026-05 | 136 | [GitHub](https://github.com/facebookresearch/ProgramBench) · ★ 997 |
+| [**ProgramBench: Can Language Models Rebuild Programs From Scratch?**](https://arxiv.org/abs/2605.03546) | 2026-05 | 137 | [GitHub](https://github.com/facebookresearch/ProgramBench) · ★ 997 |
 | [**RoadmapBench: Evaluating Long-Horizon Agentic Software Development Across Version Upgrades**](https://arxiv.org/abs/2605.15846) | 2026-05 | 10 | [GitHub](https://github.com/UniPat-AI/RoadmapBench) · ★ 18 |
 | [**SWE Atlas: Benchmarking Coding Agents Beyond Issue Resolution**](https://arxiv.org/abs/2605.08366) | 2026-05 | 22 | [GitHub](https://github.com/scaleapi/SWE-Atlas) · ★ 99 |
 | [**SWE-Chain: Benchmarking Coding Agents on Chained Release-Level Package Upgrades**](https://arxiv.org/abs/2605.14415) | 2026-05 | 24 | [GitHub](https://github.com/CUHK-ARISE/SWE-Chain) · ★ 17 |
 | [**SWE-Cycle: Benchmarking Code Agents across the Complete Issue Resolution Cycle**](https://arxiv.org/abs/2605.13139) | 2026-05 | 7 | [GitHub](https://github.com/tubehao/SWE-Cycle) · ★ 0 |
 | [**Breaking, Stale, or Missing? Benchmarking Coding Agents on Project-Level Test Evolution**](https://arxiv.org/abs/2605.06125) | 2026-05 | 6 | [GitHub](https://github.com/iSEngLab/TEBench) · ★ 5 |
 | [**How Far Are We From True Auto-Research?**](https://arxiv.org/abs/2605.19156) | 2026-05 | 16 | — |
-| [**Agent^2 RL-Bench: Can LLM Agents Engineer Agentic RL Post-Training?**](https://arxiv.org/abs/2604.10547) | 2026-04 | 28 | [GitHub](https://github.com/microsoft/RD-Agent) · ★ 15,732 |
-| [**Toward autonomous long-horizon engineering for ML research**](https://arxiv.org/abs/2604.13018) | 2026-04 | 25 | [GitHub](https://github.com/AweAI-Team/AiScientist) · ★ 150 |
+| [**Agent^2 RL-Bench: Can LLM Agents Engineer Agentic RL Post-Training?**](https://arxiv.org/abs/2604.10547) | 2026-04 | 28 | [GitHub](https://github.com/microsoft/RD-Agent) · ★ 15,756 |
+| [**Toward autonomous long-horizon engineering for ML research**](https://arxiv.org/abs/2604.13018) | 2026-04 | 26 | [GitHub](https://github.com/AweAI-Team/AiScientist) · ★ 150 |
 | [**KnowU-Bench: Towards Interactive, Proactive, and Personalized Mobile Agent Evaluation**](https://arxiv.org/abs/2604.08455) | 2026-04 | 36 | [GitHub](https://github.com/ZJU-REAL/KnowU-Bench) · ★ 81 |
 | [**CI-Repair-Bench: A Repository-Aware Benchmark for Automated Patch Validation via CI Workflows**](https://arxiv.org/abs/2604.27148) | 2026-04 | 3 | [GitHub](https://github.com/RabeyaMuna/CI-REPAIR-BENCH) · ★ 1 |
 | [**Evaluating LLM-Based 0-to-1 Software Generation in End-to-End CLI Tool Scenarios**](https://arxiv.org/abs/2604.06742) | 2026-04 | 6 | [GitHub](https://github.com/kinesiatricssxilm14/CLI-Tool-Bench) · ★ 2 |
-| [**AutoSOTA: An End-to-End Automated Research System for State-of-the-Art AI Model Discovery**](https://arxiv.org/abs/2604.05550) | 2026-04 | 36 | [GitHub](https://github.com/tsinghua-fib-lab/AutoSOTA) · ★ 709 |
+| [**AutoSOTA: An End-to-End Automated Research System for State-of-the-Art AI Model Discovery**](https://arxiv.org/abs/2604.05550) | 2026-04 | 36 | [GitHub](https://github.com/tsinghua-fib-lab/AutoSOTA) · ★ 711 |
 | [**The Long-Horizon Task Mirage? Diagnosing Where and Why Agentic Systems Break**](https://arxiv.org/abs/2604.11978) | 2026-04 | 45 | — |
 | [**SWE-Milestone: Evaluating AI Agents on Continuous Software Evolution**](https://arxiv.org/abs/2603.13428)<br><sub>International Conference on Machine Learning</sub> | 2026-03 | 42 | [GitHub](https://github.com/DeepCommit-ai/SWE-Milestone) · ★ 86 |
 | [**Beyond pass@1: A Reliability Science Framework for Long-Horizon LLM Agents**](https://arxiv.org/abs/2603.29231) | 2026-03 | 16 | — |
-| [**Towards End-to-End Automation of AI Research**](https://doi.org/10.1038/s41586-026-10265-5)<br><sub>Nature 2026</sub> | 2026-03 | 661 | [GitHub](https://github.com/SakanaAI/AI-Scientist-v2) · ★ 7,625 |
-| [**PostTrainBench: Can LLM Agents Automate LLM Post-Training?**](https://arxiv.org/abs/2603.08640) | 2026-03 | 143 | [GitHub](https://github.com/aisa-group/PostTrainBench) · ★ 634 |
+| [**Towards End-to-End Automation of AI Research**](https://doi.org/10.1038/s41586-026-10265-5)<br><sub>Nature 2026</sub> | 2026-03 | 662 | [GitHub](https://github.com/SakanaAI/AI-Scientist-v2) · ★ 7,633 |
+| [**PostTrainBench: Can LLM Agents Automate LLM Post-Training?**](https://arxiv.org/abs/2603.08640) | 2026-03 | 144 | [GitHub](https://github.com/aisa-group/PostTrainBench) · ★ 636 |
 | [**ReCUBE: Evaluating Repository-Level Context Utilization in Code Generation**](https://arxiv.org/abs/2603.25770) | 2026-03 | 2 | [GitHub](https://github.com/JiseungHong/ReCUBE) · ★ 1 |
 | [**SWE-CI: Evaluating Agent Capabilities in Maintaining Codebases via Continuous Integration**](https://arxiv.org/abs/2603.03823) | 2026-03 | 53 | [GitHub](https://github.com/SKYLENAGE-AI/SWE-CI) · ★ 185 |
 | [**FeatureBench: Benchmarking Agentic Coding for Complex Feature Development**](https://arxiv.org/abs/2602.10975) | 2026-02 | 62 | [GitHub](https://github.com/LiberCoders/FeatureBench) · ★ 106 |
@@ -1251,65 +1264,65 @@
 | [**ARC: Active and Reflection-driven Context Management for Long-Horizon Information Seeking Agents**](https://aclanthology.org/2026.findings-acl.930/)<br><sub>Findings of the Association for Computational Linguistics: ACL 2026</sub> | 2026-01 | 15 | — |
 | [**DeepPlanning: Benchmarking Long-Horizon Agentic Planning with Verifiable Constraints**](https://arxiv.org/abs/2601.18137) | 2026-01 | 70 | — |
 | [**Toward ultra-long-horizon agentic science: Cognitive accumulation for machine learning engineering**](https://arxiv.org/abs/2601.10402) | 2026-01 | 38 | — |
-| [**Towards a Science of Scaling Agent Systems**](https://arxiv.org/abs/2512.08296) | 2025-12 | 274 | [GitHub](https://github.com/ybkim95/agent-scaling) · ★ 63 |
-| [**DoVer: Intervention-Driven Auto Debugging for LLM Multi-Agent Systems**](https://arxiv.org/abs/2512.06749)<br><sub>International Conference on Learning Representations</sub> | 2025-12 | 76 | [GitHub](https://github.com/microsoft/ACV) · ★ 48 |
-| [**NL2Repo-Bench: Towards Long-Horizon Repository Generation Evaluation of Coding Agents**](https://arxiv.org/abs/2512.12730) | 2025-12 | 120 | [GitHub](https://github.com/multimodal-art-projection/NL2RepoBench) · ★ 197 |
+| [**Towards a Science of Scaling Agent Systems**](https://arxiv.org/abs/2512.08296) | 2025-12 | 274 | [GitHub](https://github.com/ybkim95/agent-scaling) · ★ 64 |
+| [**DoVer: Intervention-Driven Auto Debugging for LLM Multi-Agent Systems**](https://arxiv.org/abs/2512.06749)<br><sub>International Conference on Learning Representations</sub> | 2025-12 | 77 | [GitHub](https://github.com/microsoft/ACV) · ★ 48 |
+| [**NL2Repo-Bench: Towards Long-Horizon Repository Generation Evaluation of Coding Agents**](https://arxiv.org/abs/2512.12730) | 2025-12 | 121 | [GitHub](https://github.com/multimodal-art-projection/NL2RepoBench) · ★ 197 |
 | [**SWE-EVO: Benchmarking Coding Agents in Long-Horizon Software Evolution Scenarios**](https://arxiv.org/abs/2512.18470) | 2025-12 | 95 | [GitHub](https://github.com/SWE-EVO/SWE-EVO) · ★ 64 |
-| [**Holistic Agent Leaderboard: The Missing Infrastructure for AI Agent Evaluation**](https://arxiv.org/abs/2510.11977) | 2025-10 | 199 | [GitHub](https://github.com/princeton-pli/hal-harness) · ★ 307 |
+| [**Holistic Agent Leaderboard: The Missing Infrastructure for AI Agent Evaluation**](https://arxiv.org/abs/2510.11977) | 2025-10 | 202 | [GitHub](https://github.com/princeton-pli/hal-harness) · ★ 307 |
 | [**BuildBench: Benchmarking LLM Agents on Compiling Real-World Open-Source Software**](https://arxiv.org/abs/2509.25248) | 2025-09 | 7 | — |
-| [**SWE-Bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks?**](https://arxiv.org/abs/2509.16941) | 2025-09 | 620 | [GitHub](https://github.com/scaleapi/SWE-bench_Pro-os) · ★ 583 |
+| [**SWE-Bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks?**](https://arxiv.org/abs/2509.16941) | 2025-09 | 620 | [GitHub](https://github.com/scaleapi/SWE-bench_Pro-os) · ★ 584 |
 | [**HeroBench: A Benchmark for Long-Horizon Planning and Structured Reasoning in Virtual Worlds**](https://arxiv.org/abs/2508.12782) | 2025-08 | 7 | [GitHub](https://github.com/stefanrer/HeroBench) · ★ 15 |
 | [**Hell or High Water: Evaluating Agentic Recovery from External Failures**](https://arxiv.org/abs/2508.11027)<br><sub>Second Conference on Language Modeling</sub> | 2025-08 | 14 | [GitHub](https://github.com/JHU-CLSP/hell-or-high-water) · ★ 5 |
 | [**OdysseyBench: Evaluating LLM Agents on Long-Horizon Complex Office Application Workflows**](https://arxiv.org/abs/2508.09124) | 2025-08 | 83 | [GitHub](https://github.com/microsoft/OdysseyBench) · ★ 21 |
 | [**Evaluation and Benchmarking of LLM Agents: A Survey**](https://arxiv.org/abs/2507.21504)<br><sub>Proceedings of the 31st ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2</sub> | 2025-07 | 364 | [GitHub](https://github.com/SAP-samples/llm-agents-eval-tutorial) · ★ 22 |
 | [**SWE-MERA: A Dynamic Benchmark for Agenticly Evaluating Large Language Models on Software Engineering Tasks**](https://arxiv.org/abs/2507.11059)<br><sub>Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing: System Demonstrations</sub> | 2025-07 | 17 | — |
-| [**The Berkeley Function Calling Leaderboard (BFCL): From tool use to agentic evaluation of large language models**](https://proceedings.mlr.press/v267/patil25a.html)<br><sub>Proceedings of the 42nd International Conference on Machine Learning</sub> | 2025 | 976 | [GitHub](https://github.com/ShishirPatil/gorilla) · ★ 13,104 |
+| [**The Berkeley Function Calling Leaderboard (BFCL): From tool use to agentic evaluation of large language models**](https://proceedings.mlr.press/v267/patil25a.html)<br><sub>Proceedings of the 42nd International Conference on Machine Learning</sub> | 2025 | 979 | [GitHub](https://github.com/ShishirPatil/gorilla) · ★ 13,105 |
 | [**DeepResearch Bench: A Comprehensive Benchmark for Deep Research Agents**](https://arxiv.org/abs/2506.11763) | 2025-06 | 370 | [GitHub](https://github.com/Ayanami0730/deep_research_bench) · ★ 862 |
 | [**Mind2Web 2: Evaluating Agentic Search with Agent-as-a-Judge**](https://arxiv.org/abs/2506.21506) | 2025-06 | 155 | [GitHub](https://github.com/OSU-NLP-Group/Mind2Web-2) · ★ 116 |
 | [**RoboCerebra: A Large-scale Benchmark for Long-horizon Robotic Manipulation Evaluation**](https://arxiv.org/abs/2506.06677)<br><sub>Advances in Neural Information Processing Systems</sub> | 2025-06 | 75 | [GitHub](https://github.com/buaa-colalab/RoboCerebra) · ★ 80 |
-| [**ALE-Bench: A Benchmark for Long-Horizon Objective-Driven Algorithm Engineering**](https://arxiv.org/abs/2506.09050)<br><sub>Advances in Neural Information Processing Systems</sub> | 2025-06 | 84 | [GitHub](https://github.com/SakanaAI/ALE-Bench) · ★ 245 |
-| [**ML-Master: Towards AI-for-AI via integration of exploration and reasoning**](https://arxiv.org/abs/2506.16499) | 2025-06 | 99 | [GitHub](https://github.com/sjtu-sai-agents/ML-Master) · ★ 459 |
+| [**ALE-Bench: A Benchmark for Long-Horizon Objective-Driven Algorithm Engineering**](https://arxiv.org/abs/2506.09050)<br><sub>Advances in Neural Information Processing Systems</sub> | 2025-06 | 85 | [GitHub](https://github.com/SakanaAI/ALE-Bench) · ★ 246 |
+| [**ML-Master: Towards AI-for-AI via integration of exploration and reasoning**](https://arxiv.org/abs/2506.16499) | 2025-06 | 100 | [GitHub](https://github.com/sjtu-sai-agents/ML-Master) · ★ 459 |
 | [**MLR-Bench: Evaluating AI Agents on Open-Ended Machine Learning Research**](https://arxiv.org/abs/2505.19955) | 2025-05 | 120 | [GitHub](https://github.com/chchenhui/mlrbench) · ★ 39 |
-| [**LLMs Get Lost In Multi-Turn Conversation**](https://arxiv.org/abs/2505.06120)<br><sub>International Conference on Learning Representations</sub> | 2025-05 | 729 | [GitHub](https://github.com/microsoft/lost_in_conversation) · ★ 310 |
+| [**LLMs Get Lost In Multi-Turn Conversation**](https://arxiv.org/abs/2505.06120)<br><sub>International Conference on Learning Representations</sub> | 2025-05 | 731 | [GitHub](https://github.com/microsoft/lost_in_conversation) · ★ 310 |
 | [**SWE-bench Goes Live!**](https://arxiv.org/abs/2505.23419)<br><sub>Advances in Neural Information Processing Systems</sub> | 2025-05 | 218 | [GitHub](https://github.com/microsoft/SWE-bench-Live) · ★ 269 |
 | [**PaperBench: Evaluating AI's ability to replicate AI research**](https://arxiv.org/abs/2504.01848) | 2025-04 | 435 | [GitHub](https://github.com/openai/frontier-evals) · ★ 1,354 |
-| [**Why Do Multi-Agent LLM Systems Fail?**](https://proceedings.neurips.cc/paper_files/paper/2025/hash/b1041e52d3be19f0a9bc491657488e4a-Abstract-Datasets_and_Benchmarks_Track.html)<br><sub>Advances in Neural Information Processing Systems</sub> | 2025-03 | 1338 | [GitHub](https://github.com/multi-agent-systems-failure-taxonomy/MAST) · ★ 445 |
+| [**Why Do Multi-Agent LLM Systems Fail?**](https://proceedings.neurips.cc/paper_files/paper/2025/hash/b1041e52d3be19f0a9bc491657488e4a-Abstract-Datasets_and_Benchmarks_Track.html)<br><sub>Advances in Neural Information Processing Systems</sub> | 2025-03 | 1343 | [GitHub](https://github.com/multi-agent-systems-failure-taxonomy/MAST) · ★ 445 |
 | [**A Survey on Evaluation of LLM-based Agents**](https://arxiv.org/abs/2503.16416)<br><sub>Findings of the Association for Computational Linguistics: ACL 2026</sub> | 2025-03 | 426 | — |
 | [**Robotouille: An Asynchronous Planning Benchmark for LLM Agents**](https://arxiv.org/abs/2502.05227)<br><sub>International Conference on Learning Representations</sub> | 2025-02 | 49 | [GitHub](https://github.com/portal-cornell/robotouille) · ★ 52 |
 | [**DI-BENCH: Benchmarking Large Language Models on Dependency Inference with Testable Repositories at Scale**](https://arxiv.org/abs/2501.13699)<br><sub>Findings of the Association for Computational Linguistics: ACL 2025</sub> | 2025-01 | 14 | [GitHub](https://github.com/microsoft/DI-Bench) · ★ 8 |
 | [**TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks**](https://arxiv.org/abs/2412.14161)<br><sub>Advances in Neural Information Processing Systems (NeurIPS) Datasets and Benchmarks Track</sub> | 2024-12 | 590 | [GitHub](https://github.com/TheAgentCompany/TheAgentCompany) · ★ 837 |
-| [**RE-Bench: Evaluating frontier AI R&D capabilities of language model agents against human experts**](https://arxiv.org/abs/2411.15114) | 2024-11 | 360 | [GitHub](https://github.com/METR/RE-Bench) · ★ 172 |
-| [**MLE-bench: Evaluating machine learning agents on machine learning engineering**](https://arxiv.org/abs/2410.07095)<br><sub>ICLR 2025</sub> | 2024-10 | 826 | [GitHub](https://github.com/openai/mle-bench) · ★ 1,816 |
-| [**Agent-as-a-Judge: Evaluate Agents with Agents**](https://arxiv.org/abs/2410.10934)<br><sub>Forty-second International Conference on Machine Learning</sub> | 2024-10 | 450 | [GitHub](https://github.com/metauto-ai/agent-as-a-judge) · ★ 855 |
-| [**Windows Agent Arena: Evaluating Multi-Modal OS Agents at Scale**](https://arxiv.org/abs/2409.08264)<br><sub>International Conference on Machine Learning</sub> | 2024-09 | 321 | [GitHub](https://github.com/microsoft/WindowsAgentArena) · ★ 930 |
-| [**ToolSandbox: A Stateful, Conversational, Interactive Evaluation Benchmark for LLM Tool Use Capabilities**](https://aclanthology.org/2025.findings-naacl.65/)<br><sub>Findings of the Association for Computational Linguistics: NAACL 2025</sub> | 2024-08 | 541 | [GitHub](https://github.com/apple-aiml-research/ToolSandbox) · ★ 298 |
+| [**RE-Bench: Evaluating frontier AI R&D capabilities of language model agents against human experts**](https://arxiv.org/abs/2411.15114) | 2024-11 | 361 | [GitHub](https://github.com/METR/RE-Bench) · ★ 172 |
+| [**MLE-bench: Evaluating machine learning agents on machine learning engineering**](https://arxiv.org/abs/2410.07095)<br><sub>ICLR 2025</sub> | 2024-10 | 828 | [GitHub](https://github.com/openai/mle-bench) · ★ 1,817 |
+| [**Agent-as-a-Judge: Evaluate Agents with Agents**](https://arxiv.org/abs/2410.10934)<br><sub>Forty-second International Conference on Machine Learning</sub> | 2024-10 | 451 | [GitHub](https://github.com/metauto-ai/agent-as-a-judge) · ★ 856 |
+| [**Windows Agent Arena: Evaluating Multi-Modal OS Agents at Scale**](https://arxiv.org/abs/2409.08264)<br><sub>International Conference on Machine Learning</sub> | 2024-09 | 321 | [GitHub](https://github.com/microsoft/WindowsAgentArena) · ★ 929 |
+| [**ToolSandbox: A Stateful, Conversational, Interactive Evaluation Benchmark for LLM Tool Use Capabilities**](https://aclanthology.org/2025.findings-naacl.65/)<br><sub>Findings of the Association for Computational Linguistics: NAACL 2025</sub> | 2024-08 | 544 | [GitHub](https://github.com/apple-aiml-research/ToolSandbox) · ★ 298 |
 | [**MIRAI: Evaluating LLM Agents for Event Forecasting**](https://arxiv.org/abs/2407.01231) | 2024-07 | 64 | [GitHub](https://github.com/yecchen/MIRAI) · ★ 120 |
 | [**OfficeBench: Benchmarking Language Agents across Multiple Applications for Office Automation**](https://arxiv.org/abs/2407.19056) | 2024-07 | 114 | [GitHub](https://github.com/zlwang-cs/OfficeBench) · ★ 49 |
-| [**AppWorld: A Controllable World of Apps and People for Benchmarking Interactive Coding Agents**](https://arxiv.org/abs/2407.18901)<br><sub>ACL 2024</sub> | 2024-07 | 744 | [GitHub](https://github.com/StonyBrookNLP/appworld) · ★ 575 |
+| [**AppWorld: A Controllable World of Apps and People for Benchmarking Interactive Coding Agents**](https://arxiv.org/abs/2407.18901)<br><sub>ACL 2024</sub> | 2024-07 | 746 | [GitHub](https://github.com/StonyBrookNLP/appworld) · ★ 575 |
 | [**Introducing SWE-bench Verified**](https://openai.com/index/introducing-swe-bench-verified/)<br><sub>—</sub> | 2024 | — | — |
 | [**WebCanvas: Benchmarking Web Agents in Online Environments**](https://arxiv.org/abs/2406.12373)<br><sub>ICML 2024 Workshop on Agentic Markets</sub> | 2024-06 | 189 | [GitHub](https://github.com/iMeanAI/WebCanvas) · ★ 282 |
-| [**τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains**](https://arxiv.org/abs/2406.12045) | 2024-06 | 2070 | [GitHub](https://github.com/sierra-research/tau-bench) · ★ 1,528 |
+| [**τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains**](https://arxiv.org/abs/2406.12045) | 2024-06 | 2076 | [GitHub](https://github.com/sierra-research/tau-bench) · ★ 1,530 |
 | [**NATURAL PLAN: Benchmarking LLMs on Natural Language Planning**](https://arxiv.org/abs/2406.04520) | 2024-06 | 191 | [GitHub](https://github.com/google-deepmind/natural-plan) · ★ 62 |
-| [**AndroidWorld: A Dynamic Benchmarking Environment for Autonomous Agents**](https://arxiv.org/abs/2405.14573)<br><sub>International Conference on Learning Representations</sub> | 2024-05 | 782 | [GitHub](https://github.com/google-research/android_world) · ★ 1,048 |
+| [**AndroidWorld: A Dynamic Benchmarking Environment for Autonomous Agents**](https://arxiv.org/abs/2405.14573)<br><sub>International Conference on Learning Representations</sub> | 2024-05 | 784 | [GitHub](https://github.com/google-research/android_world) · ★ 1,049 |
 | [**Benchmarking Mobile Device Control Agents across Diverse Configurations**](https://arxiv.org/abs/2404.16660) | 2024-04 | 58 | [GitHub](https://github.com/jylee425/b-moca) · ★ 33 |
-| [**OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments**](https://arxiv.org/abs/2404.07972)<br><sub>NeurIPS 2024</sub> | 2024-04 | 2210 | [GitHub](https://github.com/xlang-ai/OSWorld) · ★ 3,297 |
-| [**WorkArena: How Capable are Web Agents at Solving Common Knowledge Work Tasks?**](https://proceedings.mlr.press/v235/drouin24a.html)<br><sub>Proceedings of the 41st International Conference on Machine Learning</sub> | 2024-03 | 599 | [GitHub](https://github.com/ServiceNow/WorkArena) · ★ 283 |
-| [**OmniACT: A Dataset and Benchmark for Enabling Multimodal Generalist Autonomous Agents for Desktop and Web**](https://arxiv.org/abs/2402.17553)<br><sub>Computer Vision -- ECCV 2024</sub> | 2024-02 | 218 | — |
+| [**OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments**](https://arxiv.org/abs/2404.07972)<br><sub>NeurIPS 2024</sub> | 2024-04 | 2218 | [GitHub](https://github.com/xlang-ai/OSWorld) · ★ 3,302 |
+| [**WorkArena: How Capable are Web Agents at Solving Common Knowledge Work Tasks?**](https://proceedings.mlr.press/v235/drouin24a.html)<br><sub>Proceedings of the 41st International Conference on Machine Learning</sub> | 2024-03 | 600 | [GitHub](https://github.com/ServiceNow/WorkArena) · ★ 284 |
+| [**OmniACT: A Dataset and Benchmark for Enabling Multimodal Generalist Autonomous Agents for Desktop and Web**](https://arxiv.org/abs/2402.17553)<br><sub>Computer Vision -- ECCV 2024</sub> | 2024-02 | 219 | — |
 | [**WebLINX: Real-World Website Navigation with Multi-Turn Dialogue**](https://arxiv.org/abs/2402.05930)<br><sub>International Conference on Machine Learning</sub> | 2024-02 | 216 | [GitHub](https://github.com/McGill-NLP/weblinx) · ★ 166 |
-| [**TravelPlanner: A Benchmark for Real-World Planning with Language Agents**](https://arxiv.org/abs/2402.01622)<br><sub>International Conference on Machine Learning</sub> | 2024-02 | 627 | [GitHub](https://github.com/OSU-NLP-Group/TravelPlanner) · ★ 579 |
-| [**WebVoyager: Building an End-to-End Web Agent with Large Multimodal Models**](https://arxiv.org/abs/2401.13919)<br><sub>Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)</sub> | 2024-01 | 937 | [GitHub](https://github.com/MinorJerry/WebVoyager) · ★ 1,130 |
-| [**VisualWebArena: Evaluating Multimodal Agents on Realistic Visual Web Tasks**](https://arxiv.org/abs/2401.13649)<br><sub>Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)</sub> | 2024-01 | 1015 | [GitHub](https://github.com/web-arena-x/visualwebarena) · ★ 489 |
+| [**TravelPlanner: A Benchmark for Real-World Planning with Language Agents**](https://arxiv.org/abs/2402.01622)<br><sub>International Conference on Machine Learning</sub> | 2024-02 | 629 | [GitHub](https://github.com/OSU-NLP-Group/TravelPlanner) · ★ 579 |
+| [**WebVoyager: Building an End-to-End Web Agent with Large Multimodal Models**](https://arxiv.org/abs/2401.13919)<br><sub>Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)</sub> | 2024-01 | 939 | [GitHub](https://github.com/MinorJerry/WebVoyager) · ★ 1,131 |
+| [**VisualWebArena: Evaluating Multimodal Agents on Realistic Visual Web Tasks**](https://arxiv.org/abs/2401.13649)<br><sub>Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)</sub> | 2024-01 | 1018 | [GitHub](https://github.com/web-arena-x/visualwebarena) · ★ 489 |
 | [**MinePlanner: A Benchmark for Long-Horizon Planning in Large Minecraft Worlds**](https://arxiv.org/abs/2312.12891)<br><sub>Proceedings of the 6th ICAPS Workshop on the International Planning Competition (WIPC)</sub> | 2023-12 | 10 | [GitHub](https://github.com/IretonLiu/mine-pddl) · ★ 23 |
-| [**SWE-bench: Can Language Models Resolve Real-World GitHub Issues?**](https://arxiv.org/abs/2310.06770)<br><sub>ICLR 2024</sub> | 2023-10 | 5331 | [GitHub](https://github.com/SWE-bench/SWE-bench) · ★ 6,330 |
-| [**AgentBench: Evaluating LLMs as Agents**](https://arxiv.org/abs/2308.03688)<br><sub>International Conference on Learning Representations</sub> | 2023-08 | 3236 | [GitHub](https://github.com/THUDM/AgentBench) · ★ 3,852 |
-| [**ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs**](https://arxiv.org/abs/2307.16789)<br><sub>International Conference on Learning Representations</sub> | 2023-07 | 2922 | [GitHub](https://github.com/OpenBMB/ToolBench) · ★ 5,781 |
+| [**SWE-bench: Can Language Models Resolve Real-World GitHub Issues?**](https://arxiv.org/abs/2310.06770)<br><sub>ICLR 2024</sub> | 2023-10 | 5331 | [GitHub](https://github.com/SWE-bench/SWE-bench) · ★ 6,333 |
+| [**AgentBench: Evaluating LLMs as Agents**](https://arxiv.org/abs/2308.03688)<br><sub>International Conference on Learning Representations</sub> | 2023-08 | 3241 | [GitHub](https://github.com/THUDM/AgentBench) · ★ 3,855 |
+| [**ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs**](https://arxiv.org/abs/2307.16789)<br><sub>International Conference on Learning Representations</sub> | 2023-07 | 2928 | [GitHub](https://github.com/OpenBMB/ToolBench) · ★ 5,781 |
 | [**WebArena: A Realistic Web Environment for Building Autonomous Agents**](https://arxiv.org/abs/2307.13854)<br><sub>ICLR 2024</sub> | 2023-07 | 2678 | [GitHub](https://github.com/web-arena-x/webarena) · ★ 1,656 |
-| [**Mind2Web: Towards a Generalist Agent for the Web**](https://arxiv.org/abs/2306.06070)<br><sub>Advances in Neural Information Processing Systems</sub> | 2023-06 | 2015 | [GitHub](https://github.com/OSU-NLP-Group/Mind2Web) · ★ 1,039 |
-| [**WebShop: Towards Scalable Real-World Web Interaction with Grounded Language Agents**](https://arxiv.org/abs/2207.01206)<br><sub>Advances in Neural Information Processing Systems</sub> | 2022-07 | 1898 | [GitHub](https://github.com/princeton-nlp/WebShop) · ★ 622 |
-| [**PlanBench: An Extensible Benchmark for Evaluating Large Language Models on Planning and Reasoning about Change**](https://arxiv.org/abs/2206.10498) | 2022-06 | 819 | — |
-| [**BEHAVIOR-1K: A benchmark for embodied AI with 1,000 everyday activities and realistic simulation**](https://proceedings.mlr.press/v205/li23a.html)<br><sub>Proceedings of The 6th Conference on Robot Learning</sub> | 2022 | 474 | [GitHub](https://github.com/StanfordVL/BEHAVIOR-1K) · ★ 1,828 |
+| [**Mind2Web: Towards a Generalist Agent for the Web**](https://arxiv.org/abs/2306.06070)<br><sub>Advances in Neural Information Processing Systems</sub> | 2023-06 | 2021 | [GitHub](https://github.com/OSU-NLP-Group/Mind2Web) · ★ 1,040 |
+| [**WebShop: Towards Scalable Real-World Web Interaction with Grounded Language Agents**](https://arxiv.org/abs/2207.01206)<br><sub>Advances in Neural Information Processing Systems</sub> | 2022-07 | 1901 | [GitHub](https://github.com/princeton-nlp/WebShop) · ★ 623 |
+| [**PlanBench: An Extensible Benchmark for Evaluating Large Language Models on Planning and Reasoning about Change**](https://arxiv.org/abs/2206.10498) | 2022-06 | 820 | — |
+| [**BEHAVIOR-1K: A benchmark for embodied AI with 1,000 everyday activities and realistic simulation**](https://proceedings.mlr.press/v205/li23a.html)<br><sub>Proceedings of The 6th Conference on Robot Learning</sub> | 2022 | 474 | [GitHub](https://github.com/StanfordVL/BEHAVIOR-1K) · ★ 1,831 |
 | [**WebGPT: Browser-assisted question-answering with human feedback**](https://arxiv.org/abs/2112.09332) | 2021-12 | 2892 | — |
-| [**ALFRED: A Benchmark for Interpreting Grounded Instructions for Everyday Tasks**](https://openaccess.thecvf.com/content_CVPR_2020/html/Shridhar_ALFRED_A_Benchmark_for_Interpreting_Grounded_Instructions_for_Everyday_Tasks_CVPR_2020_paper.html)<br><sub>Proceedings of the IEEE/CVF conference on computer vision and pattern recognition</sub> | 2019-12 | 1485 | [GitHub](https://github.com/askforalfred/alfred) · ★ 533 |
+| [**ALFRED: A Benchmark for Interpreting Grounded Instructions for Everyday Tasks**](https://openaccess.thecvf.com/content_CVPR_2020/html/Shridhar_ALFRED_A_Benchmark_for_Interpreting_Grounded_Instructions_for_Everyday_Tasks_CVPR_2020_paper.html)<br><sub>Proceedings of the IEEE/CVF conference on computer vision and pattern recognition</sub> | 2019-12 | 1488 | [GitHub](https://github.com/askforalfred/alfred) · ★ 533 |
 | [**World of Bits: An Open-Domain Platform for Web-Based Agents**](https://proceedings.mlr.press/v70/shi17a.html)<br><sub>Proceedings of the 34th International Conference on Machine Learning</sub> | 2017 | 411 | — |
 
 [← All collections](README.md) · [Repository overview](../README.md)

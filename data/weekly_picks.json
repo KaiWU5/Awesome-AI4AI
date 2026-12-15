@@ -1,8 +1,24 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "cadence": "Weekly news picks, refreshed every Monday alongside citation rankings.",
   "selection": "The top stories from the trailing 30 days, scored on publisher authority, discussion volume, whether a concrete verifiable result is reported, whether it changes what agent builders do now, whether an artifact was released, and expected durability. Only primary sources are cited, and performance claims remain attributed to their publishers.",
   "items": [
+    {
+      "date": "2026-12-14",
+      "kind": "Open-weight release",
+      "source": "DeepSeek",
+      "title": "DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort",
+      "url": "https://api-docs.deepseek.com/news/news261214/",
+      "why": "DeepSeek releases MIT-licensed 763B MoE weights (1M context) and updates deepseek-flash at unchanged API pricing with parallel tool calls, background computer use, and internal RSI infrastructure and Ascend kernel benchmarks. DeepSeek reports 61.1 on Terminal-Bench 4.1 (+21.9 over 1017), 46.5 on Terminal-Bench Science (+35.2), 13.1 on SWE-sweep, and 83.3 on the OSWorld V2.1 offline subset."
+    },
+    {
+      "date": "2026-12-14",
+      "kind": "Paper",
+      "source": "Li et al. · arXiv",
+      "title": "From Tasks to Projects: Long-Horizon Software Engineering Agents",
+      "url": "https://arxiv.org/abs/2612.21569",
+      "why": "Comparing evaluation protocols across who produces prior repository state and whether earlier behavior is re-checked, the authors report that coding agents succeed markedly less often when building on their own earlier work and that retaining conversation history does not close the gap. They propose obligation-based metrics for retained functionality and active-requirement conformance."
+    },
     {
       "date": "2026-12-11",
       "kind": "Model release",
@@ -26,14 +42,6 @@
       "title": "Muse Ember 1.1: Pushing the Intelligence-Efficiency Frontier",
       "url": "https://research.meta.ai/blog/muse-ember-1-1",
       "why": "Meta releases Muse Ember 1.1 for high-volume sub-agent, coding, and multimodal workloads at $0.07 input / $0.35 output per 1M tokens with a 1M context window and no long-context premium. Meta reports 54.0% on Terminal-Bench 4.1-AA (+12.1 points over 1.0), 66.4% on Agents' Last Exam, and 75.7% partial on OSWorld 2.1 at roughly half the cost per task."
-    },
-    {
-      "date": "2026-12-08",
-      "kind": "Paper",
-      "source": "MiniMax Code · arXiv",
-      "title": "MiniMax Code: Harness Engineering for Agent Efficiency",
-      "url": "https://arxiv.org/abs/2612.13801",
-      "why": "Evaluating the same MiniMax M4 checkpoint across eight mainstream coding harnesses on 230 tasks, the authors find top-tier accuracy converges while per-task token cost varies nearly threefold. They formulate whole-system efficiency across Token Efficiency, Attention Efficiency, and Leverage Efficiency under a non-inferiority quality gate."
     },
     {
       "date": "2026-12-04",
@@ -66,14 +74,6 @@
       "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
       "url": "https://arxiv.org/abs/2612.02442",
       "why": "The authors introduce a minimal general-purpose harness providing a shell, self-managed memory and a meter, and report outperforming Codex, Claude Code and Gemini CLI across all 11 frontier settings by 5.1 points on average at 49% lower cost. With lower-tier models, first-party preset harnesses still win."
-    },
-    {
-      "date": "2026-12-01",
-      "kind": "Model release",
-      "source": "Amazon",
-      "title": "Introducing Amazon Ergo",
-      "url": "https://www.aboutamazon.com/amazon-ergo",
-      "why": "Amazon releases a 1.1T-parameter mixture-of-experts model with 55B active parameters and a 1M-token context. It publishes the weights under the Amazon Ergo Open-Weights License and serves the model on Bedrock. Amazon reports throughput above 400 output tokens per second on Trainium3."
     },
     {
       "date": "2026-11-18",
