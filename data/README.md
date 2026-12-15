@@ -7,7 +7,6 @@ This directory contains the structured sources used to generate the public repos
 | `papers.json` | Canonical catalog with public `collections` and fine-grained provenance `sections` | Pull requests + maintainer citation refresh |
 | `catalog_meta.json` | Public collection policy, survey baseline, citation refresh date, and year grouping | Maintainer citation refresh |
 | `weekly_picks.json` | Current source-linked papers, releases, blogs, and research news | Weekly maintainer review + dated archive in `../highlights/` |
-| `featured_blogs.json` | Evergreen primary-source engineering blogs highlighted on the homepage | Maintainer curation |
 | `closure_audit.json` | Source of truth for the 35-system ownership/evidence audit | Survey audit process |
 | `closure_audit.csv` | Flat export of the audit | `scripts/build_evidence.py` |
 | `closure_audit_summary.json` | Aggregate stage, target, evidence, and source counts | `scripts/build_evidence.py` |

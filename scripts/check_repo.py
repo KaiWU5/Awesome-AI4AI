@@ -212,7 +212,6 @@ for path in MARKDOWN:
 
 papers = json.loads((ROOT / "data" / "papers.json").read_text())
 weekly = json.loads((ROOT / "data" / "weekly_picks.json").read_text())
-featured_blogs = json.loads((ROOT / "data" / "featured_blogs.json").read_text())
 audit = json.loads((ROOT / "data" / "closure_audit.json").read_text())
 catalog_meta = json.loads((ROOT / "data" / "catalog_meta.json").read_text())
 
@@ -275,49 +274,6 @@ else:
     ).hexdigest()
     if f"<!-- weekly-news-sha256:{fingerprint} -->" not in current_archive.read_text():
         failures.append("current weekly archive does not match weekly_picks.json")
-
-try:
-    featured_updated = date.fromisoformat(featured_blogs["updated"])
-except (KeyError, ValueError):
-    featured_updated = None
-    failures.append("featured_blogs.json has an invalid updated date")
-featured_items = featured_blogs.get("items", [])
-if not 1 <= len(featured_items) <= 12:
-    failures.append("featured_blogs.json must contain 1–12 engineering blog items")
-if not featured_blogs.get("selection"):
-    failures.append("featured_blogs.json has no selection policy")
-if featured_updated and weekly_updated and (weekly_updated - featured_updated).days > 30:
-    failures.append(
-        f"featured_blogs.json is stale ({featured_updated.isoformat()} vs weekly "
-        f"{weekly_updated.isoformat()}); review primary engineering blogs and update it"
-    )
-required_blog_fields = {"date", "source", "title", "url", "why"}
-blog_urls = []
-blog_dates = []
-for index, item in enumerate(featured_items, 1):
-    missing_fields = sorted(required_blog_fields - set(item))
-    if missing_fields:
-        failures.append(
-            f"featured blog item {index} is missing: {', '.join(missing_fields)}"
-        )
-        continue
-    blog_urls.append(item["url"])
-    blog_dates.append(item["date"])
-    if not item["url"].startswith("https://"):
-        failures.append(f"featured blog item {index} has an invalid URL")
-    if "|" in str(item["title"]) or "|" in str(item["why"]):
-        failures.append(f"featured blog item {index} contains '|' in title or why")
-    try:
-        published = date.fromisoformat(item["date"])
-    except ValueError:
-        failures.append(f"featured blog item {index} has an invalid date")
-        continue
-    if featured_updated and published > featured_updated:
-        failures.append(f"featured blog item {index} date is newer than featured_blogs updated")
-if len(blog_urls) != len(set(blog_urls)):
-    failures.append("featured_blogs.json contains duplicate blog URLs")
-if blog_dates != sorted(blog_dates, reverse=True):
-    failures.append("featured_blogs.json items are not sorted newest first")
 
 audit_keys = [record["bib_key"] for record in audit["records"]]
 missing = sorted(set(audit_keys) - set(papers))
@@ -412,24 +368,6 @@ else:
         (item.get("date") for item in news_items), reverse=True
     ):
         failures.append("news items are not newest first")
-
-blogs_heading = "## 📰 Featured Engineering Blogs"
-if blogs_heading not in readme:
-    failures.append("README is missing the Featured Engineering Blogs heading")
-else:
-    rankings_pos = readme.index("## 📈 Live Rankings")
-    blogs_pos = readme.index(blogs_heading)
-    benchmarks_pos = readme.index("## 🧪 Benchmarks")
-    if not (rankings_pos < blogs_pos < benchmarks_pos):
-        failures.append(
-            "Featured Engineering Blogs must appear after Live Rankings and before Benchmarks"
-        )
-    blogs_section = readme[blogs_pos:benchmarks_pos]
-    for item in featured_items:
-        title = str(item.get("title", "")).replace("|", "\\|")
-        fragment = f"[**{title}**]({item.get('url', '')})"
-        if blogs_section.count(fragment) != 1:
-            failures.append(f"README does not render featured blog exactly once: {title}")
 
 catalog_index_path = ROOT / "catalog" / "README.md"
 if not catalog_index_path.is_file():
