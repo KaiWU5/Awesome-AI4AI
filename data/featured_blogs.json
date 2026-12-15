@@ -1,76 +1,76 @@
 {
-  "updated": "2026-12-11",
-  "selection": "Primary-source engineering posts that change how builders design long-horizon agents, harnesses, sandboxes, and verification loops. Prefer lab posts with concrete architecture or failure modes over product announcements.",
+  "updated": "2026-12-15",
+  "selection": "Recent primary-source engineering posts that change how builders design long-horizon agents, harnesses, sandboxes, durable execution, and cross-session memory. Reviewed on every weekly refresh; prefer lab posts with concrete architecture or production failure modes over product announcements.",
   "items": [
     {
-      "date": "2026-05-08",
+      "date": "2026-12-08",
+      "source": "LangChain",
+      "title": "Building Persistent Agents",
+      "url": "https://www.langchain.com/blog/building-persistent-agents",
+      "why": "Architectural blueprint for persistent always-on agents: progressive skill/tool disclosure, filesystem context offloading, middleware guardrails, and scoped self-improving memory."
+    },
+    {
+      "date": "2026-11-18",
       "source": "OpenAI",
-      "title": "Running Codex safely at OpenAI",
-      "url": "https://openai.com/index/running-codex-safely/",
-      "why": "Operational blueprint for sandbox and approval policies, network controls, telemetry, and audit trails."
+      "title": "Inside the Codex sandbox",
+      "url": "https://openai.com/index/inside-the-codex-sandbox/",
+      "why": "Deep dive into OS-level sandbox boundaries, permission profiles, read-only .git/.codex guards, and defense-in-depth for coding agents running commands locally."
+    },
+    {
+      "date": "2026-11-17",
+      "source": "LangChain",
+      "title": "What We've Learned Building Proactive Agents",
+      "url": "https://www.langchain.com/blog/what-weve-learned-building-proactive-agents",
+      "why": "Production lessons on seed, feedback, and outcome memory signals, handling salience/expiry/deduplication, and running background dreaming jobs to consolidate traces."
+    },
+    {
+      "date": "2026-11-06",
+      "source": "Anthropic",
+      "title": "The components of agent memory",
+      "url": "https://www.anthropic.com/research/components-of-agent-memory",
+      "why": "Explains how Claude writes cross-session memory notes, builds wiki representations and compact MEMORY.md indices, and uses offline dreaming to audit notes against transcripts."
+    },
+    {
+      "date": "2026-10-19",
+      "source": "Vercel",
+      "title": "Making every harness durable",
+      "url": "https://vercel.com/blog/making-every-harness-durable",
+      "why": "Introduces open-source durable-harness log-and-queue crash recovery so Codex, Claude Code, Pi, and OpenCode sessions resume mid-turn without repeating completed model calls."
+    },
+    {
+      "date": "2026-10-14",
+      "source": "OpenAI",
+      "title": "How Third Moment Research runs 10,000 agents for 36+ hours",
+      "url": "https://openai.com/index/third-moment-research/",
+      "why": "Production self-improvement field report: Codex profiles recorded trajectories to cut backtests from 3 hours to 3–5 minutes, with an outer harness supervising multi-day runs."
+    },
+    {
+      "date": "2026-09-23",
+      "source": "Cursor",
+      "title": "Improved token efficiency for longer agent runs",
+      "url": "https://cursor.com/blog/improved-token-efficiency",
+      "why": "Harness-layer context reuse, subagent delegation tradeoffs, and model-routing changes that cut token spend by 7% across long coding runs without degrading quality."
+    },
+    {
+      "date": "2026-09-10",
+      "source": "OpenAI",
+      "title": "Introducing the Agents API",
+      "url": "https://openai.com/index/introducing-the-agents-api/",
+      "why": "Details the managed Codex harness architecture: automatic context compaction, tool search, programmatic tool calling, parallel subagents, and hosted sandboxes."
+    },
+    {
+      "date": "2026-09-10",
+      "source": "Cursor",
+      "title": "Introducing Projects",
+      "url": "https://cursor.com/blog/projects",
+      "why": "Multi-month coordinator architecture that syncs shared agent knowledge across cloud and local VMs while delegating work to thousands of subagents."
     },
     {
       "date": "2026-04-23",
       "source": "Cognition",
       "title": "What we learned building cloud agents",
       "url": "https://cognition.ai/blog/what-we-learned-building-cloud-agents",
-      "why": "Field report on microVM isolation, full-state hypervisor snapshots, orchestration, and governance for cloud agents."
-    },
-    {
-      "date": "2026-04-08",
-      "source": "Anthropic",
-      "title": "Scaling managed agents: Decoupling the brain from the hands",
-      "url": "https://www.anthropic.com/engineering/managed-agents",
-      "why": "Describes a meta-harness that separates session logs, harness loops, and sandboxes for long-horizon agents."
-    },
-    {
-      "date": "2026-03-24",
-      "source": "Anthropic",
-      "title": "Harness design for long-running application development",
-      "url": "https://www.anthropic.com/engineering/harness-design-long-running-apps",
-      "why": "Follow-up field notes on structuring harnesses so agents can build full applications without collapsing mid-run."
-    },
-    {
-      "date": "2026-03-03",
-      "source": "Inngest",
-      "title": "Your agent needs a harness, not a framework",
-      "url": "https://www.inngest.com/blog/your-agent-needs-a-harness-not-a-framework",
-      "why": "Makes the reliability case for durable harness infrastructure over framework-only agent stacks."
-    },
-    {
-      "date": "2026-02-17",
-      "source": "LangChain",
-      "title": "Improving Deep Agents with harness engineering",
-      "url": "https://blog.langchain.com/improving-deep-agents-with-harness-engineering/",
-      "why": "Reports that harness changes alone can move benchmark scores when the model is held fixed."
-    },
-    {
-      "date": "2026-02-11",
-      "source": "OpenAI",
-      "title": "Harness engineering",
-      "url": "https://openai.com/index/harness-engineering/",
-      "why": "Argues that reliable agent-first software comes from harness constraints and verification, not model prompts alone."
-    },
-    {
-      "date": "2025-11-26",
-      "source": "Anthropic",
-      "title": "Effective harnesses for long-running agents",
-      "url": "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents",
-      "why": "Shows how initializer and coding agents, feature lists, progress files, and clean git handoffs keep work moving across many context windows."
-    },
-    {
-      "date": "2025-09-11",
-      "source": "Anthropic",
-      "title": "Writing effective tools for AI agents",
-      "url": "https://www.anthropic.com/engineering/writing-tools-for-agents",
-      "why": "Tool-interface design rules that reduce failed calls and make long-horizon tool use safer."
-    },
-    {
-      "date": "2024-12-19",
-      "source": "Anthropic",
-      "title": "Building effective AI agents",
-      "url": "https://www.anthropic.com/engineering/building-effective-agents",
-      "why": "Practical guidance on when to use workflows versus autonomous agents, and how to keep the loop simple."
+      "why": "Field report on microVM isolation, full-state hypervisor snapshots, orchestration, and governance for surviving multi-day async SDLC gaps."
     }
   ]
 }

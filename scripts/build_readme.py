@@ -342,28 +342,6 @@ if header.count(featured_marker) != 1:
 header_lead, header_remainder = header.split(featured_marker)
 parts = [header_lead.rstrip(), ""]
 
-featured_items = FEATURED_BLOGS.get("items", [])
-if featured_items:
-    parts += [
-        '<a id="featured-blogs"></a>',
-        "",
-        "## 📰 Featured Engineering Blogs",
-        "",
-        f"> **Updated {FEATURED_BLOGS.get('updated', WEEKLY['updated'])}.** "
-        f"{FEATURED_BLOGS.get('selection', 'Primary-source engineering posts for builders.')}",
-        "",
-        "| Date · Source | Post | Why it matters |",
-        "|:--|:--|:--|",
-    ]
-    for item in sorted(featured_items, key=lambda blog: blog["date"], reverse=True):
-        blog_date = item["date"].replace("-", "‑")
-        parts.append(
-            f"| {blog_date}<br><sub>{item['source']}</sub> | "
-            f"[**{item['title']}**]({item['url']}) | "
-            f"{item['why']} |"
-        )
-    parts.append("")
-
 parts += [
     '<a id="monthly-news"></a>',
     '<a id="weekly-news"></a>',
@@ -523,6 +501,28 @@ else:
     parts.append("_Rising open-source rankings will appear after the next maintainer refresh._")
 parts.append("")
 
+featured_items = FEATURED_BLOGS.get("items", [])
+if featured_items:
+    parts += [
+        '<a id="featured-blogs"></a>',
+        "",
+        "## 📰 Featured Engineering Blogs",
+        "",
+        f"> **Updated {FEATURED_BLOGS.get('updated', WEEKLY['updated'])}.** "
+        f"{FEATURED_BLOGS.get('selection', 'Primary-source engineering posts for builders.')}",
+        "",
+        "| Date · Source | Post | Why it matters |",
+        "|:--|:--|:--|",
+    ]
+    for item in sorted(featured_items, key=lambda blog: blog["date"], reverse=True):
+        blog_date = item["date"].replace("-", "‑")
+        parts.append(
+            f"| {blog_date}<br><sub>{item['source']}</sub> | "
+            f"[**{item['title']}**]({item['url']}) | "
+            f"{item['why']} |"
+        )
+    parts.append("")
+
 parts += [header_remainder.strip(), ""]
 CATALOG_DIR.mkdir(exist_ok=True)
 generated_collection_pages = set()
@@ -609,13 +609,13 @@ readme = "\n".join(parts) + "\n"
 
 toc = [
     "- [🚀 Start Here](#-start-here)",
-    "- [📰 Featured Engineering Blogs](#featured-blogs)",
     f"- [📅 Weekly News · Top {len(WEEKLY['items'])}](#weekly-news)",
     "- [📈 Live Rankings](#-live-rankings)",
     "  - [Top Ranking Papers by Average Monthly Citations](#top-ranking-papers-by-average-monthly-citations)",
     "  - [🏆 Most-Cited Papers by Year](#-most-cited-papers-by-year)",
     "  - [⭐ Most-Starred Open-Source Projects](#-most-starred-open-source-projects)",
     "  - [🚀 Rising Open-Source Projects](#-rising-open-source-projects)",
+    "- [📰 Featured Engineering Blogs](#featured-blogs)",
     "- [🧪 Benchmarks](#-benchmarks)",
     "- [🛠️ Harness Design](#-harness-design)",
     "- [🧠 Model Design](#-model-design)",

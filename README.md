@@ -76,13 +76,13 @@
 <summary><b>🗂️ Explore the full collection</b></summary>
 
 - [🚀 Start Here](#-start-here)
-- [📰 Featured Engineering Blogs](#featured-blogs)
 - [📅 Weekly News · Top 10](#weekly-news)
 - [📈 Live Rankings](#-live-rankings)
   - [Top Ranking Papers by Average Monthly Citations](#top-ranking-papers-by-average-monthly-citations)
   - [🏆 Most-Cited Papers by Year](#-most-cited-papers-by-year)
   - [⭐ Most-Starred Open-Source Projects](#-most-starred-open-source-projects)
   - [🚀 Rising Open-Source Projects](#-rising-open-source-projects)
+- [📰 Featured Engineering Blogs](#featured-blogs)
 - [🧪 Benchmarks](#-benchmarks)
 - [🛠️ Harness Design](#-harness-design)
 - [🧠 Model Design](#-model-design)
@@ -95,25 +95,6 @@
 </details>
 
 <br>
-
-<a id="featured-blogs"></a>
-
-## 📰 Featured Engineering Blogs
-
-> **Updated 2026-12-11.** Primary-source engineering posts that change how builders design long-horizon agents, harnesses, sandboxes, and verification loops. Prefer lab posts with concrete architecture or failure modes over product announcements.
-
-| Date · Source | Post | Why it matters |
-|:--|:--|:--|
-| 2026‑05‑08<br><sub>OpenAI</sub> | [**Running Codex safely at OpenAI**](https://openai.com/index/running-codex-safely/) | Operational blueprint for sandbox and approval policies, network controls, telemetry, and audit trails. |
-| 2026‑04‑23<br><sub>Cognition</sub> | [**What we learned building cloud agents**](https://cognition.ai/blog/what-we-learned-building-cloud-agents) | Field report on microVM isolation, full-state hypervisor snapshots, orchestration, and governance for cloud agents. |
-| 2026‑04‑08<br><sub>Anthropic</sub> | [**Scaling managed agents: Decoupling the brain from the hands**](https://www.anthropic.com/engineering/managed-agents) | Describes a meta-harness that separates session logs, harness loops, and sandboxes for long-horizon agents. |
-| 2026‑03‑24<br><sub>Anthropic</sub> | [**Harness design for long-running application development**](https://www.anthropic.com/engineering/harness-design-long-running-apps) | Follow-up field notes on structuring harnesses so agents can build full applications without collapsing mid-run. |
-| 2026‑03‑03<br><sub>Inngest</sub> | [**Your agent needs a harness, not a framework**](https://www.inngest.com/blog/your-agent-needs-a-harness-not-a-framework) | Makes the reliability case for durable harness infrastructure over framework-only agent stacks. |
-| 2026‑02‑17<br><sub>LangChain</sub> | [**Improving Deep Agents with harness engineering**](https://blog.langchain.com/improving-deep-agents-with-harness-engineering/) | Reports that harness changes alone can move benchmark scores when the model is held fixed. |
-| 2026‑02‑11<br><sub>OpenAI</sub> | [**Harness engineering**](https://openai.com/index/harness-engineering/) | Argues that reliable agent-first software comes from harness constraints and verification, not model prompts alone. |
-| 2025‑11‑26<br><sub>Anthropic</sub> | [**Effective harnesses for long-running agents**](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents) | Shows how initializer and coding agents, feature lists, progress files, and clean git handoffs keep work moving across many context windows. |
-| 2025‑09‑11<br><sub>Anthropic</sub> | [**Writing effective tools for AI agents**](https://www.anthropic.com/engineering/writing-tools-for-agents) | Tool-interface design rules that reduce failed calls and make long-horizon tool use safer. |
-| 2024‑12‑19<br><sub>Anthropic</sub> | [**Building effective AI agents**](https://www.anthropic.com/engineering/building-effective-agents) | Practical guidance on when to use workflows versus autonomous agents, and how to keep the loop simple. |
 
 <a id="monthly-news"></a>
 <a id="weekly-news"></a>
@@ -275,6 +256,25 @@
 | [**agentscope-ai/ReMe**](https://github.com/agentscope-ai/ReMe) | 3,925 | **3,925** | [**HoMe: Toward Practical Harness Optimization of Memory Systems for AI Assistants**](https://arxiv.org/abs/2611.34624) | 2026-11 |
 | [**Mirix-AI/MIRIX**](https://github.com/Mirix-AI/MIRIX) | 3,533 | **3,533** | [**MIRIX-2.0: Multi-Agent Memory System**](https://arxiv.org/abs/2611.12068) | 2026-11 |
 | [**microsoft/RD-Agent**](https://github.com/microsoft/RD-Agent) | 15,756 | **1,970** | [**Agent^2 RL-Bench: Can LLM Agents Engineer Agentic RL Post-Training?**](https://arxiv.org/abs/2604.10547) | 2026-04 |
+
+<a id="featured-blogs"></a>
+
+## 📰 Featured Engineering Blogs
+
+> **Updated 2026-12-15.** Recent primary-source engineering posts that change how builders design long-horizon agents, harnesses, sandboxes, durable execution, and cross-session memory. Reviewed on every weekly refresh; prefer lab posts with concrete architecture or production failure modes over product announcements.
+
+| Date · Source | Post | Why it matters |
+|:--|:--|:--|
+| 2026‑12‑08<br><sub>LangChain</sub> | [**Building Persistent Agents**](https://www.langchain.com/blog/building-persistent-agents) | Architectural blueprint for persistent always-on agents: progressive skill/tool disclosure, filesystem context offloading, middleware guardrails, and scoped self-improving memory. |
+| 2026‑11‑18<br><sub>OpenAI</sub> | [**Inside the Codex sandbox**](https://openai.com/index/inside-the-codex-sandbox/) | Deep dive into OS-level sandbox boundaries, permission profiles, read-only .git/.codex guards, and defense-in-depth for coding agents running commands locally. |
+| 2026‑11‑17<br><sub>LangChain</sub> | [**What We've Learned Building Proactive Agents**](https://www.langchain.com/blog/what-weve-learned-building-proactive-agents) | Production lessons on seed, feedback, and outcome memory signals, handling salience/expiry/deduplication, and running background dreaming jobs to consolidate traces. |
+| 2026‑11‑06<br><sub>Anthropic</sub> | [**The components of agent memory**](https://www.anthropic.com/research/components-of-agent-memory) | Explains how Claude writes cross-session memory notes, builds wiki representations and compact MEMORY.md indices, and uses offline dreaming to audit notes against transcripts. |
+| 2026‑10‑19<br><sub>Vercel</sub> | [**Making every harness durable**](https://vercel.com/blog/making-every-harness-durable) | Introduces open-source durable-harness log-and-queue crash recovery so Codex, Claude Code, Pi, and OpenCode sessions resume mid-turn without repeating completed model calls. |
+| 2026‑10‑14<br><sub>OpenAI</sub> | [**How Third Moment Research runs 10,000 agents for 36+ hours**](https://openai.com/index/third-moment-research/) | Production self-improvement field report: Codex profiles recorded trajectories to cut backtests from 3 hours to 3–5 minutes, with an outer harness supervising multi-day runs. |
+| 2026‑09‑23<br><sub>Cursor</sub> | [**Improved token efficiency for longer agent runs**](https://cursor.com/blog/improved-token-efficiency) | Harness-layer context reuse, subagent delegation tradeoffs, and model-routing changes that cut token spend by 7% across long coding runs without degrading quality. |
+| 2026‑09‑10<br><sub>OpenAI</sub> | [**Introducing the Agents API**](https://openai.com/index/introducing-the-agents-api/) | Details the managed Codex harness architecture: automatic context compaction, tool search, programmatic tool calling, parallel subagents, and hosted sandboxes. |
+| 2026‑09‑10<br><sub>Cursor</sub> | [**Introducing Projects**](https://cursor.com/blog/projects) | Multi-month coordinator architecture that syncs shared agent knowledge across cloud and local VMs while delegating work to thousands of subagents. |
+| 2026‑04‑23<br><sub>Cognition</sub> | [**What we learned building cloud agents**](https://cognition.ai/blog/what-we-learned-building-cloud-agents) | Field report on microVM isolation, full-state hypervisor snapshots, orchestration, and governance for surviving multi-day async SDLC gaps. |
 
 
 
