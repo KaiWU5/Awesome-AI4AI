@@ -52461,5 +52461,21 @@
    "harness-design"
   ],
   "first_public_date": "2026-12-13"
+ },
+ "zhan2026aion": {
+  "title": "AION: Next-Generation Tasks and Practical Harness for Time Series",
+  "venue": "arXiv",
+  "date": "2026-05",
+  "arxiv_id": "2605.25045",
+  "url": "https://arxiv.org/abs/2605.25045",
+  "citations": null,
+  "code": "https://github.com/ztxtech/aion",
+  "sections": [
+   "targets/harness"
+  ],
+  "collections": [
+   "harness-design"
+  ],
+  "github_stars": 14
  }
 }
