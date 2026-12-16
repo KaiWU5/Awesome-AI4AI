@@ -17,7 +17,7 @@
   Top AI-for-AI papers, open-source harnesses, and weekly news — curated for builders and researchers. <strong>Stay tuned 🔥</strong>
 </p>
 
-<p><strong>Living catalog: 3097 papers</strong> · 1318 benchmarks · 1817 harness studies · 834 model studies<br><sub>Collections overlap. The original survey covers 223 papers.</sub></p>
+<p><strong>Living catalog: 3098 papers</strong> · 1318 benchmarks · 1818 harness studies · 834 model studies<br><sub>Collections overlap. The original survey covers 223 papers.</sub></p>
 
 <p>
   <a href="assets/AI4AI-Survey.pdf"><img src="https://img.shields.io/badge/-Paper_(nice_layout)-B31B1B.svg?style=flat-square" alt="Paper, nice layout"></a>
@@ -286,9 +286,9 @@
   <img src="assets/harness-design.png" width="92%" alt="Evidence chain for reliable harness interventions">
 </p>
 
-> **1817 papers** · Complete collection is newest first under [`catalog/harness-design.md`](catalog/harness-design.md). The homepage preview below ranks by citations and GitHub adoption so builders see high-signal work first.
+> **1818 papers** · Complete collection is newest first under [`catalog/harness-design.md`](catalog/harness-design.md). The homepage preview below ranks by citations and GitHub adoption so builders see high-signal work first.
 
-**[Browse all 1817 papers →](catalog/harness-design.md)** · Top 12 high-signal papers shown below.
+**[Browse all 1818 papers →](catalog/harness-design.md)** · Top 12 high-signal papers shown below.
 
 | Paper | Date | Citations | Code |
 |:--|:--:|:--:|:--:|

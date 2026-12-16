@@ -2,7 +2,7 @@
 
 [← All collections](README.md) · [News and rankings](../README.md) · [← Previous page](harness-design.md) · Page 2 of 2
 
-**1817 papers** · Complete collection, newest first. Cross-collection papers appear once in each assigned collection.
+**1818 papers** · Complete collection, newest first. Cross-collection papers appear once in each assigned collection.
 
 | Paper | Date | Citations | Code |
 |:--|:--:|:--:|:--:|
@@ -344,6 +344,7 @@
 | [**LoopTrap: Termination Poisoning Attacks on LLM Agents**](https://arxiv.org/abs/2605.05846) | 2026-05 | 5 | — |
 | [**Learning Agent-Compatible Context Management for Long-Horizon Tasks**](https://arxiv.org/abs/2605.30785) | 2026-05 | 22 | — |
 | [**SpecBench: Measuring Reward Hacking in Long-Horizon Coding Agents**](https://arxiv.org/abs/2605.21384) | 2026-05 | 48 | [GitHub](https://github.com/WecoAI/SpecBench) · ★ 17 |
+| [**AION: Next-Generation Tasks and Practical Harness for Time Series**](https://arxiv.org/abs/2605.25045) | 2026-05 | — | [GitHub](https://github.com/ztxtech/aion) · ★ 14 |
 | [**Toward autonomous long-horizon engineering for ML research**](https://arxiv.org/abs/2604.13018) | 2026-04 | 26 | [GitHub](https://github.com/AweAI-Team/AiScientist) · ★ 150 |
 | [**Squeez: Task-Conditioned Tool-Output Pruning for Coding Agents**](https://arxiv.org/abs/2604.04979) | 2026-04 | 6 | [GitHub](https://github.com/KRLabsOrg/squeez) · ★ 28 |
 | [**Dive into Claude Code: The Design Space of Today's and Future AI Agent Systems**](https://arxiv.org/abs/2604.14228) | 2026-04 | 85 | [GitHub](https://github.com/VILA-Lab/Dive-into-Claude-Code) · ★ 2,285 |
