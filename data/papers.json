@@ -52461,5 +52461,69 @@
    "harness-design"
   ],
   "first_public_date": "2026-12-13"
+ },
+ "ye2026agonalpha": {
+  "title": "AgonAlpha: Autonomous Alpha Discovery via Prompt Economy and Scalable Agentic Search",
+  "venue": "arXiv",
+  "date": "2026-08",
+  "arxiv_id": "2608.11250",
+  "url": "https://arxiv.org/abs/2608.11250",
+  "citations": null,
+  "code": "https://github.com/AutoResearch-Factory/AgonAlpha",
+  "sections": [
+   "targets/harness"
+  ],
+  "collections": [
+   "harness-design"
+  ],
+  "github_stars": 13,
+  "first_public_date": "2026-08-04"
+ },
+ "du2026autonumerics": {
+  "title": "AutoNumerics: An Autonomous, PDE-Agnostic Multi-Agent Pipeline for Scientific Computing",
+  "venue": "arXiv",
+  "date": "2026-02",
+  "arxiv_id": "2602.17607",
+  "url": "https://arxiv.org/abs/2602.17607",
+  "citations": null,
+  "code": "https://github.com/Daviddjddu/Autonumerics",
+  "sections": [
+   "targets/harness"
+  ],
+  "collections": [
+   "harness-design"
+  ],
+  "github_stars": 5,
+  "first_public_date": "2026-02-19"
+ },
+ "thind2025optimai": {
+  "title": "OptimAI: Optimization from Natural Language Using LLM-Powered AI Agents",
+  "venue": "arXiv",
+  "date": "2025-04",
+  "arxiv_id": "2504.16918",
+  "url": "https://arxiv.org/abs/2504.16918",
+  "citations": null,
+  "code": null,
+  "sections": [
+   "targets/harness"
+  ],
+  "collections": [
+   "harness-design"
+  ],
+  "first_public_date": "2025-04-23"
+ },
+ "ren2026whatsmissing": {
+  "title": "What's Missing in Autonomous Research? A Systematization of Systems, Benchmarks, and Verification",
+  "venue": "Research Square",
+  "date": "2026-07",
+  "arxiv_id": "",
+  "url": "https://doi.org/10.21203/rs.3.rs-10060294/v1",
+  "citations": null,
+  "code": null,
+  "sections": [
+   "analyses"
+  ],
+  "collections": [],
+  "first_public_date": "2026-07-14"
  }
 }

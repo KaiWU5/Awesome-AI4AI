@@ -2,7 +2,7 @@
 
 [← All collections](README.md) · [News and rankings](../README.md) · [← Previous page](harness-design.md) · Page 2 of 2
 
-**1817 papers** · Complete collection, newest first. Cross-collection papers appear once in each assigned collection.
+**1820 papers** · Complete collection, newest first. Cross-collection papers appear once in each assigned collection.
 
 | Paper | Date | Citations | Code |
 |:--|:--:|:--:|:--:|
@@ -300,6 +300,7 @@
 | [**Self-Evolving Embodied Agents via Skill-Harness Evolution**](https://arxiv.org/abs/2608.11350) | 2026-08 | 54 | — |
 | [**Read, Route, Patch: Robust Test-Time Evolution for LLM Agents**](https://arxiv.org/abs/2611.18585) | 2026-08 | 0 | — |
 | [**PAST-Bench: Benchmarking the Foundations of Recursive Self-Improvement in Personal Agents**](https://arxiv.org/abs/2608.04003) | 2026-08 | 27 | [GitHub](https://github.com/Gen-Verse/PAST-Bench) · ★ 41 |
+| [**AgonAlpha: Autonomous Alpha Discovery via Prompt Economy and Scalable Agentic Search**](https://arxiv.org/abs/2608.11250) | 2026-08 | — | [GitHub](https://github.com/AutoResearch-Factory/AgonAlpha) · ★ 13 |
 | [**HarnessCompass: Guiding Automatic Harness Evolution toward Generalizable and Effective Agent Harnesses**](https://arxiv.org/abs/2608.01918) | 2026-08 | 33 | — |
 | [**PILOT in the Loop: Live Self-Improvement for Long-Horizon Agents**](https://arxiv.org/abs/2608.26530) | 2026-08 | 5 | — |
 | [**Recursive Experiential-Working Memory Evolution for Long-Horizon Agent Harnesses**](https://arxiv.org/abs/2608.24876) | 2026-08 | 25 | [GitHub](https://github.com/Gen-Verse/Recuris) · ★ 284 |
@@ -358,6 +359,7 @@
 | [**Natural-Language Agent Harnesses**](https://arxiv.org/abs/2603.25723) | 2026-03 | 95 | — |
 | [**Bilevel Autoresearch: Meta-Autoresearching Itself**](https://arxiv.org/abs/2603.23420) | 2026-03 | 21 | [GitHub](https://github.com/EdwardOptimization/Bilevel-Autoresearch) · ★ 215 |
 | [**Schema First Tool APIs for LLM Agents: A Controlled Study of Tool Misuse, Recovery, and Budgeted Performance**](https://arxiv.org/abs/2603.13404) | 2026-03 | 13 | [GitHub](https://github.com/akgitrepos/schema-first-tool-apis-experiments) · ★ 0 |
+| [**AutoNumerics: An Autonomous, PDE-Agnostic Multi-Agent Pipeline for Scientific Computing**](https://arxiv.org/abs/2602.17607) | 2026-02 | — | [GitHub](https://github.com/Daviddjddu/Autonumerics) · ★ 5 |
 | [**DARWIN: Dynamic Agentically Rewriting Self-Improving Network**](https://arxiv.org/abs/2602.05848) | 2026-02 | 1 | [GitHub](https://github.com/henryyjiang/DARWIN) · ★ 0 |
 | [**ReCreate: Reasoning and Creating Domain Agents Driven by Experience**](https://aclanthology.org/2026.acl-long.1432/)<br><sub>ACL 2026</sub> | 2026-01 | 42 | [GitHub](https://github.com/zz-haooo/ReCreate) · ★ 173 |
 | [**SWE-Pruner: Self-Adaptive Context Pruning for Coding Agents**](https://arxiv.org/abs/2601.16746) | 2026-01 | 82 | [GitHub](https://github.com/Ayanami1314/swe-pruner) · ★ 322 |
@@ -387,6 +389,7 @@
 | [**Runaway is Ashamed, But Helpful: On the Early-Exit Behavior of Large Language Model-based Agents in Embodied Environments**](https://aclanthology.org/2025.findings-emnlp.1304/)<br><sub>Findings of the Association for Computational Linguistics: EMNLP 2025</sub> | 2025-05 | 17 | [GitHub](https://github.com/Coldmist-Lu/AgentExit) · ★ 2 |
 | [**Is there a half-life for the success rates of AI agents?**](https://arxiv.org/abs/2505.05115) | 2025-05 | 12 | — |
 | [**Darwin Godel Machine: Open-ended evolution of self-improving agents**](https://openreview.net/forum?id=pUpzQZTvGY) | 2025-05 | 597 | [GitHub](https://github.com/jennyzzt/dgm) · ★ 2,621 |
+| [**OptimAI: Optimization from Natural Language Using LLM-Powered AI Agents**](https://arxiv.org/abs/2504.16918) | 2025-04 | — | — |
 | [**Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory**](https://doi.org/10.3233/faia251160)<br><sub>European Conference on Artificial Intelligence (ECAI)</sub> | 2025-04 | 1472 | [GitHub](https://github.com/mem0ai/mem0) · ★ 70,509 |
 | [**Process Reward Models That Think**](https://arxiv.org/abs/2504.16828)<br><sub>Transactions on Machine Learning Research</sub> | 2025-04 | 196 | [GitHub](https://github.com/mukhal/ThinkPRM) · ★ 96 |
 | [**Why Do Multi-Agent LLM Systems Fail?**](https://proceedings.neurips.cc/paper_files/paper/2025/hash/b1041e52d3be19f0a9bc491657488e4a-Abstract-Datasets_and_Benchmarks_Track.html)<br><sub>Advances in Neural Information Processing Systems</sub> | 2025-03 | 1343 | [GitHub](https://github.com/multi-agent-systems-failure-taxonomy/MAST) · ★ 445 |
