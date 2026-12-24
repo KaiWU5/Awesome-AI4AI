@@ -2,6 +2,7 @@
 
 A permanent record of the repository's human-curated top papers, releases, blogs, and research news. Each edition is a dated snapshot of the weekly selection at that refresh. Citation rankings refresh separately in the live README.
 
+- [2026-12-24](2026-12-24.md)
 - [2026-12-15](2026-12-15.md)
 - [2026-12-14](2026-12-14.md)
 - [2026-12-11](2026-12-11.md)

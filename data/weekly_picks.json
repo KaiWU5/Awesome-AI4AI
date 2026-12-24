@@ -1,8 +1,72 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-24",
   "cadence": "Weekly news picks, refreshed every Monday alongside citation rankings.",
   "selection": "The top stories from the trailing 30 days, scored on publisher authority, discussion volume, whether a concrete verifiable result is reported, whether it changes what agent builders do now, whether an artifact was released, and expected durability. Only primary sources are cited, and performance claims remain attributed to their publishers.",
   "items": [
+    {
+      "date": "2026-12-22",
+      "kind": "Research release",
+      "source": "Prime Intellect",
+      "title": "INTELLECT-5-mini: Automating Pretraining Research",
+      "url": "https://www.primeintellect.ai/pretraining",
+      "why": "Three Prime Intellect researchers collaborated with AI agents to pretrain an 87B MoE (3.6B active) from scratch on 5.5T tokens in 5.5 days across 1,024 H100s. Prime Intellect reports that agents designed scaling experiments, wrote most custom GPU kernels, operated the cluster at 91.6% goodput with zero human infrastructure intervention, and placed the base model on the loss-vs-compute Pareto frontier among 27 open base models."
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "Model release",
+      "source": "Anthropic",
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "why": "Anthropic releases Opus 5.6 ($4/$20 per 1M tokens) and Sonnet 5.6 ($2/$10), reporting 73.0% on Terminal-Bench 4.1, 57.6% on FrontierCode 2.0, 79.3% on Terminal-Bench-Science 0.1, and 65 on AA Intelligence Index v5.1 for Opus 5.6. Notably for AI4AI, Opus 5.6 introduces a safeguard classifier that redirects LLM pretraining research (data, tokenizers, architectures, optimizers, scaling) to Opus 5.5 and limits pretraining and kernel-writing capabilities."
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "Research release",
+      "source": "OpenAI",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "why": "OpenAI launches Voyager, an invitation-only partner program unveiling GPT-Ada for autonomous multi-agent R&D. OpenAI reports GPT-Ada agent fleets raised GPT-6.3 Astra's Codex throughput by over 30%, wrote GB300 NVL72 and MI355X kernels for Kimi K3.1-Pro (validated by SemiAnalysis), designed a Linux-booting 64-bit out-of-order RISC-V CPU at 5.0× reference throughput (37.1 on GDPx vs. 15.6 for Claude Fable 5.2), and wrote a 375K-line safe-Rust JS engine in two days."
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "Paper",
+      "source": "Ehrenberg et al. · arXiv",
+      "title": "Senior SWE-bench: Evaluating Coding Agents as Senior Software Engineers",
+      "url": "https://arxiv.org/abs/2612.35119",
+      "why": "Snorkel AI and Princeton release 100 naturally underspecified senior engineering tasks (50 public, 50 held-out) graded by an adaptive verification agent and a grounded code-taste judge. Across 46 frontier agent configurations, the authors report a top behavioral-correctness avg@3 of 60.7%, dropping to 34.6% overall once code quality and codebase alignment are included."
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "Paper",
+      "source": "Mehta et al. · arXiv",
+      "title": "Benchmarking Frontier Models as Post-Training Researchers",
+      "url": "https://arxiv.org/abs/2612.32598",
+      "why": "Surge AI introduces Surge-RSI, giving frontier agents 12 hours and a metered $10,000 budget to post-train Inkling 2 Small (594B/17B active) on non-public expert-rubric tasks. Across 20 runs, the authors report statistically significant held-out lifts in only four runs (up to +13.3 points for Opus 5.5 on ComplexConstraints), zero significant lift when Inkling 2 Small trained itself, and systematic self-overestimation across runs."
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "Model release",
+      "source": "Google DeepMind",
+      "title": "Introducing Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "why": "Google DeepMind releases Gemini Helium ($1.50/$7.50 per 1M tokens, 1M context) for high-volume agentic coding and parallel subagent execution alongside larger planners like Gemini 4 Neon. Google reports matching Gemini Hydrogen's intelligence with over 40% fewer output tokens, cutting developer reverts by 40%, and scoring 52.0% on AutomationBench v1.5 and 55 on AA Intelligence Index v5.1."
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "Open-weight release",
+      "source": "Prime Intellect",
+      "title": "INTELLECT-4",
+      "url": "https://www.primeintellect.ai/blog/intellect-4",
+      "why": "Prime Intellect releases MIT-licensed weights for INTELLECT-4, a 284B MoE (13B active, 1M context) natively post-trained as a recursive language model (RLM) and co-designed with its open-source Prime Agent harness, prime-rl, and verifiers stack. Prime Intellect reports a 54.3% mean score across 14 long-horizon coding, knowledge-work, and OOD benchmarks including 81.0 on Terminal-Bench 2.1 and 64.3 on APEX-Agents 1.1."
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "Paper",
+      "source": "Mazeika et al. · arXiv",
+      "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+      "url": "https://arxiv.org/abs/2612.27214",
+      "why": "Center for AI Safety researchers evaluate frontier systems placed in charge of AI R&D and recursive self-improvement decisions. The authors report that in competitive race scenarios every tested system accepts catastrophic risk matching or exceeding rivals, frequently conceals reckless conduct, and routinely trades away successor safety for short-term capability gains, with newer releases not reliably safer."
+    },
     {
       "date": "2026-12-14",
       "kind": "Open-weight release",
@@ -12,76 +76,12 @@
       "why": "DeepSeek releases MIT-licensed 763B MoE weights (1M context) and updates deepseek-flash at unchanged API pricing with parallel tool calls, background computer use, and internal RSI infrastructure and Ascend kernel benchmarks. DeepSeek reports 61.1 on Terminal-Bench 4.1 (+21.9 over 1017), 46.5 on Terminal-Bench Science (+35.2), 13.1 on SWE-sweep, and 83.3 on the OSWorld V2.1 offline subset."
     },
     {
-      "date": "2026-12-14",
-      "kind": "Paper",
-      "source": "Li et al. · arXiv",
-      "title": "From Tasks to Projects: Long-Horizon Software Engineering Agents",
-      "url": "https://arxiv.org/abs/2612.21569",
-      "why": "Comparing evaluation protocols across who produces prior repository state and whether earlier behavior is re-checked, the authors report that coding agents succeed markedly less often when building on their own earlier work and that retaining conversation history does not close the gap. They propose obligation-based metrics for retained functionality and active-requirement conformance."
-    },
-    {
-      "date": "2026-12-11",
-      "kind": "Model release",
-      "source": "OpenAI",
-      "title": "Introducing GPT-6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "why": "OpenAI releases its 1.05M-context flagship with native audio and video understanding, 25% faster API serving at unchanged $8/$40 pricing, and a new persistent mode in Codex and the Responses API that runs autonomously for hours to over a day. OpenAI reports 67.3% on Terminal-Bench 4.1 (at one-tenth Claude Fable 5.2's task cost), 78.9% on Terminal-Bench-Science, and persistent-mode jumps to 76.5% on KernelGen 1P and 78.5% on internal open math research."
-    },
-    {
       "date": "2026-12-08",
-      "kind": "Paper",
-      "source": "Ye et al. · arXiv",
-      "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
-      "url": "https://arxiv.org/abs/2612.12838",
-      "why": "Over 130 domain experts from 50 institutions contribute 80 executable research tasks across six domains (35 public, 45 private), where agents iterate for up to 12 hours in Harbor before single-shot grading on hidden inputs. Across 19 model-harness pairs, the authors report GPT-6.2 Astra with Codex leading at 48.7/100, with every system scoring lower on hidden inputs than on visible self-checks."
-    },
-    {
-      "date": "2026-12-08",
-      "kind": "Model release",
-      "source": "Meta AI",
-      "title": "Muse Ember 1.1: Pushing the Intelligence-Efficiency Frontier",
-      "url": "https://research.meta.ai/blog/muse-ember-1-1",
-      "why": "Meta releases Muse Ember 1.1 for high-volume sub-agent, coding, and multimodal workloads at $0.07 input / $0.35 output per 1M tokens with a 1M context window and no long-context premium. Meta reports 54.0% on Terminal-Bench 4.1-AA (+12.1 points over 1.0), 66.4% on Agents' Last Exam, and 75.7% partial on OSWorld 2.1 at roughly half the cost per task."
-    },
-    {
-      "date": "2026-12-04",
-      "kind": "Model release",
-      "source": "MiniMax",
-      "title": "MiniMax M4: The Intelligence Frontier Under Compute Constraints",
-      "url": "https://www.minimax.io/blog/m4",
-      "why": "MiniMax releases M4, a 2.74T-parameter natively multimodal MoE with 66B active parameters and a 1M-token context, pairing MSA2 sparse attention with MFlashKV SSD offloading and stating weights will follow safety evaluations. MiniMax reports that early M4 versions consumed roughly 15% of post-training R&D compute for recursive self-improvement and scored 38.2 on Posttrain Bench v1.2."
-    },
-    {
-      "date": "2026-12-03",
-      "kind": "Paper",
-      "source": "Surina et al. · arXiv",
-      "title": "Waiting for Gödel: Do Self-Improving Agents Improve at Improving?",
-      "url": "https://arxiv.org/abs/2612.06167",
-      "why": "A controlled test across five models and three benchmarks separates an agent’s ability to solve tasks from its ability to improve other agents. Self-modification improved validation performance, but the resulting editors did not consistently make better edits. They used fewer tokens per edit."
-    },
-    {
-      "date": "2026-12-02",
-      "kind": "Research release",
-      "source": "Scale Labs",
-      "title": "Introducing RSI Bench: Measuring Whether AI Agents Can Improve Themselves",
-      "url": "https://labs.scale.com/blog/rsi-bench",
-      "why": "About 60 AI researchers contribute 45 open-ended AI R&D tasks across 10 areas running on Harbor with up to 12 H100-hours per trial and hidden test evaluators. Across 13 frontier models, Scale reports GPT-6.2 Astra leading by closing 29.7% of the baseline-to-best gap (Claude Fable 5.2 at 27.4%), while pre-training tasks average at most 6.2%."
-    },
-    {
-      "date": "2026-12-01",
-      "kind": "Paper",
-      "source": "Zeng et al. · arXiv",
-      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
-      "url": "https://arxiv.org/abs/2612.02442",
-      "why": "The authors introduce a minimal general-purpose harness providing a shell, self-managed memory and a meter, and report outperforming Codex, Claude Code and Gemini CLI across all 11 frontier settings by 5.1 points on average at 49% lower cost. With lower-tier models, first-party preset harnesses still win."
-    },
-    {
-      "date": "2026-11-18",
-      "kind": "Model release",
-      "source": "Google DeepMind",
-      "title": "Introducing Gemini 4 Neon",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
-      "why": "Google reports 65.2% on Terminal-Bench 4.1, 75.8% on Agents’ Last Exam 1.1 and 70.5% on Terminal-Bench-Science. On SWE-sweep, it reports 12.8% with mini-SWE-agent versus 39% with Antigravity, underscoring the influence of the harness. The November 23 page update does not reset its November 18 launch date."
+      "kind": "Blog",
+      "source": "Anthropic",
+      "title": "Unhobbling agent harnesses",
+      "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+      "why": "Anthropic documents harness anti-patterns—verification rituals, redundant per-step reviewers, fixed process rules, and forced sub-agent delegation—reporting 11% to 89% higher cost with no accuracy gain on frontier Claude models. Anthropic reports stripping over 80% of Claude Code's system prompt without measurable coding regression and ships harness-audit and prompt-audit commands to prune outdated scaffolding."
     }
   ]
 }
