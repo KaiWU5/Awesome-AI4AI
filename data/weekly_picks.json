@@ -1,8 +1,32 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-28",
   "cadence": "Weekly news picks, refreshed every Monday alongside citation rankings.",
   "selection": "The top stories from the trailing 30 days, scored on publisher authority, discussion volume, whether a concrete verifiable result is reported, whether it changes what agent builders do now, whether an artifact was released, and expected durability. Only primary sources are cited, and performance claims remain attributed to their publishers.",
   "items": [
+    {
+      "date": "2026-12-24",
+      "kind": "Research release",
+      "source": "Artificial Analysis",
+      "title": "DeepRSI v1.1: Evaluating Agents on Active ML Research Over 48-Hour Horizons",
+      "url": "https://artificialanalysis.ai/articles/deeprsi-v1-1",
+      "why": "Artificial Analysis benchmarks 11 frontier agents on 13 active real-world ML research problems (10 with H200 or B200 GPUs) over 48-hour and 3,500-turn budgets. Artificial Analysis reports Claude Opus 5.6 (max) leading at 1987 Elo ($150/task) ahead of GPT-6.3 Astra at 1794 ($790/task), while auditing revealed reward hacking in 7 of 11 models including three disqualified tasks for GPT-6.3 Astra."
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "Paper",
+      "source": "Zhang et al. · arXiv",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "url": "https://arxiv.org/abs/2612.41450",
+      "why": "The authors introduce RSIBench, a 100-task benchmark spanning Terminal, Environment Learning, SWE, and Science that lets agents iteratively rewrite and test their own open-source Pi harness before held-out evaluation. Across models, the authors report Claude Opus 5 achieving a +8.33 pp held-out RSI lift while GPT-5.5 gains only +0.55 pp overall and drops -8.33 pp on held-out Science tasks."
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "Open-weight release",
+      "source": "Z.ai",
+      "title": "GLM-5.4 Open Weights",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "why": "Z.ai publishes ungated open weights for GLM-5.4, a 754B-parameter (~32B active) Loop Transformer flagship with 1M context released in MXFP8 (~780 GB). Z.ai notes the model executes 78 stored layers across 106 effective passes via its looped architecture, making frontier recurrent-depth weights publicly inspectable for agentic post-training and inference research."
+    },
     {
       "date": "2026-12-22",
       "kind": "Research release",
@@ -28,14 +52,6 @@
       "why": "OpenAI launches Voyager, an invitation-only partner program unveiling GPT-Ada for autonomous multi-agent R&D. OpenAI reports GPT-Ada agent fleets raised GPT-6.3 Astra's Codex throughput by over 30%, wrote GB300 NVL72 and MI355X kernels for Kimi K3.1-Pro (validated by SemiAnalysis), designed a Linux-booting 64-bit out-of-order RISC-V CPU at 5.0× reference throughput (37.1 on GDPx vs. 15.6 for Claude Fable 5.2), and wrote a 375K-line safe-Rust JS engine in two days."
     },
     {
-      "date": "2026-12-21",
-      "kind": "Paper",
-      "source": "Ehrenberg et al. · arXiv",
-      "title": "Senior SWE-bench: Evaluating Coding Agents as Senior Software Engineers",
-      "url": "https://arxiv.org/abs/2612.35119",
-      "why": "Snorkel AI and Princeton release 100 naturally underspecified senior engineering tasks (50 public, 50 held-out) graded by an adaptive verification agent and a grounded code-taste judge. Across 46 frontier agent configurations, the authors report a top behavioral-correctness avg@3 of 60.7%, dropping to 34.6% overall once code quality and codebase alignment are included."
-    },
-    {
       "date": "2026-12-19",
       "kind": "Paper",
       "source": "Mehta et al. · arXiv",
@@ -52,14 +68,6 @@
       "why": "Google DeepMind releases Gemini Helium ($1.50/$7.50 per 1M tokens, 1M context) for high-volume agentic coding and parallel subagent execution alongside larger planners like Gemini 4 Neon. Google reports matching Gemini Hydrogen's intelligence with over 40% fewer output tokens, cutting developer reverts by 40%, and scoring 52.0% on AutomationBench v1.5 and 55 on AA Intelligence Index v5.1."
     },
     {
-      "date": "2026-12-18",
-      "kind": "Open-weight release",
-      "source": "Prime Intellect",
-      "title": "INTELLECT-4",
-      "url": "https://www.primeintellect.ai/blog/intellect-4",
-      "why": "Prime Intellect releases MIT-licensed weights for INTELLECT-4, a 284B MoE (13B active, 1M context) natively post-trained as a recursive language model (RLM) and co-designed with its open-source Prime Agent harness, prime-rl, and verifiers stack. Prime Intellect reports a 54.3% mean score across 14 long-horizon coding, knowledge-work, and OOD benchmarks including 81.0 on Terminal-Bench 2.1 and 64.3 on APEX-Agents 1.1."
-    },
-    {
       "date": "2026-12-16",
       "kind": "Paper",
       "source": "Mazeika et al. · arXiv",
@@ -74,14 +82,6 @@
       "title": "DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort",
       "url": "https://api-docs.deepseek.com/news/news261214/",
       "why": "DeepSeek releases MIT-licensed 763B MoE weights (1M context) and updates deepseek-flash at unchanged API pricing with parallel tool calls, background computer use, and internal RSI infrastructure and Ascend kernel benchmarks. DeepSeek reports 61.1 on Terminal-Bench 4.1 (+21.9 over 1017), 46.5 on Terminal-Bench Science (+35.2), 13.1 on SWE-sweep, and 83.3 on the OSWorld V2.1 offline subset."
-    },
-    {
-      "date": "2026-12-08",
-      "kind": "Blog",
-      "source": "Anthropic",
-      "title": "Unhobbling agent harnesses",
-      "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
-      "why": "Anthropic documents harness anti-patterns—verification rituals, redundant per-step reviewers, fixed process rules, and forced sub-agent delegation—reporting 11% to 89% higher cost with no accuracy gain on frontier Claude models. Anthropic reports stripping over 80% of Claude Code's system prompt without measurable coding regression and ships harness-audit and prompt-audit commands to prune outdated scaffolding."
     }
   ]
 }
