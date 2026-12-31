@@ -61,7 +61,7 @@
     "collections": [
       "benchmarks"
     ],
-    "github_stars": 13113,
+    "github_stars": 13114,
     "semantic_scholar_id": "d67976e4cd3ddc541172455c854c2be76d15baae"
   },
   "bonatti2025windows": {
@@ -78,7 +78,7 @@
     "collections": [
       "benchmarks"
     ],
-    "github_stars": 934
+    "github_stars": 936
   },
   "buildbench2025": {
     "title": "BuildBench: Benchmarking LLM Agents on Compiling Real-World Open-Source Software",
@@ -127,7 +127,7 @@
       "benchmarks",
       "harness-design"
     ],
-    "github_stars": 447
+    "github_stars": 448
   },
   "chan2025mlebench": {
     "title": "MLE-bench: Evaluating machine learning agents on machine learning engineering",
@@ -143,7 +143,7 @@
     "collections": [
       "benchmarks"
     ],
-    "github_stars": 1831
+    "github_stars": 1832
   },
   "chen2024spin": {
     "title": "SPIN: Self-Play Fine-Tuning Converts Weak Language Models to Strong Language Models",
@@ -184,7 +184,7 @@
     "collections": [
       "model-design"
     ],
-    "github_stars": 20243
+    "github_stars": 20245
   },
   "chen2025loop": {
     "title": "Reinforcement Learning for Long-Horizon Interactive LLM Agents",
@@ -231,7 +231,7 @@
     "collections": [
       "benchmarks"
     ],
-    "github_stars": 15966
+    "github_stars": 16014
   },
   "chen2026aiscientist": {
     "title": "Toward autonomous long-horizon engineering for ML research",
@@ -259,7 +259,7 @@
       "benchmarks",
       "harness-design"
     ],
-    "github_stars": 150
+    "github_stars": 151
   },
   "chen2026harnessxcomposableadaptiveevolvable": {
     "title": "HarnessX: A Composable, Adaptive, and Evolvable Agent Harness Foundry",
@@ -336,7 +336,7 @@
     "collections": [
       "harness-design"
     ],
-    "github_stars": 71063
+    "github_stars": 71174
   },
   "choudhury2025processrewardmodelsllm": {
     "title": "Process Reward Models for LLM Agents: Practical Framework and Directions",
@@ -425,7 +425,7 @@
     "collections": [
       "benchmarks"
     ],
-    "github_stars": 1964
+    "github_stars": 1966
   },
   "deng2023mind2web": {
     "title": "Mind2Web: Towards a Generalist Agent for the Web",
@@ -550,7 +550,7 @@
     "collections": [
       "model-design"
     ],
-    "github_stars": 2496
+    "github_stars": 2498
   },
   "frontierswe2026": {
     "title": "FrontierSWE",
@@ -574,7 +574,7 @@
     "date": "2025-07",
     "arxiv_id": "2507.21046",
     "url": "https://arxiv.org/abs/2507.21046",
-    "citations": 203,
+    "citations": 235,
     "code": "https://github.com/CharlesQ9/Self-Evolving-Agents",
     "sections": [
       "analyses"
@@ -674,7 +674,7 @@
     "collections": [
       "harness-design"
     ],
-    "github_stars": 4211
+    "github_stars": 4212
   },
   "han2026robocerebra": {
     "title": "RoboCerebra: A Large-scale Benchmark for Long-horizon Robotic Manipulation Evaluation",
@@ -841,7 +841,7 @@
     "collections": [
       "benchmarks"
     ],
-    "github_stars": 246
+    "github_stars": 247
   },
   "jansen2025codescientist": {
     "title": "CodeScientist: End-to-End Semi-Automated Scientific Discovery with Code-based Experimentation",
@@ -891,7 +891,7 @@
       "confidence": "medium"
     },
     "collections": [],
-    "github_stars": 1670
+    "github_stars": 1673
   },
   "jiang2026darwindynamicagenticallyrewriting": {
     "title": "DARWIN: Dynamic Agentically Rewriting Self-Improving Network",
@@ -915,7 +915,7 @@
     "date": "2023-10",
     "arxiv_id": "2310.06770",
     "url": "https://arxiv.org/abs/2310.06770",
-    "citations": 5331,
+    "citations": 5937,
     "code": "https://github.com/SWE-bench/SWE-bench",
     "sections": [
       "foundations/long-horizon"
@@ -923,7 +923,7 @@
     "collections": [
       "benchmarks"
     ],
-    "github_stars": 6381
+    "github_stars": 6383
   },
   "jin2026chainswe": {
     "title": "ChainSWE: Benchmarking Coding Agents on Multi-Bug Software Maintenance",
@@ -1064,7 +1064,7 @@
       "benchmarks",
       "harness-design"
     ],
-    "github_stars": 68
+    "github_stars": 67
   },
   "kimi2026k3": {
     "title": "Kimi K3: Open Frontier Intelligence",
@@ -1084,7 +1084,7 @@
       "model-design",
       "harness-design"
     ],
-    "github_stars": 9218
+    "github_stars": 9223
   },
   "kirgis2026shadow": {
     "title": "Can AI Agents Conduct Open-Ended AI Research? Early Evidence from Two Case Studies",
@@ -1212,7 +1212,7 @@
       "confidence": "high"
     },
     "collections": [],
-    "github_stars": 1637
+    "github_stars": 1645
   },
   "lee2024benchmarking": {
     "title": "Benchmarking Mobile Device Control Agents across Diverse Configurations",
@@ -1252,7 +1252,7 @@
     "date": "2026-03",
     "arxiv_id": "2603.28052",
     "url": "https://arxiv.org/abs/2603.28052",
-    "citations": 523,
+    "citations": 528,
     "code": "https://github.com/stanford-iris-lab/meta-harness-tbench2-artifact",
     "sections": [
       "targets/harness"
@@ -1271,7 +1271,7 @@
     "collections": [
       "harness-design"
     ],
-    "github_stars": 1284
+    "github_stars": 1287
   },
   "lee2026rhi": {
     "title": "Recursive harness self-improvement",
@@ -1313,7 +1313,7 @@
     "collections": [
       "benchmarks"
     ],
-    "github_stars": 1841,
+    "github_stars": 1842,
     "semantic_scholar_id": "69764fcc646e4c608ac08eeb4c784cf8465268d2"
   },
   "li2025salt": {
@@ -1322,7 +1322,7 @@
     "date": "2025-10",
     "arxiv_id": "2510.20022",
     "url": "https://arxiv.org/abs/2510.20022",
-    "citations": 41,
+    "citations": 43,
     "code": null,
     "sections": [
       "targets/weights"
@@ -1361,7 +1361,7 @@
     "collections": [
       "harness-design"
     ],
-    "github_stars": 20243
+    "github_stars": 20245
   },
   "li2026acmagenticcontextmanagement": {
     "title": "ACM: Agentic Context Management for Long Horizon Tasks",
@@ -1433,7 +1433,7 @@
       "analyses"
     ],
     "collections": [],
-    "github_stars": 2064
+    "github_stars": 2070
   },
   "li2026weavebench": {
     "title": "WeaveBench: A Long-Horizon, Real-World Benchmark for Computer-Use Agents with Hybrid Interfaces",
@@ -1441,7 +1441,7 @@
     "date": "2026-06",
     "arxiv_id": "2606.09426",
     "url": "https://arxiv.org/abs/2606.09426",
-    "citations": 22,
+    "citations": 24,
     "code": null,
     "sections": [
       "evidence/benchmarks"
@@ -1503,7 +1503,7 @@
     "collections": [
       "benchmarks"
     ],
-    "github_stars": 3868
+    "github_stars": 3871
   },
   "liu2025mlmaster": {
     "title": "ML-Master: Towards AI-for-AI via integration of exploration and reasoning",
@@ -1546,7 +1546,7 @@
     "collections": [
       "harness-design"
     ],
-    "github_stars": 2298
+    "github_stars": 2300
   },
   "liu2026escherloopmutualevolutionclosedloop": {
     "title": "Escher-Loop: Mutual Evolution by Closed-Loop Self-Referential Optimization",
@@ -1601,7 +1601,7 @@
     "date": "2025-05",
     "arxiv_id": "2505.17616",
     "url": "https://aclanthology.org/2025.findings-emnlp.1304/",
-    "citations": 17,
+    "citations": 18,
     "code": "https://github.com/Coldmist-Lu/AgentExit",
     "sections": [
       "targets/harness"
@@ -1609,7 +1609,7 @@
     "collections": [
       "harness-design"
     ],
-    "github_stars": 2
+    "github_stars": 3
   },
   "lu2024aiscientist": {
     "title": "The AI Scientist: Towards fully automated open-ended scientific discovery",
@@ -1634,7 +1634,7 @@
       "confidence": "medium"
     },
     "collections": [],
-    "github_stars": 15186
+    "github_stars": 15190
   },
   "lu2026endtoendautomation": {
     "title": "Towards End-to-End Automation of AI Research",
@@ -1650,7 +1650,7 @@
     "collections": [
       "benchmarks"
     ],
-    "github_stars": 7668
+    "github_stars": 7673
   },
   "lu2026meta": {
     "title": "The Meta-Agent Challenge: Are Current Agents Capable of Autonomous Agent Development?",
@@ -1674,7 +1674,7 @@
     "date": "2024-02",
     "arxiv_id": "2402.05930",
     "url": "https://arxiv.org/abs/2402.05930",
-    "citations": 216,
+    "citations": 229,
     "code": "https://github.com/McGill-NLP/weblinx",
     "sections": [
       "evidence/benchmarks"
@@ -1730,7 +1730,7 @@
     "collections": [
       "benchmarks"
     ],
-    "github_stars": 139
+    "github_stars": 140
   },
   "ma2026trex": {
     "title": "TREX: Automating LLM Fine-tuning via Agent-Driven Tree-based Exploration",
@@ -1821,7 +1821,7 @@
     "collections": [
       "harness-design"
     ],
-    "github_stars": 473
+    "github_stars": 474
   },
   "meng2026rsibenchdata": {
     "title": "RSIBench-Data: Benchmarking Data-Centric Research for Recursive Self-Improvement",
@@ -1877,7 +1877,7 @@
     "date": "2025-07",
     "arxiv_id": "2507.22358",
     "url": "https://arxiv.org/abs/2507.22358",
-    "citations": 71,
+    "citations": 77,
     "code": "https://github.com/microsoft/magentic-ui",
     "sections": [
       "targets/harness"
@@ -1885,7 +1885,7 @@
     "collections": [
       "harness-design"
     ],
-    "github_stars": 10146
+    "github_stars": 10148
   },
   "nakano2022webgpt": {
     "title": "WebGPT: Browser-assisted question-answering with human feedback",
@@ -1932,7 +1932,7 @@
     "collections": [
       "benchmarks"
     ],
-    "github_stars": 198
+    "github_stars": 199
   },
   "novikov2025alphaevolve": {
     "title": "AlphaEvolve: A coding agent for scientific and algorithmic discovery",
@@ -2035,7 +2035,7 @@
     "collections": [
       "harness-design"
     ],
-    "github_stars": 44
+    "github_stars": 45
   },
   "ouyang2026skilloslearningskillcuration": {
     "title": "SkillOS: Learning Skill Curation for Self-Evolving Agents",
@@ -2066,7 +2066,7 @@
     "collections": [
       "harness-design"
     ],
-    "github_stars": 25849
+    "github_stars": 25876
   },
   "pan2026naturallanguageagentharnesses": {
     "title": "Natural-Language Agent Harnesses",
@@ -2113,7 +2113,7 @@
     "collections": [
       "harness-design"
     ],
-    "github_stars": 22513
+    "github_stars": 22519
   },
   "patil2023gorilla": {
     "title": "Gorilla: Large Language Model Connected with Massive APIs",
@@ -2129,7 +2129,7 @@
     "collections": [
       "model-design"
     ],
-    "github_stars": 13113
+    "github_stars": 13114
   },
   "posttrainbench2026": {
     "title": "PostTrainBench: Can LLM Agents Automate LLM Post-Training?",
@@ -2146,7 +2146,7 @@
       "benchmarks",
       "model-design"
     ],
-    "github_stars": 650
+    "github_stars": 651
   },
   "programbench2026": {
     "title": "ProgramBench: Can Language Models Rebuild Programs From Scratch?",
@@ -2189,7 +2189,7 @@
     "collections": [
       "harness-design"
     ],
-    "github_stars": 216
+    "github_stars": 215
   },
   "rakhsha2026lumina": {
     "title": "LUMINA: Long-horizon Understanding for Multi-turn Interactive Agents",
@@ -2220,7 +2220,7 @@
     "collections": [
       "benchmarks"
     ],
-    "github_stars": 1063
+    "github_stars": 1068
   },
   "ray2026structuredfeedbackimprovesrepair": {
     "title": "Structured Feedback Improves Repair in an LLM Agent Loop",
@@ -2267,7 +2267,7 @@
     "collections": [
       "harness-design"
     ],
-    "github_stars": 705
+    "github_stars": 706
   },
   "repogenesis2026": {
     "title": "RepoGenesis: Benchmarking End-to-End Microservice Generation from Readme to Repository",
@@ -2363,7 +2363,7 @@
       "confidence": "medium"
     },
     "collections": [],
-    "github_stars": 1912
+    "github_stars": 1913
   },
   "shao2026agent": {
     "title": "Do Agent Benchmarks Measure Capability? Protocol Validity in the Age of Agentic AI",
@@ -2420,7 +2420,7 @@
     "collections": [
       "harness-design"
     ],
-    "github_stars": 3475
+    "github_stars": 3476
   },
   "shridhar2020alfred": {
     "title": "ALFRED: A Benchmark for Interpreting Grounded Instructions for Everyday Tasks",
@@ -2476,7 +2476,7 @@
     "date": "2025-04",
     "arxiv_id": "2504.01848",
     "url": "https://arxiv.org/abs/2504.01848",
-    "citations": 435,
+    "citations": 511,
     "code": "https://github.com/openai/frontier-evals",
     "sections": [
       "evidence/benchmarks"
@@ -2626,7 +2626,7 @@
     "collections": [
       "benchmarks"
     ],
-    "github_stars": 186
+    "github_stars": 187
   },
   "swecycle2026": {
     "title": "SWE-Cycle: Benchmarking Code Agents across the Complete Issue Resolution Cycle",
@@ -2757,7 +2757,7 @@
     "date": "2026-04",
     "arxiv_id": "2604.27233",
     "url": "https://aclanthology.org/2026.gem-main.13/",
-    "citations": 9,
+    "citations": 10,
     "code": null,
     "sections": [
       "targets/harness"
@@ -2804,7 +2804,7 @@
       "confidence": "high"
     },
     "collections": [],
-    "github_stars": 5980
+    "github_stars": 5982
   },
   "tang2026fars": {
     "title": "FARS: A Fully Automated Research System Deployed at Scale",
@@ -2854,7 +2854,7 @@
     "date": "2026-01",
     "arxiv_id": "2601.11868",
     "url": "https://arxiv.org/abs/2601.11868",
-    "citations": 938,
+    "citations": 989,
     "code": "https://github.com/harbor-framework/terminal-bench-1",
     "sections": [
       "evidence/benchmarks"
@@ -2862,7 +2862,7 @@
     "collections": [
       "benchmarks"
     ],
-    "github_stars": 2641
+    "github_stars": 2642
   },
   "toolllm2023": {
     "title": "ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs",
@@ -2894,7 +2894,7 @@
     "collections": [
       "benchmarks"
     ],
-    "github_stars": 577
+    "github_stars": 578
   },
   "ursekar2026harnessopt": {
     "title": "HarnessOpt-Bench: Evaluating LLMs at Harness Optimization",
@@ -2941,7 +2941,7 @@
     "collections": [
       "harness-design"
     ],
-    "github_stars": 7401
+    "github_stars": 7400
   },
   "wang2025agent": {
     "title": "Agent Workflow Memory",
@@ -2957,7 +2957,7 @@
     "collections": [
       "harness-design"
     ],
-    "github_stars": 494
+    "github_stars": 493
   },
   "wang2025hell": {
     "title": "Hell or High Water: Evaluating Agentic Recovery from External Failures",
@@ -2965,7 +2965,7 @@
     "date": "2025-08",
     "arxiv_id": "2508.11027",
     "url": "https://arxiv.org/abs/2508.11027",
-    "citations": 14,
+    "citations": 15,
     "code": "https://github.com/JHU-CLSP/hell-or-high-water",
     "sections": [
       "evidence/benchmarks"
@@ -3130,7 +3130,7 @@
     "collections": [
       "harness-design"
     ],
-    "github_stars": 326
+    "github_stars": 327
   },
   "wang2026verificationhorizonsilverbullet": {
     "title": "The Verification Horizon: No Silver Bullet for Coding Agent Rewards",
@@ -3292,7 +3292,7 @@
     "collections": [
       "harness-design"
     ],
-    "github_stars": 20243
+    "github_stars": 20245
   },
   "wu2026contextbudget": {
     "title": "ContextBudget: Budget-Aware Context Management for Long-Horizon Search Agents",
@@ -3370,7 +3370,7 @@
     "collections": [
       "harness-design"
     ],
-    "github_stars": 2142
+    "github_stars": 2146
   },
   "xiao2026reducing": {
     "title": "Reducing Cost of LLM Agents with Trajectory Reduction",
@@ -3395,7 +3395,7 @@
     "url": "https://arxiv.org/abs/2404.07972",
     "citations": 2218,
     "code": "https://github.com/xlang-ai/OSWorld",
-    "github_stars": 3343,
+    "github_stars": 3348,
     "sections": [
       "foundations/long-horizon"
     ],
@@ -3417,7 +3417,7 @@
     "collections": [
       "benchmarks"
     ],
-    "github_stars": 583
+    "github_stars": 584
   },
   "xu2026adaptinginterfacemodelruntime": {
     "title": "Adapting the Interface, Not the Model: Runtime Harness Adaptation for Deterministic LLM Agents",
@@ -3491,7 +3491,7 @@
     "collections": [
       "harness-design"
     ],
-    "github_stars": 1033
+    "github_stars": 1034
   },
   "xu2026theagentcompany": {
     "title": "TheAgentCompany: Benchmarking LLM Agents on Consequential Real World Tasks",
@@ -3507,7 +3507,7 @@
     "collections": [
       "benchmarks"
     ],
-    "github_stars": 844
+    "github_stars": 847
   },
   "yamada2025aiscientistv2": {
     "title": "The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search",
@@ -3532,7 +3532,7 @@
       "confidence": "medium"
     },
     "collections": [],
-    "github_stars": 7668
+    "github_stars": 7673
   },
   "yang2026beyond": {
     "title": "Beyond Static Summarization: Proactive Memory Extraction for LLM Agents",
@@ -3576,7 +3576,7 @@
       "model-design",
       "harness-design"
     ],
-    "github_stars": 966
+    "github_stars": 969
   },
   "yao2022webshop": {
     "title": "WebShop: Towards Scalable Real-World Web Interaction with Grounded Language Agents",
@@ -3592,7 +3592,7 @@
     "collections": [
       "benchmarks"
     ],
-    "github_stars": 623
+    "github_stars": 625
   },
   "yao2023react": {
     "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
@@ -3610,7 +3610,7 @@
       "model-design",
       "harness-design"
     ],
-    "github_stars": 4337
+    "github_stars": 4339
   },
   "yao2023tot": {
     "title": "Tree of Thoughts: Deliberate Problem Solving with Large Language Models",
@@ -3626,7 +3626,7 @@
     "collections": [
       "model-design"
     ],
-    "github_stars": 6107
+    "github_stars": 6108
   },
   "yao2024tau": {
     "title": "τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains",
@@ -3636,7 +3636,7 @@
     "url": "https://arxiv.org/abs/2406.12045",
     "citations": 2495,
     "code": "https://github.com/sierra-research/tau-bench",
-    "github_stars": 1542,
+    "github_stars": 1546,
     "sections": [
       "foundations/long-horizon"
     ],
@@ -3650,7 +3650,7 @@
     "date": "2026-01",
     "arxiv_id": "2601.12030",
     "url": "https://aclanthology.org/2026.findings-acl.930/",
-    "citations": 15,
+    "citations": 17,
     "sections": [
       "evidence/benchmarks"
     ],
@@ -3673,7 +3673,7 @@
     "collections": [
       "harness-design"
     ],
-    "github_stars": 20243
+    "github_stars": 20245
   },
   "yehudai2026survey": {
     "title": "A Survey on Evaluation of LLM-based Agents",
@@ -3772,7 +3772,7 @@
     "collections": [
       "benchmarks"
     ],
-    "github_stars": 504
+    "github_stars": 505
   },
   "zelikman2022star": {
     "title": "STaR: Bootstrapping reasoning with reasoning",
@@ -3849,7 +3849,7 @@
     "date": "2025-05",
     "arxiv_id": "2505.22954",
     "url": "https://openreview.net/forum?id=pUpzQZTvGY",
-    "citations": 597,
+    "citations": 770,
     "code": "https://github.com/jennyzzt/dgm",
     "sections": [
       "targets/harness"
@@ -3868,7 +3868,7 @@
     "collections": [
       "harness-design"
     ],
-    "github_stars": 2649
+    "github_stars": 2654
   },
   "zhang2026agenticcontextengineeringevolving": {
     "title": "Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models",
@@ -3884,7 +3884,7 @@
     "collections": [
       "harness-design"
     ],
-    "github_stars": 1527
+    "github_stars": 1531
   },
   "zhang2026deepplanning": {
     "title": "DeepPlanning: Benchmarking Long-Horizon Agentic Planning with Verifiable Constraints",
@@ -4041,7 +4041,7 @@
     "date": "2023-07",
     "arxiv_id": "2307.13854",
     "url": "https://arxiv.org/abs/2307.13854",
-    "citations": 2678,
+    "citations": 2905,
     "code": "https://github.com/web-arena-x/webarena",
     "github_stars": 1658,
     "sections": [
@@ -4065,7 +4065,7 @@
     "collections": [
       "harness-design"
     ],
-    "github_stars": 370
+    "github_stars": 371
   },
   "zhou2026externalization": {
     "title": "Externalization in LLM Agents: A Unified Review of Memory, Skills, Protocols and Harness Engineering",
@@ -4112,7 +4112,7 @@
     "collections": [
       "harness-design"
     ],
-    "github_stars": 112
+    "github_stars": 113
   },
   "zhu2026toward": {
     "title": "Toward ultra-long-horizon agentic science: Cognitive accumulation for machine learning engineering",
@@ -4156,7 +4156,7 @@
       "benchmarks",
       "harness-design"
     ],
-    "github_stars": 858
+    "github_stars": 860
   },
   "xiao2026pilot": {
     "title": "PILOT in the Loop: Live Self-Improvement for Long-Horizon Agents",
@@ -4203,7 +4203,7 @@
     "collections": [
       "harness-design"
     ],
-    "github_stars": 23337
+    "github_stars": 23366
   },
   "chi2026ai4aibench": {
     "title": "AI4AI-Bench: Benchmarking LLM Agents in Algorithmic Design for Recursive Self-Improvement",
@@ -4356,7 +4356,7 @@
       "model-design"
     ],
     "first_public_date": "2026-09-08",
-    "github_stars": 1664
+    "github_stars": 1665
   },
   "ke2026evoharnessbench": {
     "title": "EvoHarnessBench: Can Your Agents Keep Pace with an Evolving Harness?",
@@ -4442,7 +4442,7 @@
       "harness-design"
     ],
     "first_public_date": "2026-09-21",
-    "github_stars": 1921
+    "github_stars": 1928
   },
   "zhu2026agenterrordataset": {
     "title": "Agent Error Dataset: Scaling 50,000 Error--Diagnosis Pairs for Failure Analysis and Error-Aware Post-Training",
@@ -4683,7 +4683,7 @@
       "harness-design"
     ],
     "first_public_date": "2026-09-17",
-    "github_stars": 3778
+    "github_stars": 3776
   },
   "dai2026rri": {
     "title": "Recursive Reward Improvement via Adversarial Meta-Prompt Evolution",
@@ -4848,7 +4848,7 @@
       "harness-design"
     ],
     "first_public_date": "2026-10-09",
-    "github_stars": 33802
+    "github_stars": 34076
   },
   "yang2026harnessannealing": {
     "title": "Harness Annealing: Learning to Act with Less External Control",
@@ -4949,7 +4949,7 @@
       "model-design"
     ],
     "first_public_date": "2026-10-16",
-    "github_stars": 79
+    "github_stars": 80
   },
   "wang2026sear": {
     "title": "SEAR: Self-Evolving Agentic Robotics",
@@ -4975,7 +4975,7 @@
     "date": "2026-10",
     "arxiv_id": "2610.00890",
     "url": "https://arxiv.org/abs/2610.00890",
-    "citations": 4,
+    "citations": 5,
     "code": null,
     "sections": [
       "targets/weights"
@@ -5034,7 +5034,7 @@
       "harness-design"
     ],
     "first_public_date": "2026-08-04",
-    "github_stars": 42
+    "github_stars": 43
   },
   "yan2026harnessofharness": {
     "title": "Harness-of-Harness: Multi-Day Autonomous Software Development with Continual Improvement",
@@ -5109,7 +5109,7 @@
     "date": "2026-10",
     "arxiv_id": "2610.27435",
     "url": "https://arxiv.org/abs/2610.27435",
-    "citations": 2,
+    "citations": 3,
     "code": null,
     "sections": [
       "targets/harness"
@@ -5348,7 +5348,7 @@
       "harness-design"
     ],
     "first_public_date": "2026-10-20",
-    "github_stars": 13361
+    "github_stars": 13382
   },
   "gu2026certifiedexecutionharnessfor": {
     "title": "Certified Execution Harness for Agentic AI: Safe and Least-Intrusive Petri-Net Supervisory Control Between Reasoning and Action",
@@ -5468,7 +5468,7 @@
       "harness-design"
     ],
     "first_public_date": "2026-10-21",
-    "github_stars": 9
+    "github_stars": 10
   },
   "li2026whybothermeagain": {
     "title": "Why Bother Me Again? Benchmarking Personal Agent Memory for Interaction Preferences",
@@ -5704,7 +5704,7 @@
     "date": "2026-10",
     "arxiv_id": "2610.28945",
     "url": "https://arxiv.org/abs/2610.28945",
-    "citations": 2,
+    "citations": 3,
     "code": null,
     "sections": [
       "targets/harness"
@@ -6073,7 +6073,7 @@
     "date": "2026-10",
     "arxiv_id": "2610.28425",
     "url": "https://arxiv.org/abs/2610.28425",
-    "citations": 0,
+    "citations": 2,
     "code": null,
     "sections": [
       "evidence/benchmarks"
@@ -6484,7 +6484,7 @@
     "date": "2026-10",
     "arxiv_id": "2610.24630",
     "url": "https://arxiv.org/abs/2610.24630",
-    "citations": 1,
+    "citations": 2,
     "code": null,
     "sections": [
       "targets/harness"
@@ -6583,7 +6583,7 @@
     "date": "2026-10",
     "arxiv_id": "2610.24294",
     "url": "https://arxiv.org/abs/2610.24294",
-    "citations": 2,
+    "citations": 3,
     "code": null,
     "sections": [
       "targets/weights"
@@ -6631,7 +6631,7 @@
     "date": "2026-10",
     "arxiv_id": "2610.26826",
     "url": "https://arxiv.org/abs/2610.26826",
-    "citations": 3,
+    "citations": 4,
     "code": null,
     "sections": [
       "evidence/benchmarks"
@@ -6763,7 +6763,7 @@
     "date": "2026-01",
     "arxiv_id": "2610.23857",
     "url": "https://arxiv.org/abs/2610.23857",
-    "citations": 8,
+    "citations": 11,
     "code": null,
     "sections": [
       "targets/weights"
@@ -6844,7 +6844,7 @@
     "date": "2026-10",
     "arxiv_id": "2610.23104",
     "url": "https://arxiv.org/abs/2610.23104",
-    "citations": 3,
+    "citations": 4,
     "code": null,
     "sections": [
       "evidence/benchmarks",
@@ -6896,7 +6896,7 @@
     "date": "2026-10",
     "arxiv_id": "2610.22869",
     "url": "https://arxiv.org/abs/2610.22869",
-    "citations": 1,
+    "citations": 2,
     "code": null,
     "sections": [
       "evidence/benchmarks"
@@ -7022,7 +7022,7 @@
       "benchmarks"
     ],
     "first_public_date": "2026-10-15",
-    "github_stars": 23
+    "github_stars": 22
   },
   "zhang2026causalevocausalskillself": {
     "title": "CausalEvo: Causal Skill Self-Evolution for Health LLM Agents",
@@ -7199,7 +7199,7 @@
     "date": "2026-10",
     "arxiv_id": "2610.28381",
     "url": "https://arxiv.org/abs/2610.28381",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "evidence/benchmarks"
@@ -7345,7 +7345,7 @@
       "harness-design"
     ],
     "first_public_date": "2026-10-16",
-    "github_stars": 0
+    "github_stars": 1
   },
   "sun2026multiagentopdendto": {
     "title": "MultiAgent-OPD: End-to-End Training of Hierarchical Multi-Agent Systems with On-Policy Distillation",
@@ -7430,7 +7430,7 @@
       "model-design"
     ],
     "first_public_date": "2026-10-09",
-    "github_stars": 1282
+    "github_stars": 1285
   },
   "mao2026fromresearchgoalsto": {
     "title": "From Research Goals to Scientific Closure: Evaluating Agents Through Evidence-Supported Physics Research",
@@ -7939,7 +7939,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.02074",
     "url": "https://arxiv.org/abs/2611.02074",
-    "citations": 1,
+    "citations": 2,
     "code": null,
     "sections": [
       "targets/data"
@@ -8060,7 +8060,7 @@
     "date": "2026-10",
     "arxiv_id": "2611.00463",
     "url": "https://arxiv.org/abs/2611.00463",
-    "citations": 1,
+    "citations": 2,
     "code": null,
     "sections": [
       "targets/harness"
@@ -8076,7 +8076,7 @@
     "date": "2026-10",
     "arxiv_id": "2611.00191",
     "url": "https://arxiv.org/abs/2611.00191",
-    "citations": 2,
+    "citations": 3,
     "code": null,
     "sections": [
       "evidence/benchmarks",
@@ -8128,7 +8128,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.01728",
     "url": "https://arxiv.org/abs/2611.01728",
-    "citations": 1,
+    "citations": 2,
     "code": null,
     "sections": [
       "evidence/benchmarks"
@@ -8144,7 +8144,7 @@
     "date": "2026-10",
     "arxiv_id": "2611.01112",
     "url": "https://arxiv.org/abs/2611.01112",
-    "citations": 26,
+    "citations": 27,
     "code": "https://github.com/lose4578/Auriga",
     "sections": [
       "targets/harness"
@@ -8278,7 +8278,7 @@
     "date": "2026-10",
     "arxiv_id": "2610.40917",
     "url": "https://arxiv.org/abs/2610.40917",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "targets/harness"
@@ -8337,7 +8337,7 @@
       "harness-design"
     ],
     "first_public_date": "2026-10-30",
-    "github_stars": 95994
+    "github_stars": 97069
   },
   "shen2026tsflabaselfimproving": {
     "title": "TSFLab: A Self-Improving Agent-Agnostic Workbench for Time Series Forecasting Research",
@@ -8719,7 +8719,7 @@
     "date": "2026-10",
     "arxiv_id": "2610.37926",
     "url": "https://arxiv.org/abs/2610.37926",
-    "citations": 1,
+    "citations": 2,
     "code": "https://github.com/DoganUrgun/GARDEN",
     "sections": [
       "targets/harness",
@@ -9309,7 +9309,7 @@
     "date": "2026-10",
     "arxiv_id": "2610.34878",
     "url": "https://arxiv.org/abs/2610.34878",
-    "citations": 1,
+    "citations": 2,
     "code": null,
     "sections": [
       "evidence/measurement",
@@ -9423,7 +9423,7 @@
       "harness-design"
     ],
     "first_public_date": "2026-10-25",
-    "github_stars": 51
+    "github_stars": 52
   },
   "qin2026r2asalesapolicy": {
     "title": "R2A-Sales: A Policy-Atom-Matched Benchmark for Rule-to-Action Gaps in Goal-Directed Sales Agents",
@@ -9460,7 +9460,7 @@
       "model-design"
     ],
     "first_public_date": "2026-10-24",
-    "github_stars": 400
+    "github_stars": 403
   },
   "miao2026paceresearchprovingagent": {
     "title": "PACE: Research Proving Agent for Adaptive Conjecture Exploration",
@@ -10138,7 +10138,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.03634",
     "url": "https://arxiv.org/abs/2611.03634",
-    "citations": 4,
+    "citations": 5,
     "code": "https://github.com/aiming-lab/WebHarbor",
     "sections": [
       "evidence/benchmarks",
@@ -10291,7 +10291,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.03126",
     "url": "https://arxiv.org/abs/2611.03126",
-    "citations": 4,
+    "citations": 5,
     "code": null,
     "sections": [
       "targets/weights"
@@ -10925,7 +10925,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.03555",
     "url": "https://arxiv.org/abs/2611.03555",
-    "citations": 2,
+    "citations": 5,
     "code": null,
     "sections": [
       "evidence/measurement"
@@ -11523,7 +11523,7 @@
     "date": "2026-10",
     "arxiv_id": "2611.00758",
     "url": "https://arxiv.org/abs/2611.00758",
-    "citations": 3,
+    "citations": 5,
     "code": null,
     "sections": [
       "targets/harness"
@@ -11555,7 +11555,7 @@
     "date": "2026-10",
     "arxiv_id": "2611.00620",
     "url": "https://arxiv.org/abs/2611.00620",
-    "citations": 1,
+    "citations": 3,
     "code": null,
     "sections": [
       "targets/harness"
@@ -11620,7 +11620,7 @@
     "date": "2026-10",
     "arxiv_id": "2611.00442",
     "url": "https://arxiv.org/abs/2611.00442",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "evidence/benchmarks",
@@ -11688,7 +11688,7 @@
     "date": "2026-10",
     "arxiv_id": "2611.00076",
     "url": "https://arxiv.org/abs/2611.00076",
-    "citations": 2,
+    "citations": 3,
     "code": "https://github.com/idealab-isu/CRAFT",
     "sections": [
       "targets/harness"
@@ -11970,7 +11970,7 @@
     "date": "2026-10",
     "arxiv_id": "2610.41040",
     "url": "https://arxiv.org/abs/2610.41040",
-    "citations": 1,
+    "citations": 2,
     "code": null,
     "sections": [
       "targets/harness"
@@ -12392,7 +12392,7 @@
     "date": "2026-10",
     "arxiv_id": "2610.40246",
     "url": "https://arxiv.org/abs/2610.40246",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "evidence/measurement"
@@ -12628,7 +12628,7 @@
     "date": "2026-10",
     "arxiv_id": "2610.38681",
     "url": "https://arxiv.org/abs/2610.38681",
-    "citations": 0,
+    "citations": 2,
     "code": "https://github.com/jet-ai-projects/WISD",
     "sections": [
       "targets/weights"
@@ -12711,7 +12711,7 @@
     "date": "2026-10",
     "arxiv_id": "2610.38342",
     "url": "https://arxiv.org/abs/2610.38342",
-    "citations": 1,
+    "citations": 2,
     "code": null,
     "sections": [
       "evidence/benchmarks"
@@ -12978,7 +12978,7 @@
     "date": "2026-10",
     "arxiv_id": "2610.40276",
     "url": "https://arxiv.org/abs/2610.40276",
-    "citations": 2,
+    "citations": 3,
     "code": null,
     "sections": [
       "targets/harness",
@@ -13234,7 +13234,7 @@
     "date": "2026-10",
     "arxiv_id": "2610.39020",
     "url": "https://arxiv.org/abs/2610.39020",
-    "citations": 1,
+    "citations": 2,
     "code": "https://github.com/maybenotime/opd-esc",
     "sections": [
       "evidence/benchmarks",
@@ -13285,7 +13285,7 @@
     "date": "2026-10",
     "arxiv_id": "2610.38458",
     "url": "https://arxiv.org/abs/2610.38458",
-    "citations": 2,
+    "citations": 3,
     "code": "https://github.com/Cygnux-Labs/Tracekit-box",
     "sections": [
       "targets/harness"
@@ -13294,7 +13294,7 @@
       "harness-design"
     ],
     "first_public_date": "2026-10-28",
-    "github_stars": 93
+    "github_stars": 92
   },
   "chu2026thecodebehindthe": {
     "title": "The Code Behind the Layout: AI Agents for Analog Layout Generators",
@@ -13544,7 +13544,7 @@
     "date": "2026-10",
     "arxiv_id": "2610.37571",
     "url": "https://arxiv.org/abs/2610.37571",
-    "citations": 1,
+    "citations": 2,
     "code": null,
     "sections": [
       "evidence/benchmarks"
@@ -13700,7 +13700,7 @@
     "date": "2026-10",
     "arxiv_id": "2610.36877",
     "url": "https://arxiv.org/abs/2610.36877",
-    "citations": 1,
+    "citations": 2,
     "code": "https://github.com/bcwang-sjtu/GUI-JEPA",
     "sections": [
       "targets/weights"
@@ -13816,7 +13816,7 @@
     "date": "2026-10",
     "arxiv_id": "2610.36570",
     "url": "https://arxiv.org/abs/2610.36570",
-    "citations": 3,
+    "citations": 6,
     "code": null,
     "sections": [
       "evidence/benchmarks",
@@ -13834,7 +13834,7 @@
     "date": "2026-10",
     "arxiv_id": "2610.36544",
     "url": "https://arxiv.org/abs/2610.36544",
-    "citations": 1,
+    "citations": 2,
     "code": null,
     "sections": [
       "evidence/measurement",
@@ -14003,7 +14003,7 @@
     "date": "2026-10",
     "arxiv_id": "2610.37567",
     "url": "https://arxiv.org/abs/2610.37567",
-    "citations": 9,
+    "citations": 10,
     "code": null,
     "sections": [
       "evidence/benchmarks",
@@ -14257,7 +14257,7 @@
     "date": "2026-10",
     "arxiv_id": "2610.36108",
     "url": "https://arxiv.org/abs/2610.36108",
-    "citations": 10,
+    "citations": 11,
     "code": null,
     "sections": [
       "evidence/benchmarks",
@@ -14927,7 +14927,7 @@
     "date": "2026-10",
     "arxiv_id": "2610.33245",
     "url": "https://arxiv.org/abs/2610.33245",
-    "citations": 0,
+    "citations": 2,
     "code": null,
     "sections": [
       "targets/harness",
@@ -15116,7 +15116,7 @@
     "date": "2026-10",
     "arxiv_id": "2610.34959",
     "url": "https://arxiv.org/abs/2610.34959",
-    "citations": 3,
+    "citations": 4,
     "code": null,
     "sections": [
       "targets/harness"
@@ -15219,7 +15219,7 @@
     "date": "2026-10",
     "arxiv_id": "2610.34745",
     "url": "https://arxiv.org/abs/2610.34745",
-    "citations": 9,
+    "citations": 10,
     "code": null,
     "sections": [
       "targets/harness"
@@ -15283,7 +15283,7 @@
     "date": "2026-10",
     "arxiv_id": "2610.34633",
     "url": "https://arxiv.org/abs/2610.34633",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "targets/harness"
@@ -15391,7 +15391,7 @@
     "date": "2026-10",
     "arxiv_id": "2610.34384",
     "url": "https://arxiv.org/abs/2610.34384",
-    "citations": 1,
+    "citations": 3,
     "code": null,
     "sections": [
       "evidence/measurement",
@@ -15567,7 +15567,7 @@
     "date": "2026-10",
     "arxiv_id": "2610.33509",
     "url": "https://arxiv.org/abs/2610.33509",
-    "citations": 2,
+    "citations": 3,
     "code": "https://github.com/secprbench/secprbench",
     "sections": [
       "evidence/benchmarks",
@@ -15885,7 +15885,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.03133",
     "url": "https://arxiv.org/abs/2611.03133",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "targets/weights"
@@ -16115,7 +16115,7 @@
     "date": "2026-10",
     "arxiv_id": "2610.42128",
     "url": "https://arxiv.org/abs/2610.42128",
-    "citations": 6,
+    "citations": 7,
     "code": null,
     "sections": [
       "targets/weights"
@@ -16540,7 +16540,7 @@
     "date": "2026-10",
     "arxiv_id": "2610.36013",
     "url": "https://arxiv.org/abs/2610.36013",
-    "citations": 6,
+    "citations": 7,
     "code": "https://public-bots.github.io/OmniBrain-0/",
     "sections": [
       "targets/harness",
@@ -16798,7 +16798,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.08175",
     "url": "https://arxiv.org/abs/2611.08175",
-    "citations": 3,
+    "citations": 4,
     "code": null,
     "sections": [
       "targets/harness"
@@ -16895,7 +16895,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.07667",
     "url": "https://arxiv.org/abs/2611.07667",
-    "citations": 2,
+    "citations": 3,
     "code": null,
     "sections": [
       "evidence/measurement"
@@ -16911,7 +16911,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.07653",
     "url": "https://arxiv.org/abs/2611.07653",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "evidence/benchmarks",
@@ -16938,7 +16938,7 @@
       "harness-design"
     ],
     "first_public_date": "2026-11-05",
-    "github_stars": 204
+    "github_stars": 205
   },
   "wang2026beneaththesurfacewhat": {
     "title": "Beneath the Surface: What We Overlook When We Talk About Agent Evolution",
@@ -16978,7 +16978,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.07464",
     "url": "https://arxiv.org/abs/2611.07464",
-    "citations": 1,
+    "citations": 2,
     "code": null,
     "sections": [
       "evidence/measurement"
@@ -17028,7 +17028,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.07051",
     "url": "https://arxiv.org/abs/2611.07051",
-    "citations": 0,
+    "citations": 2,
     "code": null,
     "sections": [
       "evidence/measurement"
@@ -17227,7 +17227,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.07558",
     "url": "https://arxiv.org/abs/2611.07558",
-    "citations": 0,
+    "citations": 1,
     "code": "https://moon4sake.github.io/skim",
     "sections": [
       "targets/weights"
@@ -17440,7 +17440,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.06841",
     "url": "https://arxiv.org/abs/2611.06841",
-    "citations": 2,
+    "citations": 3,
     "code": null,
     "sections": [
       "evidence/benchmarks"
@@ -17472,7 +17472,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.06687",
     "url": "https://arxiv.org/abs/2611.06687",
-    "citations": 3,
+    "citations": 4,
     "code": null,
     "sections": [
       "evidence/measurement"
@@ -18256,7 +18256,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.04879",
     "url": "https://arxiv.org/abs/2611.04879",
-    "citations": 1,
+    "citations": 3,
     "code": "https://github.com/wuyoscar/scamworld-bench",
     "sections": [
       "evidence/measurement"
@@ -18265,7 +18265,7 @@
       "benchmarks"
     ],
     "first_public_date": "2026-11-03",
-    "github_stars": 11
+    "github_stars": 12
   },
   "zhou2026agenticfinbenchbenchmarkingfinancialagents": {
     "title": "AgenticFinBench: Benchmarking Financial Agents on Diverse Tasks from Real-World Requests",
@@ -18289,7 +18289,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.04805",
     "url": "https://arxiv.org/abs/2611.04805",
-    "citations": 3,
+    "citations": 4,
     "code": "https://github.com/LaureBerti/BPTD",
     "sections": [
       "targets/harness"
@@ -18315,7 +18315,7 @@
       "benchmarks"
     ],
     "first_public_date": "2026-11-03",
-    "github_stars": 7
+    "github_stars": 8
   },
   "rambatla2026signalscontinuousdiagnosticsof": {
     "title": "Signals: Continuous Diagnostics of AI Agents",
@@ -18375,7 +18375,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.04399",
     "url": "https://arxiv.org/abs/2611.04399",
-    "citations": 2,
+    "citations": 5,
     "code": "https://github.com/YangzeLiu/eval-instrument-disclosure",
     "sections": [
       "evidence/benchmarks"
@@ -18437,7 +18437,7 @@
       "model-design"
     ],
     "first_public_date": "2026-11-03",
-    "github_stars": 79
+    "github_stars": 80
   },
   "chen2026dualworldbenchcanagentsplan": {
     "title": "DualWorldBench: Can Agents Plan Deliveries across Symbolic and Grounded Worlds?",
@@ -18707,7 +18707,7 @@
     "date": "2026-10",
     "arxiv_id": "2611.03685",
     "url": "https://arxiv.org/abs/2611.03685",
-    "citations": 2,
+    "citations": 3,
     "code": null,
     "sections": [
       "evidence/benchmarks"
@@ -18734,7 +18734,7 @@
       "model-design"
     ],
     "first_public_date": "2026-11-03",
-    "github_stars": 623
+    "github_stars": 641
   },
   "tao2026harptrainingfreedual": {
     "title": "HARP: Training-Free Dual-Profile Agentic Communication for LLM-Based Recommendation",
@@ -18751,7 +18751,7 @@
       "harness-design"
     ],
     "first_public_date": "2026-11-03",
-    "github_stars": 3
+    "github_stars": 4
   },
   "vyas2026operaitoranagenticframework": {
     "title": "OperAItor: An Agentic Framework for Fault-Tolerant Operation of Chemical Processes",
@@ -19009,7 +19009,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.03953",
     "url": "https://arxiv.org/abs/2611.03953",
-    "citations": 2,
+    "citations": 3,
     "code": null,
     "sections": [
       "targets/weights"
@@ -19102,7 +19102,7 @@
       "harness-design"
     ],
     "first_public_date": "2026-11-02",
-    "github_stars": 37
+    "github_stars": 38
   },
   "he2026multimodalseabenchmarkingai": {
     "title": "Multimodal-SEA: Benchmarking AI Agent Security under Multimodal Social Engineering Attacks",
@@ -19240,7 +19240,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.07959",
     "url": "https://arxiv.org/abs/2611.07959",
-    "citations": 5,
+    "citations": 7,
     "code": null,
     "sections": [
       "targets/weights"
@@ -19610,7 +19610,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.03982",
     "url": "https://arxiv.org/abs/2611.03982",
-    "citations": 1,
+    "citations": 2,
     "code": "https://geshijoker.github.io/slate/",
     "sections": [
       "evidence/benchmarks"
@@ -19644,7 +19644,7 @@
     "date": "2026-10",
     "arxiv_id": "2610.41104",
     "url": "https://arxiv.org/abs/2610.41104",
-    "citations": 4,
+    "citations": 5,
     "code": null,
     "sections": [
       "targets/data"
@@ -19845,7 +19845,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.18098",
     "url": "https://arxiv.org/abs/2611.18098",
-    "citations": 1,
+    "citations": 2,
     "code": null,
     "sections": [
       "evidence/benchmarks"
@@ -20006,7 +20006,7 @@
       "harness-design"
     ],
     "first_public_date": "2026-11-13",
-    "github_stars": 1150
+    "github_stars": 1151
   },
   "chen2026learnthenbetlearning": {
     "title": "Learn then Bet: Learning Interpretable Rules for Reliable Agent Intervention",
@@ -20114,7 +20114,7 @@
     "date": "2026-08",
     "arxiv_id": "2611.17338",
     "url": "https://arxiv.org/abs/2611.17338",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "evidence/benchmarks",
@@ -20148,7 +20148,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.18493",
     "url": "https://arxiv.org/abs/2611.18493",
-    "citations": 0,
+    "citations": 1,
     "code": "https://github.com/tokencraftdata/agentic-compliance",
     "sections": [
       "evidence/measurement",
@@ -20405,7 +20405,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.17323",
     "url": "https://arxiv.org/abs/2611.17323",
-    "citations": 0,
+    "citations": 1,
     "code": "https://github.com/akanksha-sarkar/AgentSSL",
     "sections": [
       "evidence/benchmarks",
@@ -20600,7 +20600,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.16493",
     "url": "https://arxiv.org/abs/2611.16493",
-    "citations": 2,
+    "citations": 3,
     "code": null,
     "sections": [
       "evidence/benchmarks"
@@ -21285,7 +21285,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.16009",
     "url": "https://arxiv.org/abs/2611.16009",
-    "citations": 28,
+    "citations": 32,
     "code": "https://github.com/ZefanW/JustRUA",
     "sections": [
       "evidence/measurement",
@@ -21296,7 +21296,7 @@
       "harness-design"
     ],
     "first_public_date": "2026-11-11",
-    "github_stars": 30
+    "github_stars": 32
   },
   "shukla2026specdrivenpbtderiving": {
     "title": "Spec-Driven PBT: Deriving Semantic Invariants from Code Specifications for Agentic Property-based Testing",
@@ -21320,7 +21320,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.15789",
     "url": "https://arxiv.org/abs/2611.15789",
-    "citations": 11,
+    "citations": 15,
     "code": "https://github.com/vibeprevisbench/vibeprevisbench",
     "sections": [
       "evidence/benchmarks",
@@ -21339,7 +21339,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.15766",
     "url": "https://arxiv.org/abs/2611.15766",
-    "citations": 6,
+    "citations": 7,
     "code": null,
     "sections": [
       "targets/weights"
@@ -21390,7 +21390,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.15596",
     "url": "https://arxiv.org/abs/2611.15596",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "targets/harness"
@@ -21695,7 +21695,7 @@
       "harness-design"
     ],
     "first_public_date": "2026-11-10",
-    "github_stars": 70
+    "github_stars": 72
   },
   "jiang2026acrossscenariosurvey": {
     "title": "A Cross-Scenario Survey and Analysis of Self-Evolving Multimodal Agents",
@@ -21736,7 +21736,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.13713",
     "url": "https://arxiv.org/abs/2611.13713",
-    "citations": 3,
+    "citations": 4,
     "code": null,
     "sections": [
       "evidence/benchmarks",
@@ -21873,7 +21873,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.13367",
     "url": "https://arxiv.org/abs/2611.13367",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "evidence/benchmarks",
@@ -22125,7 +22125,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.12934",
     "url": "https://arxiv.org/abs/2611.12934",
-    "citations": 1,
+    "citations": 2,
     "code": "https://github.com/ranranrannervous/EarthRecord",
     "sections": [
       "evidence/benchmarks",
@@ -22241,7 +22241,7 @@
       "harness-design"
     ],
     "first_public_date": "2026-11-10",
-    "github_stars": 12
+    "github_stars": 13
   },
   "torra2026onprivateknowledgeretrieval": {
     "title": "On Private Knowledge Retrieval and Private Inference for secure multi-agent systems",
@@ -22265,7 +22265,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.13615",
     "url": "https://arxiv.org/abs/2611.13615",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "targets/harness"
@@ -22522,7 +22522,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.12377",
     "url": "https://arxiv.org/abs/2611.12377",
-    "citations": 0,
+    "citations": 1,
     "code": "https://github.com/jeremy1392/IntuneAgentDetector",
     "sections": [
       "evidence/measurement",
@@ -22711,7 +22711,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.11995",
     "url": "https://arxiv.org/abs/2611.11995",
-    "citations": 0,
+    "citations": 3,
     "code": null,
     "sections": [
       "evidence/benchmarks",
@@ -22867,7 +22867,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.11558",
     "url": "https://arxiv.org/abs/2611.11558",
-    "citations": 5,
+    "citations": 7,
     "code": "https://github.com/TokenRhythm/InfraRSI",
     "sections": [
       "targets/harness",
@@ -22878,7 +22878,7 @@
       "harness-design"
     ],
     "first_public_date": "2026-11-08",
-    "github_stars": 135
+    "github_stars": 138
   },
   "eminovic2026safeguardingagenticaiin": {
     "title": "Safeguarding Agentic AI in Radiology Workflows: A Multimodel Evaluation of Rule-based and Large Language Model-based Verification",
@@ -22994,7 +22994,7 @@
       "harness-design"
     ],
     "first_public_date": "2026-11-07",
-    "github_stars": 10
+    "github_stars": 9
   },
   "liu2026dftagentbenchscaffold": {
     "title": "DFT-Agent Bench: Scaffold Effects and Execution Provenance in Autonomous DFT",
@@ -23049,7 +23049,7 @@
       "harness-design"
     ],
     "first_public_date": "2026-11-07",
-    "github_stars": 23
+    "github_stars": 27
   },
   "ou2026infoorgbenchcanagentsturn": {
     "title": "InfoOrgBench: Can Agents Turn Scattered Information into Coherent Hierarchies?",
@@ -23112,7 +23112,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.10457",
     "url": "https://arxiv.org/abs/2611.10457",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "evidence/benchmarks",
@@ -23148,7 +23148,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.10412",
     "url": "https://arxiv.org/abs/2611.10412",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "evidence/benchmarks",
@@ -23198,7 +23198,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.12872",
     "url": "https://arxiv.org/abs/2611.12872",
-    "citations": 0,
+    "citations": 1,
     "code": "https://github.com/ViktorAxelsen/HiVe-Mem",
     "sections": [
       "targets/harness"
@@ -23300,7 +23300,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.12125",
     "url": "https://arxiv.org/abs/2611.12125",
-    "citations": 1,
+    "citations": 2,
     "code": null,
     "sections": [
       "targets/harness",
@@ -23495,7 +23495,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.11499",
     "url": "https://arxiv.org/abs/2611.11499",
-    "citations": 1,
+    "citations": 2,
     "code": null,
     "sections": [
       "targets/harness",
@@ -23582,7 +23582,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.11266",
     "url": "https://arxiv.org/abs/2611.11266",
-    "citations": 0,
+    "citations": 2,
     "code": null,
     "sections": [
       "evidence/benchmarks",
@@ -23600,7 +23600,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.11216",
     "url": "https://arxiv.org/abs/2611.11216",
-    "citations": 3,
+    "citations": 4,
     "code": null,
     "sections": [
       "evidence/measurement",
@@ -23763,7 +23763,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.10469",
     "url": "https://arxiv.org/abs/2611.10469",
-    "citations": 1,
+    "citations": 2,
     "code": "https://github.com/sharar-project/hibana",
     "sections": [
       "targets/harness"
@@ -23798,7 +23798,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.10395",
     "url": "https://arxiv.org/abs/2611.10395",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "targets/harness"
@@ -23814,7 +23814,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.10394",
     "url": "https://arxiv.org/abs/2611.10394",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "targets/harness"
@@ -23952,7 +23952,7 @@
     "date": "2026-10",
     "arxiv_id": "2611.09942",
     "url": "https://arxiv.org/abs/2611.09942",
-    "citations": 1,
+    "citations": 2,
     "code": null,
     "sections": [
       "evidence/measurement",
@@ -24269,7 +24269,7 @@
       "harness-design"
     ],
     "first_public_date": "2026-11-06",
-    "github_stars": 250
+    "github_stars": 254
   },
   "mehtiyev2026wheninstructionfilesgo": {
     "title": "When Instruction Files Go Stale: Documentation Debt and Hidden Cost in Coding Agents",
@@ -24363,7 +24363,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.09355",
     "url": "https://arxiv.org/abs/2611.09355",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "targets/harness",
@@ -24564,7 +24564,7 @@
       "harness-design"
     ],
     "first_public_date": "2026-11-13",
-    "github_stars": 163
+    "github_stars": 164
   },
   "sun2026ragfgodynamicoptimization": {
     "title": "RAG-FGO: Dynamic Optimization of Query-Rewriting Agents for Generative RAG",
@@ -24572,7 +24572,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.17788",
     "url": "https://arxiv.org/abs/2611.17788",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "targets/harness",
@@ -24713,7 +24713,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.14364",
     "url": "https://arxiv.org/abs/2611.14364",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "evidence/benchmarks",
@@ -24776,7 +24776,7 @@
       "harness-design"
     ],
     "first_public_date": "2026-11-09",
-    "github_stars": 3540
+    "github_stars": 3542
   },
   "zhang2026longcapharnesscapabilityguidedauto": {
     "title": "LongCapHarness: Capability-Guided Auto-Harnessing for Long-Context Reasoning",
@@ -24834,7 +24834,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.10866",
     "url": "https://arxiv.org/abs/2611.10866",
-    "citations": 1,
+    "citations": 3,
     "code": null,
     "sections": [
       "targets/weights"
@@ -25568,7 +25568,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.27529",
     "url": "https://arxiv.org/abs/2611.27529",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "targets/harness"
@@ -25650,7 +25650,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.27219",
     "url": "https://arxiv.org/abs/2611.27219",
-    "citations": 0,
+    "citations": 1,
     "code": "https://gamepeopleplay.github.io/NavTTT/",
     "sections": [
       "targets/weights"
@@ -26075,7 +26075,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.25891",
     "url": "https://arxiv.org/abs/2611.25891",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "targets/harness"
@@ -26200,7 +26200,7 @@
       "benchmarks"
     ],
     "first_public_date": "2026-11-19",
-    "github_stars": 36
+    "github_stars": 37
   },
   "bayrak2026whenshouldavoice": {
     "title": "When Should a Voice Agent Speak? End-of-Turn Detection in Turkish",
@@ -26226,7 +26226,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.25404",
     "url": "https://arxiv.org/abs/2611.25404",
-    "citations": 2,
+    "citations": 3,
     "code": null,
     "sections": [
       "targets/harness"
@@ -26307,7 +26307,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.25325",
     "url": "https://arxiv.org/abs/2611.25325",
-    "citations": 1,
+    "citations": 2,
     "code": null,
     "sections": [
       "evidence/benchmarks"
@@ -26339,7 +26339,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.25198",
     "url": "https://arxiv.org/abs/2611.25198",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "targets/harness"
@@ -26780,7 +26780,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.25105",
     "url": "https://arxiv.org/abs/2611.25105",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "targets/weights"
@@ -26886,7 +26886,7 @@
       "harness-design"
     ],
     "first_public_date": "2026-11-18",
-    "github_stars": 44374
+    "github_stars": 44963
   },
   "du2026depthbeforebreadthreverse": {
     "title": "Depth Before Breadth: Reverse-to-Forward Curriculum with Advantage Decomposition for LLM Agent",
@@ -26910,7 +26910,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.24590",
     "url": "https://arxiv.org/abs/2611.24590",
-    "citations": 0,
+    "citations": 1,
     "code": "https://github.com/TabibitoQZP/SIGame",
     "sections": [
       "targets/harness"
@@ -27225,7 +27225,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.23751",
     "url": "https://arxiv.org/abs/2611.23751",
-    "citations": 3,
+    "citations": 4,
     "code": "https://github.com/middle-chunjie/AnyS1",
     "sections": [
       "targets/harness",
@@ -27340,7 +27340,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.23476",
     "url": "https://arxiv.org/abs/2611.23476",
-    "citations": 4,
+    "citations": 6,
     "code": null,
     "sections": [
       "targets/harness"
@@ -27405,7 +27405,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.24711",
     "url": "https://arxiv.org/abs/2611.24711",
-    "citations": 2,
+    "citations": 4,
     "code": "https://eval.openhagen.ai",
     "sections": [
       "evidence/measurement",
@@ -27434,7 +27434,7 @@
       "model-design"
     ],
     "first_public_date": "2026-11-18",
-    "github_stars": 99
+    "github_stars": 98
   },
   "zhang2026basersirecursiveselfimprovement": {
     "title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
@@ -27541,7 +27541,7 @@
       "model-design"
     ],
     "first_public_date": "2026-11-18",
-    "github_stars": 26
+    "github_stars": 27
   },
   "wang2026intentcontractstakingtools": {
     "title": "Intent Contracts: Taking Tools Away from Agents",
@@ -27684,7 +27684,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.23388",
     "url": "https://arxiv.org/abs/2611.23388",
-    "citations": 4,
+    "citations": 5,
     "code": null,
     "sections": [
       "targets/harness",
@@ -27785,7 +27785,7 @@
     "date": "2026-10",
     "arxiv_id": "2611.23283",
     "url": "https://arxiv.org/abs/2611.23283",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "evidence/benchmarks",
@@ -27988,7 +27988,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.22901",
     "url": "https://arxiv.org/abs/2611.22901",
-    "citations": 2,
+    "citations": 3,
     "code": null,
     "sections": [
       "evidence/measurement"
@@ -28020,7 +28020,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.22841",
     "url": "https://arxiv.org/abs/2611.22841",
-    "citations": 3,
+    "citations": 5,
     "code": null,
     "sections": [
       "evidence/benchmarks"
@@ -28036,7 +28036,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.22837",
     "url": "https://arxiv.org/abs/2611.22837",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "targets/harness"
@@ -28070,7 +28070,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.22610",
     "url": "https://arxiv.org/abs/2611.22610",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "targets/harness"
@@ -28119,7 +28119,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.22525",
     "url": "https://arxiv.org/abs/2611.22525",
-    "citations": 2,
+    "citations": 3,
     "code": null,
     "sections": [
       "evidence/benchmarks",
@@ -28153,7 +28153,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.22490",
     "url": "https://arxiv.org/abs/2611.22490",
-    "citations": 3,
+    "citations": 5,
     "code": null,
     "sections": [
       "evidence/benchmarks"
@@ -28517,7 +28517,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.21950",
     "url": "https://arxiv.org/abs/2611.21950",
-    "citations": 4,
+    "citations": 5,
     "code": null,
     "sections": [
       "targets/harness"
@@ -29124,7 +29124,7 @@
       "model-design"
     ],
     "first_public_date": "2026-11-16",
-    "github_stars": 17
+    "github_stars": 18
   },
   "he2026sweopdonpolicy": {
     "title": "SWE-OPD: On-Policy Distillation for Agentic Coding",
@@ -29197,7 +29197,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.20882",
     "url": "https://arxiv.org/abs/2611.20882",
-    "citations": 1,
+    "citations": 2,
     "code": "https://github.com/AdAstraAbyssoque/accelerate-bench",
     "sections": [
       "evidence/benchmarks"
@@ -29393,7 +29393,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.20144",
     "url": "https://arxiv.org/abs/2611.20144",
-    "citations": 1,
+    "citations": 2,
     "code": "https://github.com/milatechtransfer/heams",
     "sections": [
       "evidence/measurement"
@@ -29402,7 +29402,7 @@
       "benchmarks"
     ],
     "first_public_date": "2026-11-15",
-    "github_stars": 19
+    "github_stars": 20
   },
   "soni2026towardsagenticscientificdiscovery": {
     "title": "Towards Agentic Scientific Discovery in Distributed Systems",
@@ -29478,7 +29478,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.19614",
     "url": "https://arxiv.org/abs/2611.19614",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "evidence/measurement"
@@ -29519,7 +29519,7 @@
       "benchmarks"
     ],
     "first_public_date": "2026-11-14",
-    "github_stars": 576
+    "github_stars": 577
   },
   "qu2026doesacompletedsimulation": {
     "title": "Does a completed simulation run mean a usable urban wind result for AI agents?",
@@ -29942,7 +29942,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.20827",
     "url": "https://arxiv.org/abs/2611.20827",
-    "citations": 1,
+    "citations": 2,
     "code": null,
     "sections": [
       "targets/harness"
@@ -29958,7 +29958,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.20771",
     "url": "https://arxiv.org/abs/2611.20771",
-    "citations": 1,
+    "citations": 2,
     "code": "https://research.nvidia.com/labs/nemotron/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB/",
     "sections": [
       "targets/weights"
@@ -30325,7 +30325,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.18890",
     "url": "https://arxiv.org/abs/2611.18890",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "evidence/benchmarks",
@@ -30525,7 +30525,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.27973",
     "url": "https://arxiv.org/abs/2611.27973",
-    "citations": 0,
+    "citations": 1,
     "code": "https://github.com/Clare-Nie/MemOnce",
     "sections": [
       "targets/weights"
@@ -30534,7 +30534,7 @@
       "model-design"
     ],
     "first_public_date": "2026-11-20",
-    "github_stars": 46
+    "github_stars": 48
   },
   "shao2026autoontologybenchataskgrounded": {
     "title": "AutoOntologyBench: A Task-Grounded Benchmark for Agentic Knowledge Engineering",
@@ -30994,7 +30994,7 @@
       "model-design"
     ],
     "first_public_date": "2026-09-19",
-    "github_stars": 1447
+    "github_stars": 1453
   },
   "jiang2026selfevolvingdualrole": {
     "title": "Self-Evolving Dual-Role Deliberation for Medication Recommendation from Clinical Records",
@@ -31150,7 +31150,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.27182",
     "url": "https://arxiv.org/abs/2611.27182",
-    "citations": 1,
+    "citations": 2,
     "code": null,
     "sections": [
       "targets/harness"
@@ -31227,7 +31227,7 @@
       "benchmarks"
     ],
     "first_public_date": "2026-11-20",
-    "github_stars": 5
+    "github_stars": 6
   },
   "delasa2026analysisofmulticlient": {
     "title": "Analysis of Multi-Client Inference Techniques for Vision-Language-Action Models",
@@ -31235,7 +31235,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.26944",
     "url": "https://arxiv.org/abs/2611.26944",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "evidence/benchmarks"
@@ -31487,7 +31487,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.25215",
     "url": "https://arxiv.org/abs/2611.25215",
-    "citations": 1,
+    "citations": 2,
     "code": "https://github.com/leggedrobotics/roam",
     "sections": [
       "targets/harness"
@@ -31604,7 +31604,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.23932",
     "url": "https://arxiv.org/abs/2611.23932",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "targets/harness"
@@ -31620,7 +31620,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.23930",
     "url": "https://arxiv.org/abs/2611.23930",
-    "citations": 0,
+    "citations": 1,
     "code": "https://wyz000.github.io/VLN-AR/",
     "sections": [
       "targets/harness",
@@ -31638,7 +31638,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.23858",
     "url": "https://arxiv.org/abs/2611.23858",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "targets/weights"
@@ -31761,7 +31761,7 @@
       "harness-design"
     ],
     "first_public_date": "2026-11-17",
-    "github_stars": 9
+    "github_stars": 10
   },
   "kanwal2026voxelsbflvoxellevelspectrum": {
     "title": "VoxelSBFL: Voxel-Level Spectrum-Based Failure Prediction for Vision-Language-Action Models",
@@ -31900,7 +31900,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.21099",
     "url": "https://arxiv.org/abs/2611.21099",
-    "citations": 4,
+    "citations": 5,
     "code": "https://github.com/showlab/ForceHarness",
     "sections": [
       "targets/harness"
@@ -31909,7 +31909,7 @@
       "harness-design"
     ],
     "first_public_date": "2026-11-16",
-    "github_stars": 72
+    "github_stars": 73
   },
   "zhou2026learningandverifyingprogress": {
     "title": "Learning and Verifying Progress: Closed-Loop Agentic Planning with Progress-Enhanced Execution for Long-Horizon Vision-Language Navigation",
@@ -32234,7 +32234,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.28298",
     "url": "https://arxiv.org/abs/2611.28298",
-    "citations": 1,
+    "citations": 2,
     "code": "https://github.com/alexzhang13/harness-cg",
     "sections": [
       "targets/harness",
@@ -32270,7 +32270,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.27125",
     "url": "https://arxiv.org/abs/2611.27125",
-    "citations": 2,
+    "citations": 3,
     "code": null,
     "sections": [
       "targets/weights"
@@ -32660,7 +32660,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.24963",
     "url": "https://arxiv.org/abs/2611.24963",
-    "citations": 1,
+    "citations": 2,
     "code": "https://github.com/facebookresearch/PhysicsLM4",
     "sections": [
       "targets/weights"
@@ -32827,7 +32827,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.22778",
     "url": "https://arxiv.org/abs/2611.22778",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "evidence/measurement"
@@ -32880,7 +32880,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.22298",
     "url": "https://arxiv.org/abs/2611.22298",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "targets/weights"
@@ -32948,7 +32948,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.23081",
     "url": "https://arxiv.org/abs/2611.23081",
-    "citations": 1,
+    "citations": 2,
     "code": null,
     "sections": [
       "targets/weights"
@@ -33109,7 +33109,7 @@
       "benchmarks"
     ],
     "first_public_date": "2026-11-16",
-    "github_stars": 125
+    "github_stars": 131
   },
   "zheng2026programdistillationtransferringllm": {
     "title": "Program Distillation: Transferring LLM Capability from System 2 to System 0",
@@ -33137,7 +33137,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.19388",
     "url": "https://arxiv.org/abs/2611.19388",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "targets/weights"
@@ -33440,7 +33440,7 @@
     "date": "2026-10",
     "arxiv_id": "2611.18648",
     "url": "https://arxiv.org/abs/2611.18648",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "targets/weights"
@@ -33558,7 +33558,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.26756",
     "url": "https://arxiv.org/abs/2611.26756",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "targets/weights"
@@ -33638,7 +33638,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.24959",
     "url": "https://arxiv.org/abs/2611.24959",
-    "citations": 4,
+    "citations": 5,
     "code": null,
     "sections": [
       "targets/weights"
@@ -33681,7 +33681,7 @@
       "model-design"
     ],
     "first_public_date": "2026-11-18",
-    "github_stars": 5
+    "github_stars": 6
   },
   "berman2026solvertosystemllm": {
     "title": "Solver to System: LLM Reasoning Across Representations and Execution in Scientific Simulation",
@@ -33823,7 +33823,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.26293",
     "url": "https://arxiv.org/abs/2611.26293",
-    "citations": 1,
+    "citations": 2,
     "code": "https://github.com/robfiras/loco-mujoco",
     "sections": [
       "evidence/benchmarks"
@@ -34257,7 +34257,7 @@
       "harness-design"
     ],
     "first_public_date": "2026-11-25",
-    "github_stars": 3965
+    "github_stars": 3977
   },
   "bodigutla2026procedureinferenceasmemory": {
     "title": "Procedure Inference as Memory: Learning Recruiter Decision Procedures from OKF-Structured Episodes in Multi-Session Hiring Assistants",
@@ -34786,7 +34786,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.34875",
     "url": "https://arxiv.org/abs/2611.34875",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "evidence/measurement"
@@ -34917,7 +34917,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.34756",
     "url": "https://arxiv.org/abs/2611.34756",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "targets/weights"
@@ -35017,7 +35017,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.34656",
     "url": "https://arxiv.org/abs/2611.34656",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "targets/weights"
@@ -35119,7 +35119,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.34290",
     "url": "https://arxiv.org/abs/2611.34290",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "targets/harness"
@@ -35292,7 +35292,7 @@
       "harness-design"
     ],
     "first_public_date": "2026-11-25",
-    "github_stars": 257
+    "github_stars": 260
   },
   "lyu2026whenareparallelsubagents": {
     "title": "When Are Parallel Subagents Effective for Coding? An Empirical Study on Repository Construction",
@@ -35300,7 +35300,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.33893",
     "url": "https://arxiv.org/abs/2611.33893",
-    "citations": 1,
+    "citations": 3,
     "code": null,
     "sections": [
       "evidence/measurement"
@@ -35316,7 +35316,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.33749",
     "url": "https://arxiv.org/abs/2611.33749",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "targets/weights"
@@ -35382,7 +35382,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.33605",
     "url": "https://arxiv.org/abs/2611.33605",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "evidence/benchmarks",
@@ -35448,7 +35448,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.33385",
     "url": "https://arxiv.org/abs/2611.33385",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "evidence/benchmarks"
@@ -35497,7 +35497,7 @@
     "date": "2026-09",
     "arxiv_id": "2611.33162",
     "url": "https://arxiv.org/abs/2611.33162",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "evidence/benchmarks"
@@ -35826,7 +35826,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.32055",
     "url": "https://arxiv.org/abs/2611.32055",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "targets/weights"
@@ -35867,7 +35867,7 @@
       "benchmarks"
     ],
     "first_public_date": "2026-11-24",
-    "github_stars": 26
+    "github_stars": 27
   },
   "wang2026capecoordinatingcalibrationand": {
     "title": "CAPE: Coordinating Calibration and Search for Tool-Use Policies",
@@ -36012,7 +36012,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.31611",
     "url": "https://arxiv.org/abs/2611.31611",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "targets/harness"
@@ -36145,7 +36145,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.31475",
     "url": "https://arxiv.org/abs/2611.31475",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "targets/harness"
@@ -36196,7 +36196,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.31345",
     "url": "https://arxiv.org/abs/2611.31345",
-    "citations": 1,
+    "citations": 2,
     "code": "https://github.com/bianyh/ChartInt",
     "sections": [
       "evidence/benchmarks"
@@ -36446,7 +36446,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.32533",
     "url": "https://arxiv.org/abs/2611.32533",
-    "citations": 1,
+    "citations": 2,
     "code": null,
     "sections": [
       "targets/harness"
@@ -37052,7 +37052,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.31466",
     "url": "https://arxiv.org/abs/2611.31466",
-    "citations": 1,
+    "citations": 2,
     "code": "https://github.com/lky-ang/AdProducer",
     "sections": [
       "targets/harness"
@@ -37220,7 +37220,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.31215",
     "url": "https://arxiv.org/abs/2611.31215",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "evidence/benchmarks"
@@ -37357,7 +37357,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.30983",
     "url": "https://arxiv.org/abs/2611.30983",
-    "citations": 2,
+    "citations": 5,
     "code": "https://github.com/yitong-qiao/MedUIGym",
     "sections": [
       "evidence/benchmarks",
@@ -37368,7 +37368,7 @@
       "model-design"
     ],
     "first_public_date": "2026-11-23",
-    "github_stars": 1
+    "github_stars": 2
   },
   "wang2026selfevolvingevaluationenvironments": {
     "title": "Self-Evolving Evaluation Environments for Computer-Use Agents",
@@ -37394,7 +37394,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.30771",
     "url": "https://arxiv.org/abs/2611.30771",
-    "citations": 1,
+    "citations": 4,
     "code": "https://github.com/THUSI-Lab/GameDojo",
     "sections": [
       "evidence/benchmarks"
@@ -37403,7 +37403,7 @@
       "benchmarks"
     ],
     "first_public_date": "2026-11-23",
-    "github_stars": 31
+    "github_stars": 32
   },
   "ameur2026schemacapswhenacompatible": {
     "title": "SchemaCaps: When a Compatible Tool Update Silently Widens an AI Agent's Authority",
@@ -37429,7 +37429,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.30745",
     "url": "https://arxiv.org/abs/2611.30745",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "targets/harness"
@@ -37607,7 +37607,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.30190",
     "url": "https://arxiv.org/abs/2611.30190",
-    "citations": 2,
+    "citations": 3,
     "code": null,
     "sections": [
       "evidence/measurement"
@@ -37671,7 +37671,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.30090",
     "url": "https://arxiv.org/abs/2611.30090",
-    "citations": 1,
+    "citations": 2,
     "code": null,
     "sections": [
       "targets/harness",
@@ -37839,7 +37839,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.29829",
     "url": "https://arxiv.org/abs/2611.29829",
-    "citations": 2,
+    "citations": 3,
     "code": null,
     "sections": [
       "evidence/measurement"
@@ -38103,7 +38103,7 @@
       "benchmarks"
     ],
     "first_public_date": "2026-11-21",
-    "github_stars": 8
+    "github_stars": 9
   },
   "hall2026formafinverifiablefinancialanalysis": {
     "title": "FormaFin: Verifiable Financial Analysis with Solver-Guided Reinforcement Learning",
@@ -38441,7 +38441,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.28202",
     "url": "https://arxiv.org/abs/2611.28202",
-    "citations": 2,
+    "citations": 3,
     "code": "https://autopilot-harness.github.io/",
     "sections": [
       "targets/harness"
@@ -38473,7 +38473,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.31198",
     "url": "https://arxiv.org/abs/2611.31198",
-    "citations": 0,
+    "citations": 1,
     "code": "https://threesr.github.io/toolsmith/",
     "sections": [
       "targets/harness"
@@ -38691,7 +38691,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.30517",
     "url": "https://arxiv.org/abs/2611.30517",
-    "citations": 0,
+    "citations": 1,
     "code": "https://surgehq.ai/benchmarks/sudo-l7",
     "sections": [
       "evidence/benchmarks"
@@ -38755,7 +38755,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.30207",
     "url": "https://arxiv.org/abs/2611.30207",
-    "citations": 1,
+    "citations": 2,
     "code": "https://github.com/Arist12/SWE-Gym-Verified",
     "sections": [
       "evidence/benchmarks",
@@ -38944,7 +38944,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.29613",
     "url": "https://arxiv.org/abs/2611.29613",
-    "citations": 1,
+    "citations": 2,
     "code": null,
     "sections": [
       "targets/harness",
@@ -39047,7 +39047,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.29440",
     "url": "https://arxiv.org/abs/2611.29440",
-    "citations": 0,
+    "citations": 2,
     "code": null,
     "sections": [
       "targets/harness"
@@ -39588,7 +39588,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.28194",
     "url": "https://arxiv.org/abs/2611.28194",
-    "citations": 1,
+    "citations": 2,
     "code": "https://hep-ex-bench.github.io",
     "sections": [
       "evidence/benchmarks"
@@ -39872,7 +39872,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.33307",
     "url": "https://arxiv.org/abs/2611.33307",
-    "citations": 2,
+    "citations": 3,
     "code": null,
     "sections": [
       "evidence/benchmarks"
@@ -39957,7 +39957,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.33625",
     "url": "https://arxiv.org/abs/2611.33625",
-    "citations": 0,
+    "citations": 1,
     "code": "https://github.com/Ege-Cakar/State-Space-Attention",
     "sections": [
       "targets/weights"
@@ -40055,7 +40055,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.32539",
     "url": "https://arxiv.org/abs/2611.32539",
-    "citations": 1,
+    "citations": 2,
     "code": null,
     "sections": [
       "targets/harness",
@@ -40439,7 +40439,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.29062",
     "url": "https://arxiv.org/abs/2611.29062",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "targets/harness"
@@ -40471,7 +40471,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.28947",
     "url": "https://arxiv.org/abs/2611.28947",
-    "citations": 2,
+    "citations": 3,
     "code": null,
     "sections": [
       "targets/harness"
@@ -40723,7 +40723,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.34778",
     "url": "https://arxiv.org/abs/2611.34778",
-    "citations": 25,
+    "citations": 28,
     "code": null,
     "sections": [
       "evidence/measurement",
@@ -40741,7 +40741,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.34750",
     "url": "https://arxiv.org/abs/2611.34750",
-    "citations": 6,
+    "citations": 10,
     "code": "https://serenos.github.io/solve-website",
     "sections": [
       "targets/harness"
@@ -40960,7 +40960,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.33769",
     "url": "https://arxiv.org/abs/2611.33769",
-    "citations": 5,
+    "citations": 6,
     "code": null,
     "sections": [
       "evidence/benchmarks",
@@ -40978,7 +40978,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.33739",
     "url": "https://arxiv.org/abs/2611.33739",
-    "citations": 1,
+    "citations": 2,
     "code": null,
     "sections": [
       "targets/harness"
@@ -41085,7 +41085,7 @@
       "model-design"
     ],
     "first_public_date": "2026-11-24",
-    "github_stars": 623
+    "github_stars": 641
   },
   "cui2026embodisafetybenchmarkingriskunderstanding": {
     "title": "EmbodiSafety: Benchmarking Risk Understanding and Response in Embodied AI",
@@ -41246,7 +41246,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.32016",
     "url": "https://arxiv.org/abs/2611.32016",
-    "citations": 11,
+    "citations": 12,
     "code": "https://aim-uofa.github.io/RoboHarness-RL/",
     "sections": [
       "targets/harness",
@@ -41364,7 +41364,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.31588",
     "url": "https://arxiv.org/abs/2611.31588",
-    "citations": 1,
+    "citations": 2,
     "code": "https://jmarangola.github.io/one-phase-visual-rl/",
     "sections": [
       "targets/weights"
@@ -41407,7 +41407,7 @@
       "harness-design"
     ],
     "first_public_date": "2026-11-23",
-    "github_stars": 93
+    "github_stars": 94
   },
   "xu2026emboeagleanefficientagentic": {
     "title": "EmboEagle: An Efficient Agentic Embodied Framework for Long-horizon Robotic Manipulation",
@@ -41537,7 +41537,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.30254",
     "url": "https://arxiv.org/abs/2611.30254",
-    "citations": 0,
+    "citations": 1,
     "code": "https://github.com/baai-eai/innata-framework-inference",
     "sections": [
       "targets/harness",
@@ -41649,7 +41649,7 @@
       "harness-design"
     ],
     "first_public_date": "2026-11-23",
-    "github_stars": 334
+    "github_stars": 336
   },
   "sima2026promixefficientdatamixture": {
     "title": "ProMix: Efficient Data Mixture Optimization for Robotic Imitation via Proxy-Reference DRO",
@@ -41740,7 +41740,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.29205",
     "url": "https://arxiv.org/abs/2611.29205",
-    "citations": 2,
+    "citations": 3,
     "code": "https://github.com/Rtwotwo/DriveTTO",
     "sections": [
       "targets/harness"
@@ -41786,7 +41786,7 @@
       "model-design"
     ],
     "first_public_date": "2026-11-21",
-    "github_stars": 10092
+    "github_stars": 10101
   },
   "chen2026liberomoramultimodal": {
     "title": "LIBERO-MOR: A Multimodal Robustness Benchmark Across the Vision-Language-Action Pipeline",
@@ -41928,7 +41928,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.34641",
     "url": "https://arxiv.org/abs/2611.34641",
-    "citations": 1,
+    "citations": 3,
     "code": null,
     "sections": [
       "targets/weights"
@@ -41970,7 +41970,7 @@
       "model-design"
     ],
     "first_public_date": "2026-11-25",
-    "github_stars": 36
+    "github_stars": 35
   },
   "hu2026priorprecallreasoning": {
     "title": "PRIOR: Pre-Call Reasoning in SFT and Its Influence on Tool-Use Retention under RL",
@@ -42012,7 +42012,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.33426",
     "url": "https://arxiv.org/abs/2611.33426",
-    "citations": 1,
+    "citations": 3,
     "code": null,
     "sections": [
       "targets/weights"
@@ -42094,7 +42094,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.33102",
     "url": "https://arxiv.org/abs/2611.33102",
-    "citations": 1,
+    "citations": 2,
     "code": null,
     "sections": [
       "targets/weights"
@@ -42540,7 +42540,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.28502",
     "url": "https://arxiv.org/abs/2611.28502",
-    "citations": 3,
+    "citations": 4,
     "code": "https://huggingface.co/VaidhyaMegha/Shoonya",
     "sections": [
       "targets/data"
@@ -42638,7 +42638,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.27131",
     "url": "https://arxiv.org/abs/2611.27131",
-    "citations": 0,
+    "citations": 1,
     "code": "https://github.com/dwe-lab/DWE",
     "sections": [
       "targets/weights"
@@ -42958,7 +42958,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.37703",
     "url": "https://arxiv.org/abs/2611.37703",
-    "citations": 2,
+    "citations": 3,
     "code": null,
     "sections": [
       "targets/weights"
@@ -43049,7 +43049,7 @@
       "harness-design"
     ],
     "first_public_date": "2026-11-27",
-    "github_stars": 4
+    "github_stars": 5
   },
   "mair2026antennadesignata": {
     "title": "Antenna Design at a Turning Point - Giving general-purpose AI agents the freedom to choose their tools",
@@ -43153,7 +43153,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.37129",
     "url": "https://arxiv.org/abs/2611.37129",
-    "citations": 2,
+    "citations": 3,
     "code": "https://github.com/infinigence/EvoInf-EvoEngine",
     "sections": [
       "targets/harness"
@@ -43162,7 +43162,7 @@
       "harness-design"
     ],
     "first_public_date": "2026-11-27",
-    "github_stars": 33
+    "github_stars": 34
   },
   "yang2026embodiedmonitorcanembodiedagents": {
     "title": "EmbodiedMonitor: Can Embodied Agents Reliably Assess Their Own Performance?",
@@ -43399,7 +43399,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.36517",
     "url": "https://arxiv.org/abs/2611.36517",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "targets/harness"
@@ -43499,7 +43499,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.36353",
     "url": "https://arxiv.org/abs/2611.36353",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "evidence/benchmarks"
@@ -43526,7 +43526,7 @@
       "harness-design"
     ],
     "first_public_date": "2026-11-26",
-    "github_stars": 25
+    "github_stars": 26
   },
   "lv2026howgoodarecoding": {
     "title": "How Good Are Coding Agents at Automatic Algorithm Design?",
@@ -43712,7 +43712,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.35892",
     "url": "https://arxiv.org/abs/2611.35892",
-    "citations": 0,
+    "citations": 2,
     "code": null,
     "sections": [
       "evidence/benchmarks"
@@ -43728,7 +43728,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.35868",
     "url": "https://arxiv.org/abs/2611.35868",
-    "citations": 2,
+    "citations": 3,
     "code": "https://github.com/deepmodeling/DeltaScience",
     "sections": [
       "evidence/benchmarks"
@@ -43828,7 +43828,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.35727",
     "url": "https://arxiv.org/abs/2611.35727",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "evidence/benchmarks"
@@ -44260,7 +44260,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.37125",
     "url": "https://arxiv.org/abs/2611.37125",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "evidence/benchmarks"
@@ -44308,7 +44308,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.36857",
     "url": "https://arxiv.org/abs/2611.36857",
-    "citations": 1,
+    "citations": 2,
     "code": null,
     "sections": [
       "targets/harness"
@@ -44810,7 +44810,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.35460",
     "url": "https://arxiv.org/abs/2611.35460",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "evidence/benchmarks"
@@ -44861,7 +44861,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.35250",
     "url": "https://arxiv.org/abs/2611.35250",
-    "citations": 8,
+    "citations": 10,
     "code": null,
     "sections": [
       "evidence/benchmarks"
@@ -45141,7 +45141,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.35936",
     "url": "https://arxiv.org/abs/2611.35936",
-    "citations": 2,
+    "citations": 3,
     "code": null,
     "sections": [
       "targets/weights"
@@ -45205,7 +45205,7 @@
     "date": "2026-08",
     "arxiv_id": "2611.34958",
     "url": "https://arxiv.org/abs/2611.34958",
-    "citations": null,
+    "citations": 0,
     "code": null,
     "sections": [
       "targets/harness"
@@ -45302,7 +45302,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.36676",
     "url": "https://arxiv.org/abs/2611.36676",
-    "citations": 6,
+    "citations": 9,
     "code": "https://github.com/MoreiraP12/OpenWSP",
     "sections": [
       "evidence/benchmarks"
@@ -45613,7 +45613,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.36101",
     "url": "https://arxiv.org/abs/2611.36101",
-    "citations": 2,
+    "citations": 3,
     "code": null,
     "sections": [
       "targets/harness"
@@ -45638,7 +45638,7 @@
       "harness-design"
     ],
     "first_public_date": "2026-11-26",
-    "github_stars": 210
+    "github_stars": 215
   },
   "liu2026geoaligndistillinggeometricpriors": {
     "title": "GeoAlign: Distilling Geometric Priors for Real-Time Robot Manipulation",
@@ -45898,7 +45898,7 @@
     "date": "2026-07",
     "arxiv_id": "2611.34954",
     "url": "https://arxiv.org/abs/2611.34954",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "targets/harness"
@@ -45932,7 +45932,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.07487",
     "url": "https://arxiv.org/abs/2611.07487",
-    "citations": 2,
+    "citations": 3,
     "code": null,
     "sections": [
       "targets/weights"
@@ -46259,7 +46259,7 @@
     "date": "2026-12",
     "arxiv_id": "2612.05434",
     "url": "https://arxiv.org/abs/2612.05434",
-    "citations": 1,
+    "citations": 2,
     "code": "https://github.com/aishaajmal-sydney/weights2fix",
     "sections": [
       "targets/harness"
@@ -46580,7 +46580,7 @@
       "harness-design"
     ],
     "first_public_date": "2026-12-03",
-    "github_stars": 4
+    "github_stars": 5
   },
   "yu2026marpaamultiagent": {
     "title": "MARPA: A Multi-Agent Large Language Model Framework Grounding Personalised Physical Activity Recommendations in Temporal Wearable Data",
@@ -47048,7 +47048,7 @@
     "date": "2026-12",
     "arxiv_id": "2612.04601",
     "url": "https://arxiv.org/abs/2612.04601",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "evidence/benchmarks"
@@ -47064,7 +47064,7 @@
     "date": "2026-12",
     "arxiv_id": "2612.04580",
     "url": "https://arxiv.org/abs/2612.04580",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "evidence/benchmarks"
@@ -47096,7 +47096,7 @@
     "date": "2026-11",
     "arxiv_id": "2612.04375",
     "url": "https://arxiv.org/abs/2612.04375",
-    "citations": 5,
+    "citations": 7,
     "code": null,
     "sections": [
       "evidence/benchmarks"
@@ -47147,7 +47147,7 @@
     "date": "2026-12",
     "arxiv_id": "2612.04148",
     "url": "https://arxiv.org/abs/2612.04148",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "evidence/benchmarks"
@@ -47260,7 +47260,7 @@
     "date": "2026-12",
     "arxiv_id": "2612.03735",
     "url": "https://arxiv.org/abs/2612.03735",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "evidence/benchmarks",
@@ -47393,7 +47393,7 @@
     "date": "2026-12",
     "arxiv_id": "2612.03330",
     "url": "https://arxiv.org/abs/2612.03330",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "targets/harness"
@@ -47590,7 +47590,7 @@
     "date": "2026-12",
     "arxiv_id": "2612.02822",
     "url": "https://arxiv.org/abs/2612.02822",
-    "citations": 0,
+    "citations": 1,
     "code": "https://github.com/ZhongliangGuo/TeacherReplay",
     "sections": [
       "evidence/measurement"
@@ -47707,7 +47707,7 @@
     "date": "2026-12",
     "arxiv_id": "2612.03336",
     "url": "https://arxiv.org/abs/2612.03336",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "evidence/benchmarks",
@@ -47789,7 +47789,7 @@
     "date": "2026-12",
     "arxiv_id": "2612.02952",
     "url": "https://arxiv.org/abs/2612.02952",
-    "citations": 3,
+    "citations": 6,
     "code": null,
     "sections": [
       "targets/harness"
@@ -47961,7 +47961,7 @@
       "harness-design"
     ],
     "first_public_date": "2026-11-30",
-    "github_stars": 416
+    "github_stars": 428
   },
   "geiger2026searchbasedcontextengineering": {
     "title": "Search-Based Context Engineering for AI Agents: Optimizing Token Usage and Task Performance",
@@ -48044,7 +48044,7 @@
       "harness-design"
     ],
     "first_public_date": "2026-12-01",
-    "github_stars": 14920
+    "github_stars": 15365
   },
   "besta2026the48lawsof": {
     "title": "The 48 Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent Advice",
@@ -48101,7 +48101,7 @@
     "date": "2026-12",
     "arxiv_id": "2612.02337",
     "url": "https://arxiv.org/abs/2612.02337",
-    "citations": 1,
+    "citations": 2,
     "code": null,
     "sections": [
       "evidence/benchmarks"
@@ -48117,7 +48117,7 @@
     "date": "2026-12",
     "arxiv_id": "2612.02332",
     "url": "https://arxiv.org/abs/2612.02332",
-    "citations": 2,
+    "citations": 4,
     "code": "https://lumine2-ai.org/",
     "sections": [
       "targets/harness",
@@ -48201,7 +48201,7 @@
     "date": "2026-12",
     "arxiv_id": "2612.02027",
     "url": "https://arxiv.org/abs/2612.02027",
-    "citations": 0,
+    "citations": 1,
     "code": "https://github.com/XLIAaron/BABR",
     "sections": [
       "targets/harness"
@@ -48431,7 +48431,7 @@
     "date": "2026-12",
     "arxiv_id": "2612.01400",
     "url": "https://arxiv.org/abs/2612.01400",
-    "citations": null,
+    "citations": 0,
     "code": null,
     "sections": [
       "targets/harness"
@@ -48527,7 +48527,7 @@
     "date": "2026-12",
     "arxiv_id": "2612.00963",
     "url": "https://arxiv.org/abs/2612.00963",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "evidence/benchmarks"
@@ -48643,7 +48643,7 @@
     "date": "2026-12",
     "arxiv_id": "2612.00693",
     "url": "https://arxiv.org/abs/2612.00693",
-    "citations": 3,
+    "citations": 4,
     "code": null,
     "sections": [
       "evidence/benchmarks",
@@ -48873,7 +48873,7 @@
     "date": "2026-12",
     "arxiv_id": "2612.02012",
     "url": "https://arxiv.org/abs/2612.02012",
-    "citations": 1,
+    "citations": 2,
     "code": "https://github.com/FudanCVL/RoboEscape",
     "sections": [
       "evidence/benchmarks",
@@ -48958,7 +48958,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.41298",
     "url": "https://arxiv.org/abs/2611.41298",
-    "citations": 2,
+    "citations": 3,
     "code": "https://avcodeedit.github.io",
     "sections": [
       "evidence/benchmarks"
@@ -49251,7 +49251,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.39968",
     "url": "https://arxiv.org/abs/2611.39968",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "evidence/measurement",
@@ -49372,7 +49372,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.38759",
     "url": "https://arxiv.org/abs/2611.38759",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "evidence/benchmarks",
@@ -49536,7 +49536,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.40416",
     "url": "https://arxiv.org/abs/2611.40416",
-    "citations": 1,
+    "citations": 2,
     "code": null,
     "sections": [
       "targets/harness"
@@ -49963,7 +49963,7 @@
     "date": "2026-12",
     "arxiv_id": "2612.05041",
     "url": "https://arxiv.org/abs/2612.05041",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "evidence/benchmarks"
@@ -50037,7 +50037,7 @@
       "model-design"
     ],
     "first_public_date": "2026-12-01",
-    "github_stars": 129
+    "github_stars": 132
   },
   "jiang2026frontiercoworkbenchmarkingllmagents": {
     "title": "FrontierCowork: Benchmarking LLM Agents at the Frontier of Real-World Professional Work",
@@ -50112,7 +50112,7 @@
     "date": "2026-11",
     "arxiv_id": "2611.39755",
     "url": "https://arxiv.org/abs/2611.39755",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "targets/harness"
@@ -50209,7 +50209,7 @@
     "date": "2026-12",
     "arxiv_id": "2612.06252",
     "url": "https://arxiv.org/abs/2612.06252",
-    "citations": 2,
+    "citations": 3,
     "code": null,
     "sections": [
       "targets/data"
@@ -50242,7 +50242,7 @@
     "date": "2026-12",
     "arxiv_id": "2612.06021",
     "url": "https://arxiv.org/abs/2612.06021",
-    "citations": 33,
+    "citations": 47,
     "code": null,
     "sections": [
       "targets/weights"
@@ -50520,7 +50520,7 @@
     "date": "2026-12",
     "arxiv_id": "2612.04609",
     "url": "https://arxiv.org/abs/2612.04609",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "evidence/measurement"
@@ -50727,7 +50727,7 @@
       "model-design"
     ],
     "first_public_date": "2026-12-02",
-    "github_stars": 720
+    "github_stars": 721
   },
   "mang2026frontiercs2": {
     "title": "FrontierCS 2: A Benchmark for Computer Science R&D",
@@ -50745,7 +50745,7 @@
       "benchmarks"
     ],
     "first_public_date": "2026-10-21",
-    "github_stars": 117
+    "github_stars": 118
   },
   "minimax2026minimaxm4": {
     "title": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints",
@@ -50763,7 +50763,7 @@
       "model-design"
     ],
     "first_public_date": "2026-12-04",
-    "github_stars": 1377
+    "github_stars": 1379
   },
   "jha2026gatepresenceis": {
     "title": "Gate Presence Is Not a Safety Invariant: Semantic Floors for Self-Editing Agent Harnesses",
@@ -50771,7 +50771,7 @@
     "date": "2026-12",
     "arxiv_id": "2612.08369",
     "url": "https://arxiv.org/abs/2612.08369",
-    "citations": 1,
+    "citations": 2,
     "code": null,
     "sections": [
       "targets/harness",
@@ -50873,7 +50873,7 @@
     "date": "2026-12",
     "arxiv_id": "2612.11030",
     "url": "https://arxiv.org/abs/2612.11030",
-    "citations": 1,
+    "citations": 2,
     "code": null,
     "sections": [
       "evidence/measurement",
@@ -50909,7 +50909,7 @@
     "date": "2026-12",
     "arxiv_id": "2612.12902",
     "url": "https://arxiv.org/abs/2612.12902",
-    "citations": 1,
+    "citations": 2,
     "code": null,
     "sections": [
       "targets/evaluator",
@@ -50926,7 +50926,7 @@
     "date": "2026-12",
     "arxiv_id": "2612.12838",
     "url": "https://arxiv.org/abs/2612.12838",
-    "citations": 6,
+    "citations": 11,
     "code": "https://rsi-exam.ai",
     "sections": [
       "evidence/benchmarks",
@@ -50960,7 +50960,7 @@
     "date": "2026-12",
     "arxiv_id": "2612.09306",
     "url": "https://arxiv.org/abs/2612.09306",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "targets/harness",
@@ -50977,7 +50977,7 @@
     "date": "2026-12",
     "arxiv_id": "2612.15367",
     "url": "https://arxiv.org/abs/2612.15367",
-    "citations": 0,
+    "citations": 2,
     "code": null,
     "sections": [
       "evidence/measurement",
@@ -51012,7 +51012,7 @@
     "date": "2026-12",
     "arxiv_id": "2612.13254",
     "url": "https://arxiv.org/abs/2612.13254",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "evidence/benchmarks",
@@ -51199,7 +51199,7 @@
     "date": "2026-12",
     "arxiv_id": "2612.10785",
     "url": "https://arxiv.org/abs/2612.10785",
-    "citations": 1,
+    "citations": 2,
     "code": "https://github.com/PKU-YuanGroup/RSI4S",
     "sections": [
       "evidence/benchmarks",
@@ -51354,7 +51354,7 @@
     "date": "2026-12",
     "arxiv_id": "2612.16433",
     "url": "https://arxiv.org/abs/2612.16433",
-    "citations": 1,
+    "citations": 2,
     "code": null,
     "sections": [
       "evidence/benchmarks",
@@ -51425,7 +51425,7 @@
     "date": "2026-12",
     "arxiv_id": "2612.12383",
     "url": "https://arxiv.org/abs/2612.12383",
-    "citations": 1,
+    "citations": 2,
     "code": "https://github.com/plusnli/Forth-and-Back",
     "sections": [
       "targets/harness",
@@ -51443,7 +51443,7 @@
     "date": "2026-12",
     "arxiv_id": "2612.12448",
     "url": "https://arxiv.org/abs/2612.12448",
-    "citations": 3,
+    "citations": 4,
     "code": null,
     "sections": [
       "targets/harness",
@@ -51460,7 +51460,7 @@
     "date": "2026-12",
     "arxiv_id": "2612.14381",
     "url": "https://arxiv.org/abs/2612.14381",
-    "citations": 2,
+    "citations": 3,
     "code": null,
     "sections": [
       "targets/harness",
@@ -51511,7 +51511,7 @@
     "date": "2026-12",
     "arxiv_id": "2612.16214",
     "url": "https://arxiv.org/abs/2612.16214",
-    "citations": 0,
+    "citations": 2,
     "code": null,
     "sections": [
       "targets/substrate",
@@ -51555,7 +51555,7 @@
       "harness-design"
     ],
     "first_public_date": "2026-12-09",
-    "github_stars": 541
+    "github_stars": 545
   },
   "yi2026rsibench": {
     "title": "RSI Bench: Measuring Whether AI Agents Can Improve Themselves",
@@ -51686,7 +51686,7 @@
     "date": "2026-12",
     "arxiv_id": "2612.06756",
     "url": "https://arxiv.org/abs/2612.06756",
-    "citations": 1,
+    "citations": 2,
     "code": null,
     "sections": [
       "targets/harness",
@@ -51705,7 +51705,7 @@
     "date": "2026-12",
     "arxiv_id": "2612.16892",
     "url": "https://arxiv.org/abs/2612.16892",
-    "citations": 3,
+    "citations": 5,
     "code": null,
     "sections": [
       "targets/harness",
@@ -51789,7 +51789,7 @@
     "date": "2026-12",
     "arxiv_id": "2612.16865",
     "url": "https://arxiv.org/abs/2612.16865",
-    "citations": 1,
+    "citations": 2,
     "code": null,
     "sections": [
       "evidence/benchmarks",
@@ -51824,7 +51824,7 @@
     "date": "2026-12",
     "arxiv_id": "2612.18163",
     "url": "https://arxiv.org/abs/2612.18163",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "targets/substrate",
@@ -51893,7 +51893,7 @@
     "date": "2026-12",
     "arxiv_id": "2612.21999",
     "url": "https://arxiv.org/abs/2612.21999",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "targets/harness",
@@ -51928,7 +51928,7 @@
     "date": "2026-12",
     "arxiv_id": "2612.20917",
     "url": "https://arxiv.org/abs/2612.20917",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "targets/harness",
@@ -51962,7 +51962,7 @@
     "date": "2026-12",
     "arxiv_id": "2612.20695",
     "url": "https://arxiv.org/abs/2612.20695",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "targets/harness",
@@ -51996,7 +51996,7 @@
     "date": "2026-12",
     "arxiv_id": "2612.20526",
     "url": "https://arxiv.org/abs/2612.20526",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "evidence/benchmarks"
@@ -52063,7 +52063,7 @@
     "date": "2026-12",
     "arxiv_id": "2612.18102",
     "url": "https://arxiv.org/abs/2612.18102",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "evidence/benchmarks"
@@ -52307,7 +52307,7 @@
       "benchmarks"
     ],
     "first_public_date": "2026-12-11",
-    "github_stars": 43
+    "github_stars": 44
   },
   "li2026activimfromvisual": {
     "title": "ActiViM: From Visual Compression to Active Memory for Long-Horizon Agents",
@@ -52418,7 +52418,7 @@
     "date": "2026-12",
     "arxiv_id": "2612.20547",
     "url": "https://arxiv.org/abs/2612.20547",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "targets/harness",
@@ -52451,7 +52451,7 @@
     "date": "2026-12",
     "arxiv_id": "2612.21080",
     "url": "https://arxiv.org/abs/2612.21080",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "targets/harness",
@@ -52469,7 +52469,7 @@
     "first_public_date": "2026-12-23",
     "arxiv_id": "2612.39739",
     "url": "https://arxiv.org/abs/2612.39739",
-    "citations": 0,
+    "citations": 4,
     "code": null,
     "sections": [
       "targets/harness",
@@ -52503,7 +52503,7 @@
     "first_public_date": "2026-12-23",
     "arxiv_id": "2612.39507",
     "url": "https://arxiv.org/abs/2612.39507",
-    "citations": 0,
+    "citations": 2,
     "code": null,
     "sections": [
       "evidence/measurement",
@@ -52811,7 +52811,7 @@
     "first_public_date": "2026-12-22",
     "arxiv_id": "2612.37516",
     "url": "https://arxiv.org/abs/2612.37516",
-    "citations": 1,
+    "citations": 2,
     "code": null,
     "sections": [
       "evidence/benchmarks",
@@ -52979,7 +52979,7 @@
     "first_public_date": "2026-12-22",
     "arxiv_id": "2612.36177",
     "url": "https://arxiv.org/abs/2612.36177",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "targets/evaluator",
@@ -53080,7 +53080,7 @@
     "first_public_date": "2026-12-21",
     "arxiv_id": "2612.35350",
     "url": "https://arxiv.org/abs/2612.35350",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "targets/substrate",
@@ -53097,7 +53097,7 @@
     "first_public_date": "2026-12-21",
     "arxiv_id": "2612.35155",
     "url": "https://arxiv.org/abs/2612.35155",
-    "citations": null,
+    "citations": 0,
     "code": null,
     "sections": [
       "foundations/self-improvement",
@@ -53148,7 +53148,7 @@
     "first_public_date": "2026-12-21",
     "arxiv_id": "2612.35114",
     "url": "https://arxiv.org/abs/2612.35114",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "targets/harness",
@@ -53233,7 +53233,7 @@
     "first_public_date": "2026-12-21",
     "arxiv_id": "2612.34304",
     "url": "https://arxiv.org/abs/2612.34304",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "targets/harness",
@@ -53449,7 +53449,7 @@
     "first_public_date": "2026-12-21",
     "arxiv_id": "2612.33907",
     "url": "https://arxiv.org/abs/2612.33907",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "targets/harness",
@@ -53518,7 +53518,7 @@
     "first_public_date": "2026-12-20",
     "arxiv_id": "2612.33075",
     "url": "https://arxiv.org/abs/2612.33075",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "targets/substrate",
@@ -53536,7 +53536,7 @@
     "first_public_date": "2026-12-20",
     "arxiv_id": "2612.33053",
     "url": "https://arxiv.org/abs/2612.33053",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "targets/harness",
@@ -53570,7 +53570,7 @@
     "first_public_date": "2026-12-20",
     "arxiv_id": "2612.33016",
     "url": "https://arxiv.org/abs/2612.33016",
-    "citations": null,
+    "citations": 0,
     "code": null,
     "sections": [
       "evidence/measurement",
@@ -53778,7 +53778,7 @@
     "first_public_date": "2026-12-19",
     "arxiv_id": "2612.31933",
     "url": "https://arxiv.org/abs/2612.31933",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "targets/harness",
@@ -54375,7 +54375,7 @@
     "first_public_date": "2026-12-16",
     "arxiv_id": "2612.26760",
     "url": "https://arxiv.org/abs/2612.26760",
-    "citations": 2,
+    "citations": 4,
     "code": null,
     "sections": [
       "evidence/benchmarks"
@@ -54559,7 +54559,7 @@
     "first_public_date": "2026-12-15",
     "arxiv_id": "2612.25122",
     "url": "https://arxiv.org/abs/2612.25122",
-    "citations": 2,
+    "citations": 3,
     "code": null,
     "sections": [
       "evidence/benchmarks",
@@ -54643,7 +54643,7 @@
     "first_public_date": "2026-12-15",
     "arxiv_id": "2612.24105",
     "url": "https://arxiv.org/abs/2612.24105",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "evidence/benchmarks",
@@ -54961,7 +54961,7 @@
     "collections": [
       "benchmarks"
     ],
-    "github_stars": 1
+    "github_stars": 2
   },
   "fu2026onecriticunifiedvideo": {
     "title": "OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL",
@@ -55006,7 +55006,7 @@
     "first_public_date": "2026-12-24",
     "arxiv_id": "2612.40869",
     "url": "https://arxiv.org/abs/2612.40869",
-    "citations": 0,
+    "citations": 1,
     "code": null,
     "sections": [
       "targets/weights",
@@ -55267,5 +55267,2358 @@
       "benchmarks",
       "harness-design"
     ]
+  },
+  "jian2026echocuaacceleratingcompu": {
+    "title": "EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-29",
+    "arxiv_id": "2612.47105",
+    "url": "https://arxiv.org/abs/2612.47105",
+    "citations": null,
+    "code": null,
+    "sections": [
+      "targets/harness",
+      "targets/substrate"
+    ],
+    "collections": [
+      "harness-design"
+    ]
+  },
+  "ruan2026discoveringefficientform": {
+    "title": "Discovering Efficient Formulas from Code World Models",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-29",
+    "arxiv_id": "2612.47064",
+    "url": "https://arxiv.org/abs/2612.47064",
+    "citations": null,
+    "code": null,
+    "sections": [
+      "targets/harness",
+      "targets/research"
+    ],
+    "collections": [
+      "harness-design",
+      "model-design"
+    ]
+  },
+  "wang2026bifocaldecouplednear": {
+    "title": "Bifocal: Decoupled Near-Private and Far-Shared KV Drafting for Long-Context Speculative Decoding",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-29",
+    "arxiv_id": "2612.47059",
+    "url": "https://arxiv.org/abs/2612.47059",
+    "citations": null,
+    "code": null,
+    "sections": [
+      "targets/substrate"
+    ],
+    "collections": [
+      "model-design"
+    ]
+  },
+  "moucharaf2026zerolatticerunning95b": {
+    "title": "ZeroLattice: Running a 95B Language Model at 2M Context on a Single 32 GB RTX 5090",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-29",
+    "arxiv_id": "2612.47041",
+    "url": "https://arxiv.org/abs/2612.47041",
+    "citations": null,
+    "code": null,
+    "sections": [
+      "targets/substrate"
+    ],
+    "collections": [
+      "model-design"
+    ]
+  },
+  "shuai2026memresiduemeasuringrisk": {
+    "title": "MemResidue: Measuring Risk Propagation in Evolving Agent Memory",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-29",
+    "arxiv_id": "2612.47006",
+    "url": "https://arxiv.org/abs/2612.47006",
+    "citations": null,
+    "code": null,
+    "sections": [
+      "evidence/measurement",
+      "targets/harness"
+    ],
+    "collections": [
+      "benchmarks",
+      "harness-design"
+    ]
+  },
+  "saxena2026hiddenpicturecan": {
+    "title": "Hidden in the Picture: Can Agents Secretly Communicate Through Images?",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-29",
+    "arxiv_id": "2612.46990",
+    "url": "https://arxiv.org/abs/2612.46990",
+    "citations": null,
+    "code": null,
+    "sections": [
+      "evidence/measurement",
+      "analyses"
+    ],
+    "collections": [
+      "benchmarks",
+      "harness-design"
+    ]
+  },
+  "ye2026tuibenchreproduciblebenc": {
+    "title": "TUIBench: A Reproducible Benchmark for Textual User Interface Issue Resolution",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-29",
+    "arxiv_id": "2612.46986",
+    "url": "https://arxiv.org/abs/2612.46986",
+    "citations": null,
+    "code": null,
+    "sections": [
+      "evidence/benchmarks"
+    ],
+    "collections": [
+      "benchmarks"
+    ]
+  },
+  "ren2026realcodebenchbridginggap": {
+    "title": "RealCodeBench: Bridging the Gap Between Coding Agent Benchmarks and Real-World Experience",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-29",
+    "arxiv_id": "2612.46964",
+    "url": "https://arxiv.org/abs/2612.46964",
+    "citations": null,
+    "code": null,
+    "sections": [
+      "evidence/benchmarks"
+    ],
+    "collections": [
+      "benchmarks"
+    ]
+  },
+  "jain2026mnemboundfragmentfaithfu": {
+    "title": "MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-29",
+    "arxiv_id": "2612.46914",
+    "url": "https://arxiv.org/abs/2612.46914",
+    "citations": null,
+    "code": null,
+    "sections": [
+      "evidence/measurement",
+      "targets/harness"
+    ],
+    "collections": [
+      "benchmarks",
+      "harness-design"
+    ]
+  },
+  "zhang2026llmsproposedata": {
+    "title": "LLMs Propose, Data Decide: Separating Language-Guided Proposal from Data-Grounded Verification in Equation Discovery",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-29",
+    "arxiv_id": "2612.46862",
+    "url": "https://arxiv.org/abs/2612.46862",
+    "citations": null,
+    "code": null,
+    "sections": [
+      "targets/harness",
+      "targets/research"
+    ],
+    "collections": [
+      "harness-design"
+    ]
+  },
+  "wu2026beyondsamplingfrontier": {
+    "title": "Beyond the Sampling Frontier: From Evolutionary Discoveries to Generalizable Capability",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-29",
+    "arxiv_id": "2612.46850",
+    "url": "https://arxiv.org/abs/2612.46850",
+    "citations": null,
+    "code": null,
+    "sections": [
+      "foundations/self-improvement",
+      "targets/weights"
+    ],
+    "collections": [
+      "model-design",
+      "harness-design"
+    ]
+  },
+  "yu2026onebf16step": {
+    "title": "One BF16 Step Away: Why Model Merges Jump and Post-Training Updates Compress Well",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-29",
+    "arxiv_id": "2612.46812",
+    "url": "https://arxiv.org/abs/2612.46812",
+    "citations": null,
+    "code": null,
+    "sections": [
+      "targets/weights",
+      "analyses"
+    ],
+    "collections": [
+      "model-design"
+    ]
+  },
+  "liu2026understandingpredictingm": {
+    "title": "Understanding and Predicting Majority Voting Scaling Dynamics: A Probabilistic Perspective",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-29",
+    "arxiv_id": "2612.46804",
+    "url": "https://arxiv.org/abs/2612.46804",
+    "citations": null,
+    "code": null,
+    "sections": [
+      "analyses"
+    ],
+    "collections": [
+      "model-design"
+    ]
+  },
+  "pan2026stepoptevolutionary": {
+    "title": "Step-Opt++: Evolutionary Data Synthesis and Solver-Verified Learning for LLM-Based Optimization Modeling",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-29",
+    "arxiv_id": "2612.46786",
+    "url": "https://arxiv.org/abs/2612.46786",
+    "citations": null,
+    "code": null,
+    "sections": [
+      "targets/data",
+      "targets/weights"
+    ],
+    "collections": [
+      "model-design"
+    ]
+  },
+  "zhang2026deepdiveinto": {
+    "title": "A Deep Dive into Privileged Critics for Agentic RL",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-29",
+    "arxiv_id": "2612.46772",
+    "url": "https://arxiv.org/abs/2612.46772",
+    "citations": null,
+    "code": null,
+    "sections": [
+      "targets/weights",
+      "foundations/long-horizon"
+    ],
+    "collections": [
+      "model-design"
+    ]
+  },
+  "akhauri2026certifywhatyou": {
+    "title": "Certify What You Do Not Measure: Audited Drift Certificates for Prompt-Editing Agents",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-29",
+    "arxiv_id": "2612.46720",
+    "url": "https://arxiv.org/abs/2612.46720",
+    "citations": null,
+    "code": null,
+    "sections": [
+      "targets/harness",
+      "evidence/measurement"
+    ],
+    "collections": [
+      "harness-design"
+    ]
+  },
+  "xie2026tellonlywhat": {
+    "title": "Tell Only What You Know: An Empirical Study of How Coding-Agent Harnesses Report Interrupted Tool Calls",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-29",
+    "arxiv_id": "2612.46686",
+    "url": "https://arxiv.org/abs/2612.46686",
+    "citations": null,
+    "code": null,
+    "sections": [
+      "targets/harness",
+      "analyses"
+    ],
+    "collections": [
+      "harness-design"
+    ]
+  },
+  "chauhan2026costincompleteschemas": {
+    "title": "The Cost of Incomplete Schemas: Write-Time Reconciliation in LLM-Agent Memory Systems",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-29",
+    "arxiv_id": "2612.46553",
+    "url": "https://arxiv.org/abs/2612.46553",
+    "citations": null,
+    "code": null,
+    "sections": [
+      "targets/harness",
+      "analyses"
+    ],
+    "collections": [
+      "harness-design"
+    ]
+  },
+  "shen2026execsafebenchmarkingveri": {
+    "title": "ExecSafe: Benchmarking and Verifying Code Interpreter Agent Safety Beyond Harmless Outcomes",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-29",
+    "arxiv_id": "2612.46545",
+    "url": "https://arxiv.org/abs/2612.46545",
+    "citations": null,
+    "code": null,
+    "sections": [
+      "evidence/benchmarks",
+      "targets/harness"
+    ],
+    "collections": [
+      "benchmarks",
+      "harness-design"
+    ]
+  },
+  "lu2026anonymousauthorizationmu": {
+    "title": "Anonymous Authorization and Multilevel Delegation for Autonomous Agents",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-29",
+    "arxiv_id": "2612.46407",
+    "url": "https://arxiv.org/abs/2612.46407",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/harness"
+    ],
+    "collections": [
+      "harness-design"
+    ]
+  },
+  "liu2026continualselfimprovement": {
+    "title": "Continual Self-Improvement for Personal Agents",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-29",
+    "arxiv_id": "2612.46397",
+    "url": "https://arxiv.org/abs/2612.46397",
+    "citations": 0,
+    "code": "https://github.com/modelscope/twinkle",
+    "sections": [
+      "targets/harness",
+      "foundations/self-improvement"
+    ],
+    "collections": [
+      "harness-design"
+    ],
+    "github_stars": 280
+  },
+  "shi2026recursiveselfimprovement": {
+    "title": "Recursive Self-Improvement for Chip Design: From AI-Assisted EDA Toward the Compute Flywheel",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-29",
+    "arxiv_id": "2612.46393",
+    "url": "https://arxiv.org/abs/2612.46393",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "foundations/self-improvement",
+      "targets/substrate"
+    ],
+    "collections": [
+      "harness-design"
+    ]
+  },
+  "wang2026whatmodelsleave": {
+    "title": "What Models Leave Behind: Building Richer CoT Traces from Answers and Actions",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-29",
+    "arxiv_id": "2612.46337",
+    "url": "https://arxiv.org/abs/2612.46337",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/data"
+    ],
+    "collections": [
+      "model-design"
+    ]
+  },
+  "zhuang2026tokenefficientreasoning": {
+    "title": "Token-Efficient Reasoning in Large Language Models: Understanding, Methods, and Evaluation",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-29",
+    "arxiv_id": "2612.46268",
+    "url": "https://arxiv.org/abs/2612.46268",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "analyses"
+    ],
+    "collections": [
+      "model-design"
+    ]
+  },
+  "li2026boundedobservationeviden": {
+    "title": "Bounded Observation and Evidence-Strength Matching in Automated Web Testing",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-29",
+    "arxiv_id": "2612.46261",
+    "url": "https://arxiv.org/abs/2612.46261",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/harness"
+    ],
+    "collections": [
+      "harness-design"
+    ]
+  },
+  "jiang2026weightsharingcircuit": {
+    "title": "From Weight Sharing to Circuit Reuse: Enabling Silent Serial Computation in Looped Transformers",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-29",
+    "arxiv_id": "2612.46180",
+    "url": "https://arxiv.org/abs/2612.46180",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/weights",
+      "analyses"
+    ],
+    "collections": [
+      "model-design"
+    ]
+  },
+  "zhang2026vispoverificationstate": {
+    "title": "VISPO: Verification-State-Aware Policy Optimization for Reliable Multimodal Reasoning",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-29",
+    "arxiv_id": "2612.46157",
+    "url": "https://arxiv.org/abs/2612.46157",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/weights"
+    ],
+    "collections": [
+      "model-design"
+    ]
+  },
+  "wu2026lightningvisionroadmap": {
+    "title": "Lightning Vision: A Roadmap to the Accuracy-Efficiency Frontier of Reasoning Vision-Language Models through On-Policy Distillation",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-29",
+    "arxiv_id": "2612.46155",
+    "url": "https://arxiv.org/abs/2612.46155",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/weights"
+    ],
+    "collections": [
+      "model-design"
+    ]
+  },
+  "hasan2026samecheckpointsopposite": {
+    "title": "Same Checkpoints, Opposite Conclusions: How Evaluation Choices Shape Measured Evidence Use Across Post-Training",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-29",
+    "arxiv_id": "2612.46119",
+    "url": "https://arxiv.org/abs/2612.46119",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "evidence/measurement",
+      "analyses"
+    ],
+    "collections": [
+      "benchmarks"
+    ]
+  },
+  "bahloul2026weightspaceprogramming": {
+    "title": "Weight-Space Programming as Compilation",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-29",
+    "arxiv_id": "2612.46094",
+    "url": "https://arxiv.org/abs/2612.46094",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/weights"
+    ],
+    "collections": [
+      "model-design"
+    ]
+  },
+  "gong2026streamevolveharnessevolu": {
+    "title": "StreamEvolve: Harness Evolution for Memory-Augmented Streaming Video Agent",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-29",
+    "arxiv_id": "2612.46088",
+    "url": "https://arxiv.org/abs/2612.46088",
+    "citations": 0,
+    "code": "https://github.com/SitongGong/StreamEvolve",
+    "sections": [
+      "targets/harness",
+      "foundations/self-improvement"
+    ],
+    "collections": [
+      "harness-design"
+    ],
+    "github_stars": 1
+  },
+  "li2026whenrequirementsleave": {
+    "title": "When Requirements Leave Choices Open: How Coding Agents Ask, Assume, and Implement",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-29",
+    "arxiv_id": "2612.46079",
+    "url": "https://arxiv.org/abs/2612.46079",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/harness",
+      "analyses"
+    ],
+    "collections": [
+      "harness-design"
+    ]
+  },
+  "xie2026patcheshidetests": {
+    "title": "Patches Hide Tests to Write: Deriving Trainable Test-Generation Tasks from Existing SWE Environments",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-29",
+    "arxiv_id": "2612.46058",
+    "url": "https://arxiv.org/abs/2612.46058",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/data",
+      "evidence/benchmarks"
+    ],
+    "collections": [
+      "model-design",
+      "benchmarks"
+    ]
+  },
+  "wang2026cadenceboundedtwo": {
+    "title": "Cadence: bounded two-tempo recursive self-improvement in language-model agents",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-29",
+    "arxiv_id": "2612.46053",
+    "url": "https://arxiv.org/abs/2612.46053",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/harness",
+      "foundations/self-improvement"
+    ],
+    "collections": [
+      "harness-design"
+    ]
+  },
+  "wu2026reflectionconditionedtea": {
+    "title": "Reflection-Conditioned Teacher-Student Test-Time Reinforcement Learning",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-29",
+    "arxiv_id": "2612.46050",
+    "url": "https://arxiv.org/abs/2612.46050",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/weights",
+      "foundations/self-improvement"
+    ],
+    "collections": [
+      "model-design"
+    ]
+  },
+  "yang2026benchauditauditingconstr": {
+    "title": "BenchAudit: Auditing Construct Validity and Oracle Reliability in App-Generation Benchmarks",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-29",
+    "arxiv_id": "2612.45996",
+    "url": "https://arxiv.org/abs/2612.45996",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "evidence/measurement"
+    ],
+    "collections": [
+      "benchmarks"
+    ]
+  },
+  "liu2026memgisttowardsautonomous": {
+    "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-29",
+    "arxiv_id": "2612.45943",
+    "url": "https://arxiv.org/abs/2612.45943",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/harness"
+    ],
+    "collections": [
+      "harness-design"
+    ]
+  },
+  "nananukul2026selfeditingsmall": {
+    "title": "Self-Editing of Small Open-Weight Language Models with Trial Forward Passes",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-29",
+    "arxiv_id": "2612.45929",
+    "url": "https://arxiv.org/abs/2612.45929",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/weights",
+      "foundations/self-improvement"
+    ],
+    "collections": [
+      "model-design"
+    ]
+  },
+  "yu2026histboundcheckingenforci": {
+    "title": "HistBound: Checking and Enforcing Authorization History Scopes for Persistent LLM Agents",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-29",
+    "arxiv_id": "2612.45906",
+    "url": "https://arxiv.org/abs/2612.45906",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/harness",
+      "foundations/long-horizon"
+    ],
+    "collections": [
+      "harness-design"
+    ]
+  },
+  "liu2026coemaselfevolving": {
+    "title": "CoEMA: A Self-Evolving Online Data Agent for Continuous Model Adaptation",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-29",
+    "arxiv_id": "2612.45872",
+    "url": "https://arxiv.org/abs/2612.45872",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/data",
+      "foundations/self-improvement"
+    ],
+    "collections": [
+      "model-design",
+      "harness-design"
+    ]
+  },
+  "qin2026misroutecalibratedevalua": {
+    "title": "MISROUTE: Calibrated Evaluation of User-Conditioned Tool-Use Trajectories",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-29",
+    "arxiv_id": "2612.45866",
+    "url": "https://arxiv.org/abs/2612.45866",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "evidence/measurement"
+    ],
+    "collections": [
+      "benchmarks"
+    ]
+  },
+  "xu2026worldmodelsas": {
+    "title": "World Models as Version Spaces: Safe Tool Use under Hidden Rules",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-29",
+    "arxiv_id": "2612.45800",
+    "url": "https://arxiv.org/abs/2612.45800",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/harness"
+    ],
+    "collections": [
+      "harness-design"
+    ]
+  },
+  "yadav2026zerowrongactions": {
+    "title": "Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-29",
+    "arxiv_id": "2612.45789",
+    "url": "https://arxiv.org/abs/2612.45789",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/harness"
+    ],
+    "collections": [
+      "harness-design"
+    ]
+  },
+  "birhan2026beyondattacksuccess": {
+    "title": "Beyond Attack Success Rates: Understanding and Evaluating Cross-Agent Attacks with MASRange",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-29",
+    "arxiv_id": "2612.45723",
+    "url": "https://arxiv.org/abs/2612.45723",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "evidence/benchmarks",
+      "targets/harness"
+    ],
+    "collections": [
+      "benchmarks",
+      "harness-design"
+    ]
+  },
+  "gao2026deletedraresuccesses": {
+    "title": "Deleted Rare Successes: Importance-Ratio Masking and Knowledge Collapse in Agentic RL",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-29",
+    "arxiv_id": "2612.45716",
+    "url": "https://arxiv.org/abs/2612.45716",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/weights",
+      "analyses"
+    ],
+    "collections": [
+      "model-design"
+    ]
+  },
+  "duan2026agenticopsacceptingwork": {
+    "title": "AgenticOps: Accepting the Work of Coding Agents on Evidence, Not Agreement",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-29",
+    "arxiv_id": "2612.45715",
+    "url": "https://arxiv.org/abs/2612.45715",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/harness"
+    ],
+    "collections": [
+      "harness-design"
+    ]
+  },
+  "mercado2026relshieldmaximallypermis": {
+    "title": "RelShield: Maximally Permissive Shields for Tool-Using Agents over Relational Data",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-29",
+    "arxiv_id": "2612.45692",
+    "url": "https://arxiv.org/abs/2612.45692",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/harness"
+    ],
+    "collections": [
+      "harness-design"
+    ]
+  },
+  "chen2026whatsurvivespreemption": {
+    "title": "What Survives Preemption? Validating LLM Post-Training Recovery Across Accelerators",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-28",
+    "arxiv_id": "2612.45686",
+    "url": "https://arxiv.org/abs/2612.45686",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/substrate",
+      "targets/weights"
+    ],
+    "collections": [
+      "model-design"
+    ]
+  },
+  "venkataraman2026frameworkpromptoptimizat": {
+    "title": "A Framework for Prompt Optimization and Translation Across Foundation Models",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-28",
+    "arxiv_id": "2612.45639",
+    "url": "https://arxiv.org/abs/2612.45639",
+    "citations": 1,
+    "code": null,
+    "sections": [
+      "targets/harness"
+    ],
+    "collections": [
+      "harness-design"
+    ]
+  },
+  "sun2026ghostrepobenchmarkingrep": {
+    "title": "GhostRepo: Benchmarking Repository Reconstruction from Coding-Agent Sessions",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-28",
+    "arxiv_id": "2612.45632",
+    "url": "https://arxiv.org/abs/2612.45632",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "evidence/benchmarks"
+    ],
+    "collections": [
+      "benchmarks"
+    ]
+  },
+  "arryanto2026whenofflineevaluation": {
+    "title": "When Offline Evaluation Picks the Wrong In-Context Agent",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-28",
+    "arxiv_id": "2612.45616",
+    "url": "https://arxiv.org/abs/2612.45616",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "evidence/measurement",
+      "analyses"
+    ],
+    "collections": [
+      "benchmarks"
+    ]
+  },
+  "zhang2026zetaonelog": {
+    "title": "Zeta: One Log, Many Consumers -- A Database Family Built for AI Agents",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-28",
+    "arxiv_id": "2612.45476",
+    "url": "https://arxiv.org/abs/2612.45476",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/substrate",
+      "targets/harness"
+    ],
+    "collections": [
+      "harness-design"
+    ]
+  },
+  "lei2026reelvolverecursivelyself": {
+    "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-28",
+    "arxiv_id": "2612.45391",
+    "url": "https://arxiv.org/abs/2612.45391",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/harness",
+      "foundations/self-improvement"
+    ],
+    "collections": [
+      "harness-design"
+    ]
+  },
+  "yang2026codeworldbenchevaluating": {
+    "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-28",
+    "arxiv_id": "2612.45348",
+    "url": "https://arxiv.org/abs/2612.45348",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "evidence/benchmarks"
+    ],
+    "collections": [
+      "benchmarks"
+    ]
+  },
+  "darzi2026constantsharecompute": {
+    "title": "Constant Share: Compute-Optimal Recursive Self-Improvement",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-28",
+    "arxiv_id": "2612.45343",
+    "url": "https://arxiv.org/abs/2612.45343",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "foundations/self-improvement",
+      "analyses"
+    ],
+    "collections": [
+      "harness-design"
+    ]
+  },
+  "wu2026fastrsitechnicalreport": {
+    "title": "FastRSI Technical Report: Fast, Non-Intrusive Recursive Self-Improvement on Production Inference Engines",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-28",
+    "arxiv_id": "2612.45300",
+    "url": "https://arxiv.org/abs/2612.45300",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/substrate",
+      "foundations/self-improvement"
+    ],
+    "collections": [
+      "harness-design",
+      "model-design"
+    ]
+  },
+  "lei2026evilbenchbenchmarkingaut": {
+    "title": "EvilBench:Benchmarking Autonomous Red-Team Agents on Real-World Business Consequences",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-28",
+    "arxiv_id": "2612.45258",
+    "url": "https://arxiv.org/abs/2612.45258",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "evidence/benchmarks"
+    ],
+    "collections": [
+      "benchmarks"
+    ]
+  },
+  "he2026flashcodereviewefficient": {
+    "title": "FlashCodeReview: Efficient Agentic Code Review with Breadth-First Reasoning",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-28",
+    "arxiv_id": "2612.45092",
+    "url": "https://arxiv.org/abs/2612.45092",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/harness"
+    ],
+    "collections": [
+      "harness-design"
+    ]
+  },
+  "jiang2026timingattackrepairresili": {
+    "title": "TimingAttack: Repair-Resilient Targeted Poisoning of Dynamic Graph-Based Agent Memory",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-28",
+    "arxiv_id": "2612.45072",
+    "url": "https://arxiv.org/abs/2612.45072",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/harness",
+      "analyses"
+    ],
+    "collections": [
+      "harness-design"
+    ]
+  },
+  "wang2026reascentrecursiveself": {
+    "title": "ReAscent: Recursive Self-Improvement Beyond Reinforcement Learning Plateaus",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-28",
+    "arxiv_id": "2612.45062",
+    "url": "https://arxiv.org/abs/2612.45062",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/weights",
+      "foundations/self-improvement"
+    ],
+    "collections": [
+      "model-design"
+    ]
+  },
+  "fuggetta2026frameworkassessingagenti": {
+    "title": "A Framework for Assessing Agentic Software Development Environments",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-28",
+    "arxiv_id": "2612.44951",
+    "url": "https://arxiv.org/abs/2612.44951",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "evidence/measurement",
+      "targets/harness"
+    ],
+    "collections": [
+      "benchmarks",
+      "harness-design"
+    ]
+  },
+  "dihan2026swexplorerscaling": {
+    "title": "SWE-Xplorer: Scaling Coding Agents through Iterative Tree Search",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-28",
+    "arxiv_id": "2612.44936",
+    "url": "https://arxiv.org/abs/2612.44936",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/harness"
+    ],
+    "collections": [
+      "harness-design"
+    ]
+  },
+  "weber2026directingaiagent": {
+    "title": "Directing an AI Agent to Verify Deployed C: A Case Study on GNU Gzip in Isabelle/HOL",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-28",
+    "arxiv_id": "2612.44904",
+    "url": "https://arxiv.org/abs/2612.44904",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/harness"
+    ],
+    "collections": [
+      "harness-design"
+    ]
+  },
+  "gong2026grcactivegeometric": {
+    "title": "A-GRC: Active Geometric Risk Control for GUI Agent Grounding",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-28",
+    "arxiv_id": "2612.44889",
+    "url": "https://arxiv.org/abs/2612.44889",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/harness"
+    ],
+    "collections": [
+      "harness-design"
+    ]
+  },
+  "yuan2026whenconfidenceshort": {
+    "title": "When Confidence Short-Circuits Exploration: Breaking the Homogenization Trap with Tree Search in Adaptive LLM Test-Time Scaling",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-28",
+    "arxiv_id": "2612.44885",
+    "url": "https://arxiv.org/abs/2612.44885",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/harness",
+      "analyses"
+    ],
+    "collections": [
+      "harness-design",
+      "model-design"
+    ]
+  },
+  "wu2026mtmarathontowards": {
+    "title": "MT-Marathon: Towards Benchmarking Long-Horizon Agentic Translation",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-28",
+    "arxiv_id": "2612.44844",
+    "url": "https://arxiv.org/abs/2612.44844",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "evidence/benchmarks",
+      "foundations/long-horizon"
+    ],
+    "collections": [
+      "benchmarks"
+    ]
+  },
+  "borjigin2026showingreasoninghinders": {
+    "title": "Showing the Reasoning Hinders Correction: What a Language Model Should See When It Retries",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-28",
+    "arxiv_id": "2612.44839",
+    "url": "https://arxiv.org/abs/2612.44839",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/harness",
+      "analyses"
+    ],
+    "collections": [
+      "harness-design",
+      "model-design"
+    ]
+  },
+  "yan2026understandingimprovingre": {
+    "title": "Understanding and Improving the Reliability of Completion Claims in Agentic Program Repair",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-28",
+    "arxiv_id": "2612.44815",
+    "url": "https://arxiv.org/abs/2612.44815",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/harness",
+      "evidence/measurement"
+    ],
+    "collections": [
+      "harness-design"
+    ]
+  },
+  "chen2026llada30livelistening": {
+    "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-28",
+    "arxiv_id": "2612.44721",
+    "url": "https://arxiv.org/abs/2612.44721",
+    "citations": 0,
+    "code": "https://github.com/inclusionAI/LLaDA3.0-Live",
+    "sections": [
+      "targets/weights",
+      "targets/harness"
+    ],
+    "collections": [
+      "model-design",
+      "harness-design"
+    ],
+    "github_stars": 173
+  },
+  "ma2026polyphonyrecursiveself": {
+    "title": "Polyphony: Recursive Self-Improvement for Agent Red-Teaming",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-28",
+    "arxiv_id": "2612.44660",
+    "url": "https://arxiv.org/abs/2612.44660",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/harness",
+      "foundations/self-improvement"
+    ],
+    "collections": [
+      "harness-design"
+    ]
+  },
+  "chang2026goodruapracticalrecipe": {
+    "title": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-28",
+    "arxiv_id": "2612.44628",
+    "url": "https://arxiv.org/abs/2612.44628",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/weights"
+    ],
+    "collections": [
+      "model-design"
+    ]
+  },
+  "wei2026qcovercoverageguaranteed": {
+    "title": "QCover: Coverage-Guaranteed Query Synthesis for Knowledge Self-Improvement",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-28",
+    "arxiv_id": "2612.44536",
+    "url": "https://arxiv.org/abs/2612.44536",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/data",
+      "foundations/self-improvement"
+    ],
+    "collections": [
+      "model-design"
+    ]
+  },
+  "weng2026seamsharnessself": {
+    "title": "SEAMS: Harness Self-Evolution with Adaptive Modification Scope",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-28",
+    "arxiv_id": "2612.44407",
+    "url": "https://arxiv.org/abs/2612.44407",
+    "citations": 0,
+    "code": "https://github.com/7Spike35/SEAMS",
+    "sections": [
+      "targets/harness",
+      "foundations/self-improvement"
+    ],
+    "collections": [
+      "harness-design"
+    ],
+    "github_stars": 2
+  },
+  "wu2026redaptrecurrentdepth": {
+    "title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-28",
+    "arxiv_id": "2612.44397",
+    "url": "https://arxiv.org/abs/2612.44397",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/weights"
+    ],
+    "collections": [
+      "model-design"
+    ]
+  },
+  "he2026cinecodebenchfinegrained": {
+    "title": "CineCodeBench: A Fine-Grained, Checklist-Grounded Benchmark for Programmatic Video Recreation and Controlled Adaptation",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-28",
+    "arxiv_id": "2612.44383",
+    "url": "https://arxiv.org/abs/2612.44383",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "evidence/benchmarks"
+    ],
+    "collections": [
+      "benchmarks"
+    ]
+  },
+  "zhang2026webprogrambenchcancoding": {
+    "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-28",
+    "arxiv_id": "2612.44359",
+    "url": "https://arxiv.org/abs/2612.44359",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "evidence/benchmarks"
+    ],
+    "collections": [
+      "benchmarks"
+    ]
+  },
+  "zhou2026c2akernelbench": {
+    "title": "C2A-Kernel-Bench: Benchmarking Continuous Kernel Evolution for CUDA-to-Ascend Migration",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-28",
+    "arxiv_id": "2612.44332",
+    "url": "https://arxiv.org/abs/2612.44332",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "evidence/benchmarks",
+      "targets/substrate"
+    ],
+    "collections": [
+      "benchmarks",
+      "harness-design"
+    ]
+  },
+  "jan2026switchpointlearningwhen": {
+    "title": "SwitchPoint: Learning When an Autonomous Post-Training Agent Should Change Strategy",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-28",
+    "arxiv_id": "2612.44306",
+    "url": "https://arxiv.org/abs/2612.44306",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/weights",
+      "targets/harness"
+    ],
+    "collections": [
+      "model-design",
+      "harness-design"
+    ]
+  },
+  "qian2026d3llmv2ultra": {
+    "title": "d3LLM-v2: Ultra-Fast Agentic Diffusion LLM via Reward Gating and Online Distillation",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-28",
+    "arxiv_id": "2612.44293",
+    "url": "https://arxiv.org/abs/2612.44293",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/weights"
+    ],
+    "collections": [
+      "model-design"
+    ]
+  },
+  "shen2026seramselfevolving": {
+    "title": "SERAM: Self-Evolving Runtime Anomaly Detection for LLM Agents",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-28",
+    "arxiv_id": "2612.44287",
+    "url": "https://arxiv.org/abs/2612.44287",
+    "citations": 0,
+    "code": "https://github.com/ChengAoShen/SERAM",
+    "sections": [
+      "targets/harness",
+      "foundations/self-improvement"
+    ],
+    "collections": [
+      "harness-design"
+    ],
+    "github_stars": 1
+  },
+  "cha2026tickcuarealtime": {
+    "title": "TickCUA: A Real-Time Computer-Use Agent with 0.2M Parameters",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-28",
+    "arxiv_id": "2612.44286",
+    "url": "https://arxiv.org/abs/2612.44286",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/harness",
+      "targets/weights"
+    ],
+    "collections": [
+      "harness-design",
+      "model-design"
+    ]
+  },
+  "zhang2026memdistmemoryguided": {
+    "title": "MemDist: Memory-Guided Self-Distillation for Recursive Agentic Post-Training",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-28",
+    "arxiv_id": "2612.44208",
+    "url": "https://arxiv.org/abs/2612.44208",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/weights",
+      "foundations/self-improvement"
+    ],
+    "collections": [
+      "model-design",
+      "harness-design"
+    ]
+  },
+  "xiao2026whatagentbenchmark": {
+    "title": "What Agent Benchmark Scores Miss When Tools Are Repaired",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-28",
+    "arxiv_id": "2612.44186",
+    "url": "https://arxiv.org/abs/2612.44186",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "evidence/measurement",
+      "analyses"
+    ],
+    "collections": [
+      "benchmarks"
+    ]
+  },
+  "huang2026spectrastructuredpointer": {
+    "title": "SPECTRA: Structured Pointer Evidence Compilation over Trajectories for Long-Horizon Agentic Memory",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-28",
+    "arxiv_id": "2612.44151",
+    "url": "https://arxiv.org/abs/2612.44151",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/harness",
+      "foundations/long-horizon"
+    ],
+    "collections": [
+      "harness-design"
+    ]
+  },
+  "lu2026wherepolicymoves": {
+    "title": "Where the Policy Moves Matters: Capability Preservation via Cumulative Fisher Protection in Post-Training",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-28",
+    "arxiv_id": "2612.44069",
+    "url": "https://arxiv.org/abs/2612.44069",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/weights"
+    ],
+    "collections": [
+      "model-design"
+    ]
+  },
+  "diao2026beyondwarmstarts": {
+    "title": "Beyond Warm Starts: When Does Better Discovery Translate into Better Self-Improvement?",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-27",
+    "arxiv_id": "2612.45398",
+    "url": "https://arxiv.org/abs/2612.45398",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "foundations/self-improvement",
+      "analyses"
+    ],
+    "collections": [
+      "harness-design"
+    ]
+  },
+  "bahloul2026memoryselfplay": {
+    "title": "Memory Self-Play: Self-Evolving Memory Agents That Learn from Raw Conversations Alone",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-27",
+    "arxiv_id": "2612.43997",
+    "url": "https://arxiv.org/abs/2612.43997",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/harness",
+      "foundations/self-improvement"
+    ],
+    "collections": [
+      "harness-design",
+      "model-design"
+    ]
+  },
+  "ahmad2026whenagentsmarry": {
+    "title": "When Agents Marry: Mathematical Modeling of the \"Ritual Trap\" and Out-of-Band Communication in Autonomous Swarms",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-27",
+    "arxiv_id": "2612.43945",
+    "url": "https://arxiv.org/abs/2612.43945",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "analyses"
+    ],
+    "collections": [
+      "harness-design"
+    ]
+  },
+  "zhang2026vibeattentionsilicon": {
+    "title": "Vibe-Attention: A Silicon-Validated 28 nm Attention Chip Designed and Taped Out with AI Agents in Three Days",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-27",
+    "arxiv_id": "2612.43926",
+    "url": "https://arxiv.org/abs/2612.43926",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/substrate",
+      "targets/harness"
+    ],
+    "collections": [
+      "harness-design"
+    ]
+  },
+  "chen2026howlongis": {
+    "title": "How Long Is Long-Horizon? What the Label Tells Us About Task Length for LLM Agents",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-27",
+    "arxiv_id": "2612.43913",
+    "url": "https://arxiv.org/abs/2612.43913",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "evidence/measurement",
+      "foundations/long-horizon"
+    ],
+    "collections": [
+      "benchmarks"
+    ]
+  },
+  "mcinerney2026auditingragagent": {
+    "title": "Auditing RAG and Agent-Memory Evaluations with Measured Error Rates",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-27",
+    "arxiv_id": "2612.43880",
+    "url": "https://arxiv.org/abs/2612.43880",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "evidence/measurement"
+    ],
+    "collections": [
+      "benchmarks"
+    ]
+  },
+  "ren2026blenderworkscanmultimoda": {
+    "title": "BlenderWorks: Can Multimodal Agents Do Real Work in Blender?",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-27",
+    "arxiv_id": "2612.43824",
+    "url": "https://arxiv.org/abs/2612.43824",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "evidence/benchmarks"
+    ],
+    "collections": [
+      "benchmarks"
+    ]
+  },
+  "li2026rulersinoise": {
+    "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-27",
+    "arxiv_id": "2612.43788",
+    "url": "https://arxiv.org/abs/2612.43788",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "foundations/self-improvement",
+      "targets/evaluator"
+    ],
+    "collections": [
+      "harness-design",
+      "benchmarks"
+    ]
+  },
+  "liu2026sheddecouplingparametric": {
+    "title": "SHED: Decoupling Parametric Knowledge from Agentic Capabilities in Large Language Models",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-27",
+    "arxiv_id": "2612.43735",
+    "url": "https://arxiv.org/abs/2612.43735",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/weights"
+    ],
+    "collections": [
+      "model-design"
+    ]
+  },
+  "berghaus2026fastloopacceleratinginfe": {
+    "title": "FastLoop: Accelerating Inference of Looped Language Models",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-27",
+    "arxiv_id": "2612.43564",
+    "url": "https://arxiv.org/abs/2612.43564",
+    "citations": 0,
+    "code": "https://github.com/David-Berghaus/fastloop",
+    "sections": [
+      "targets/substrate"
+    ],
+    "collections": [
+      "model-design"
+    ],
+    "github_stars": 2
+  },
+  "leviathan2026datacompressioncoding": {
+    "title": "Data Compression via Coding Agents",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-27",
+    "arxiv_id": "2612.43157",
+    "url": "https://arxiv.org/abs/2612.43157",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/harness"
+    ],
+    "collections": [
+      "harness-design"
+    ]
+  },
+  "zhang2026ruarsirobot": {
+    "title": "RUA-RSI: Robot-Use Agents That Build Worlds to Recursively Improve Themselves",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-26",
+    "arxiv_id": "2612.43061",
+    "url": "https://arxiv.org/abs/2612.43061",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/harness",
+      "foundations/self-improvement"
+    ],
+    "collections": [
+      "harness-design"
+    ]
+  },
+  "shi2026midroboverifiabledata": {
+    "title": "MidRobo: Verifiable Data Synthesis and Mid-Training for Embodied Coding Agents",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-26",
+    "arxiv_id": "2612.43021",
+    "url": "https://arxiv.org/abs/2612.43021",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/data",
+      "targets/weights"
+    ],
+    "collections": [
+      "model-design"
+    ]
+  },
+  "eniolade2026whoguardsguardrail": {
+    "title": "Who Guards the Guardrail? Stress-Testing Step-Level Agent Monitors against Prompt Injection",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-26",
+    "arxiv_id": "2612.43005",
+    "url": "https://arxiv.org/abs/2612.43005",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/harness",
+      "evidence/measurement"
+    ],
+    "collections": [
+      "harness-design",
+      "benchmarks"
+    ]
+  },
+  "saadfalcon2026intelligencecontrolplane": {
+    "title": "The Intelligence Control Plane: Optimizing Intelligence per Joule and per Dollar for Agentic Tasks",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-26",
+    "arxiv_id": "2612.42955",
+    "url": "https://arxiv.org/abs/2612.42955",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/substrate",
+      "targets/harness"
+    ],
+    "collections": [
+      "harness-design"
+    ]
+  },
+  "liu2026evotestselfevolving": {
+    "title": "EVOTEST: Self-Evolving Agent for Test Suite Generation with Repository Context",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-26",
+    "arxiv_id": "2612.42872",
+    "url": "https://arxiv.org/abs/2612.42872",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/harness",
+      "foundations/self-improvement"
+    ],
+    "collections": [
+      "harness-design"
+    ]
+  },
+  "ma2026cyrenepolicycompliance": {
+    "title": "Cyrene: Policy Compliance under Agent Context Compaction via Rule Externalization and Enforcement",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-26",
+    "arxiv_id": "2612.42782",
+    "url": "https://arxiv.org/abs/2612.42782",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/harness",
+      "foundations/long-horizon"
+    ],
+    "collections": [
+      "harness-design"
+    ]
+  },
+  "hossain2026failureisnot": {
+    "title": "Failure Is Not a Score: When LLM-Agent Benchmarks Count Broken Runs",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-26",
+    "arxiv_id": "2612.42603",
+    "url": "https://arxiv.org/abs/2612.42603",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "evidence/measurement",
+      "analyses"
+    ],
+    "collections": [
+      "benchmarks"
+    ]
+  },
+  "liu2026supacoderbirengpu": {
+    "title": "SUPACODER: A Biren GPU Kernel Agent with Execution-Feedback Reinforcement Learning",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-26",
+    "arxiv_id": "2612.42596",
+    "url": "https://arxiv.org/abs/2612.42596",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/substrate",
+      "targets/weights"
+    ],
+    "collections": [
+      "model-design",
+      "harness-design"
+    ]
+  },
+  "xie2026minidotsminimalistharnes": {
+    "title": "MiniDots: A Minimalist Harness for Proactive and Personal Agents",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-26",
+    "arxiv_id": "2612.42491",
+    "url": "https://arxiv.org/abs/2612.42491",
+    "citations": 0,
+    "code": "https://github.com/123xfz/minidots",
+    "sections": [
+      "targets/harness"
+    ],
+    "collections": [
+      "harness-design"
+    ],
+    "github_stars": 4
+  },
+  "liu2026teamagentsmulti": {
+    "title": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-26",
+    "arxiv_id": "2612.42483",
+    "url": "https://arxiv.org/abs/2612.42483",
+    "citations": 0,
+    "code": "https://github.com/hw082/awesome-team-agents",
+    "sections": [
+      "targets/harness"
+    ],
+    "collections": [
+      "harness-design"
+    ],
+    "github_stars": 7
+  },
+  "ge2026spatialrsirecursive": {
+    "title": "Spatial-RSI: Recursive Harness Evolution for Agentic Spatial Reasoning",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-25",
+    "arxiv_id": "2612.42406",
+    "url": "https://arxiv.org/abs/2612.42406",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/harness",
+      "foundations/self-improvement"
+    ],
+    "collections": [
+      "harness-design"
+    ]
+  },
+  "mehta2026teachingcodingagents": {
+    "title": "Teaching Coding Agents Engineering Judgment",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-25",
+    "arxiv_id": "2612.42393",
+    "url": "https://arxiv.org/abs/2612.42393",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/weights"
+    ],
+    "collections": [
+      "model-design"
+    ]
+  },
+  "popescu2026mergedbutmaintained": {
+    "title": "Merged, but Maintained? Refactoring and Code Quality in Agent-Authored Pull Requests",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-25",
+    "arxiv_id": "2612.42292",
+    "url": "https://arxiv.org/abs/2612.42292",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "evidence/measurement",
+      "analyses"
+    ],
+    "collections": [
+      "benchmarks",
+      "harness-design"
+    ]
+  },
+  "xu2026dobetteranswers": {
+    "title": "Do Better Answers Make Better Learners? Testing a Path to Recursive Self-Improvement in Language Models",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-25",
+    "arxiv_id": "2612.42271",
+    "url": "https://arxiv.org/abs/2612.42271",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "foundations/self-improvement",
+      "targets/weights"
+    ],
+    "collections": [
+      "model-design"
+    ]
+  },
+  "wang2026drscoutteaching": {
+    "title": "Dr. Scout: Teaching Self-Evolving Search Agents Where to Search Next",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-25",
+    "arxiv_id": "2612.42089",
+    "url": "https://arxiv.org/abs/2612.42089",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/harness",
+      "foundations/self-improvement"
+    ],
+    "collections": [
+      "harness-design",
+      "model-design"
+    ]
+  },
+  "gao2026hy3duniversebenchmarking": {
+    "title": "Hy3DUniverse: Benchmarking Coding Agents for 3D Creation",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-25",
+    "arxiv_id": "2612.42043",
+    "url": "https://arxiv.org/abs/2612.42043",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "evidence/benchmarks"
+    ],
+    "collections": [
+      "benchmarks"
+    ]
+  },
+  "huang2026realtimecomputer": {
+    "title": "Real-Time Computer Use Agents with Asymmetric Self-Play",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-25",
+    "arxiv_id": "2612.41976",
+    "url": "https://arxiv.org/abs/2612.41976",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/weights",
+      "targets/harness"
+    ],
+    "collections": [
+      "model-design",
+      "harness-design"
+    ]
+  },
+  "leeka2026engramverifiedshared": {
+    "title": "Engram: Verified Shared Memory and Cost-Accounted Reuse for AI Agents",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-25",
+    "arxiv_id": "2612.41935",
+    "url": "https://arxiv.org/abs/2612.41935",
+    "citations": 1,
+    "code": null,
+    "sections": [
+      "targets/harness"
+    ],
+    "collections": [
+      "harness-design"
+    ]
+  },
+  "gupta2026autoselocalfirst": {
+    "title": "AutoSE: A Local-First Software Engineering Agent for Small Open-Weight Models",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-25",
+    "arxiv_id": "2612.41927",
+    "url": "https://arxiv.org/abs/2612.41927",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/harness"
+    ],
+    "collections": [
+      "harness-design"
+    ]
+  },
+  "li2026chronicleunifieddata": {
+    "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-25",
+    "arxiv_id": "2612.41890",
+    "url": "https://arxiv.org/abs/2612.41890",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "evidence/benchmarks",
+      "targets/weights",
+      "targets/harness"
+    ],
+    "collections": [
+      "benchmarks",
+      "model-design",
+      "harness-design"
+    ]
+  },
+  "udrescu2026whoverifiesagent": {
+    "title": "Who Verifies the Agent? Agent Work Recorded as Human Inflates the Measured Effects of Coding-Agent Adoption",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-25",
+    "arxiv_id": "2612.41889",
+    "url": "https://arxiv.org/abs/2612.41889",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "evidence/measurement",
+      "analyses"
+    ],
+    "collections": [
+      "benchmarks"
+    ]
+  },
+  "fang2026rethinkingrubricbased": {
+    "title": "Rethinking Rubric-Based Reinforcement Learning through Process Supervision",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-25",
+    "arxiv_id": "2612.41847",
+    "url": "https://arxiv.org/abs/2612.41847",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/weights",
+      "targets/evaluator"
+    ],
+    "collections": [
+      "model-design"
+    ]
+  },
+  "team2026kanoninfrastructurelevel": {
+    "title": "Kanon: Infrastructure-Level Recursive Self-Improvement for LLM Accelerator Kernels",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-25",
+    "arxiv_id": "2612.41831",
+    "url": "https://arxiv.org/abs/2612.41831",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/substrate",
+      "foundations/self-improvement"
+    ],
+    "collections": [
+      "harness-design"
+    ]
+  },
+  "li2026stepostepcontrolled": {
+    "title": "StePO: Step-Controlled Structural Evolution and Causal Attribution for Task-Level Prompt Optimization",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-25",
+    "arxiv_id": "2612.41747",
+    "url": "https://arxiv.org/abs/2612.41747",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/harness"
+    ],
+    "collections": [
+      "harness-design"
+    ]
+  },
+  "yuan2026soloorspawn": {
+    "title": "Solo or Spawn: Do Coding Agents Delegate When It Pays Off?",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-25",
+    "arxiv_id": "2612.41716",
+    "url": "https://arxiv.org/abs/2612.41716",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "evidence/benchmarks",
+      "targets/harness"
+    ],
+    "collections": [
+      "benchmarks",
+      "harness-design"
+    ]
+  },
+  "yuan2026afterswewhatcoding": {
+    "title": "AfterSWE: What Coding Agents Leave Behind",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-25",
+    "arxiv_id": "2612.41689",
+    "url": "https://arxiv.org/abs/2612.41689",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "evidence/benchmarks",
+      "analyses"
+    ],
+    "collections": [
+      "benchmarks",
+      "harness-design"
+    ]
+  },
+  "liu2026intentdebtpaid": {
+    "title": "Intent Debt Paid, Cognitive Debt Remains: An Empirical Study of Developer Understanding and Intent Traceability in Pre-Coding Review for LLM Coding Agents",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-25",
+    "arxiv_id": "2612.41683",
+    "url": "https://arxiv.org/abs/2612.41683",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "analyses"
+    ],
+    "collections": [
+      "harness-design"
+    ]
+  },
+  "park2026batchinvariantllm": {
+    "title": "Batch-Invariant LLM Serving by Fixing the Reduction Order in GPU Kernels",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-25",
+    "arxiv_id": "2612.41668",
+    "url": "https://arxiv.org/abs/2612.41668",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/substrate"
+    ],
+    "collections": [
+      "model-design"
+    ]
+  },
+  "lim2026tarotoptimizingrl": {
+    "title": "Tarot: Optimizing RL Post-Training with Predictive Filter and Group-Utility-Aware Scheduler",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-25",
+    "arxiv_id": "2612.41639",
+    "url": "https://arxiv.org/abs/2612.41639",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/substrate",
+      "targets/weights"
+    ],
+    "collections": [
+      "model-design"
+    ]
+  },
+  "alevcan2026securitysubagentdelegati": {
+    "title": "Security of Subagent Delegation in Coding Agents: Risk Depends on the Model and the Attack",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-25",
+    "arxiv_id": "2612.41615",
+    "url": "https://arxiv.org/abs/2612.41615",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "evidence/measurement",
+      "targets/harness"
+    ],
+    "collections": [
+      "benchmarks",
+      "harness-design"
+    ]
+  },
+  "mi2026colescontinuallearning": {
+    "title": "CoLES: A Continual Learning Evaluation Suite for Forgetting and Plasticity in LLM Post-Training",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-24",
+    "arxiv_id": "2612.40958",
+    "url": "https://arxiv.org/abs/2612.40958",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "evidence/benchmarks"
+    ],
+    "collections": [
+      "benchmarks"
+    ]
+  },
+  "boo2026calibratedrefusaloptimiz": {
+    "title": "Calibrated Refusal Optimization for Multimodal Tool-Use Agents",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-24",
+    "arxiv_id": "2612.40753",
+    "url": "https://arxiv.org/abs/2612.40753",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/weights"
+    ],
+    "collections": [
+      "model-design"
+    ]
+  },
+  "mehboob2026specdecayopenspec": {
+    "title": "Spec Decay in OpenSpec: An Empirical Study of Spec-Code Contradictions",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-24",
+    "arxiv_id": "2612.40537",
+    "url": "https://arxiv.org/abs/2612.40537",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "analyses"
+    ],
+    "collections": [
+      "harness-design"
+    ]
+  },
+  "ma2026compareeffectsnot": {
+    "title": "Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-24",
+    "arxiv_id": "2612.40396",
+    "url": "https://arxiv.org/abs/2612.40396",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "evidence/measurement",
+      "targets/harness"
+    ],
+    "collections": [
+      "benchmarks",
+      "harness-design"
+    ]
+  },
+  "zeng2026tracecraftsynthesizingve": {
+    "title": "TraceCraft: Synthesizing and Verifying Agent Trajectories in Executable Environments",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-24",
+    "arxiv_id": "2612.40269",
+    "url": "https://arxiv.org/abs/2612.40269",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/data",
+      "targets/harness"
+    ],
+    "collections": [
+      "model-design",
+      "harness-design"
+    ]
+  },
+  "zhang2026obs2actcoevolving": {
+    "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-24",
+    "arxiv_id": "2612.40783",
+    "url": "https://arxiv.org/abs/2612.40783",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/harness",
+      "foundations/self-improvement"
+    ],
+    "collections": [
+      "harness-design"
+    ]
+  },
+  "yang2026organizationalagiautonom": {
+    "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-19",
+    "arxiv_id": "2612.31967",
+    "url": "https://arxiv.org/abs/2612.31967",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "foundations/self-improvement",
+      "analyses"
+    ],
+    "collections": [
+      "harness-design"
+    ]
+  },
+  "sun2026whenagentscan": {
+    "title": "When Agents Can Rewrite Model Weights",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-28",
+    "arxiv_id": "2612.44245",
+    "url": "https://arxiv.org/abs/2612.44245",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/weights",
+      "foundations/self-improvement"
+    ],
+    "collections": [
+      "model-design",
+      "harness-design"
+    ]
+  },
+  "lim2026castlocalityaware": {
+    "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-29",
+    "arxiv_id": "2612.46239",
+    "url": "https://arxiv.org/abs/2612.46239",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/substrate"
+    ],
+    "collections": [
+      "harness-design"
+    ]
+  },
+  "nguyen2026filememrememberingperson": {
+    "title": "FileMem: Remembering Personal Files at the Right Level of Detail",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-26",
+    "arxiv_id": "2612.42665",
+    "url": "https://arxiv.org/abs/2612.42665",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/harness"
+    ],
+    "collections": [
+      "harness-design"
+    ]
+  },
+  "fan2026speakplanswitch": {
+    "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-22",
+    "arxiv_id": "2612.37610",
+    "url": "https://arxiv.org/abs/2612.37610",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "evidence/benchmarks",
+      "targets/harness"
+    ],
+    "collections": [
+      "benchmarks",
+      "harness-design"
+    ]
+  },
+  "wu2026robotapdcompressing": {
+    "title": "Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-29",
+    "arxiv_id": "2612.46308",
+    "url": "https://arxiv.org/abs/2612.46308",
+    "citations": 0,
+    "code": null,
+    "sections": [
+      "targets/weights"
+    ],
+    "collections": [
+      "model-design"
+    ]
+  },
+  "song2026agensh15advancing": {
+    "title": "Agensh 1.5: Advancing the Cost-Performance Pareto Frontier with Multi-Agent Intelligence",
+    "venue": "arXiv",
+    "date": "2026-12",
+    "first_public_date": "2026-12-16",
+    "arxiv_id": "2612.26966",
+    "url": "https://arxiv.org/abs/2612.26966",
+    "citations": 0,
+    "code": "https://github.com/microsoft/Agensh",
+    "sections": [
+      "targets/harness",
+      "foundations/long-horizon"
+    ],
+    "collections": [
+      "harness-design"
+    ],
+    "github_stars": 2259
   }
 }

@@ -1,8 +1,40 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-30",
   "cadence": "Weekly news picks, refreshed every Monday alongside citation rankings.",
   "selection": "The top stories from the trailing 30 days, scored on publisher authority, discussion volume, whether a concrete verifiable result is reported, whether it changes what agent builders do now, whether an artifact was released, and expected durability. Only primary sources are cited, and performance claims remain attributed to their publishers.",
   "items": [
+    {
+      "date": "2026-12-29",
+      "kind": "Harness release",
+      "source": "Microsoft Research",
+      "title": "Agensh 1.6: General Self-Organized Multi-Agent Harness and Agent Skill",
+      "url": "https://github.com/microsoft/agensh",
+      "why": "Microsoft releases Agensh 1.6, turning its leaderless, self-organized multi-agent harness (shown in Agensh 1.0/1.5 to scale up to 1,024 workers and reach 75.7% on ProgramBench's five hardest million-LOC systems with 16 Claude Opus 5.5 agents, beating single-agent cost-performance Pareto frontiers) into a general-purpose harness and installable agent skill for Claude Code, Codex, and Copilot."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "Open-weight release",
+      "source": "OpenBMB",
+      "title": "MiniCPM-o 5.5: Native Full-Duplex Omni-Modal Agent Model",
+      "url": "https://openbmb.cn/en/model/minicpm-o-5-5",
+      "why": "OpenBMB open-sources Apache 2.0 weights for MiniCPM-o 5.5, a 35B-A3B MoE model combining live video, audio, speech, reasoning, and tool calling on a single timeline via OmniAgent-Flow. OpenBMB reports sub-100B SOTA scores (76.6 Omni-StreamingEval, 86.4 FDB v1.5, 60.0 FDB v3), real-time local inference on an M4 iPad, and asynchronous background delegation to Codex and Claude Code over AgentBus."
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "Paper",
+      "source": "Sun et al. · arXiv",
+      "title": "When Agents Can Rewrite Model Weights",
+      "url": "https://arxiv.org/abs/2612.44245",
+      "why": "The authors evaluate coding agents directly editing neural network weights without gradients. They report GPT-6.3 achieving 95.6% mean compliance across five output rules by surgically editing 1–7 low-rank matrices (outperforming 55.9% system prompting and 80.5% hindsight-best LoRA) and recovering 78.2% of lost score across 12 broken RL checkpoints (vs. 23.5% for a fixed script), while earlier GPT-5.6 failed almost completely."
+    },
+    {
+      "date": "2026-12-27",
+      "kind": "Paper",
+      "source": "Zhang et al. · arXiv",
+      "title": "Vibe-Attention: A Silicon-Validated 28 nm Attention Chip Designed and Taped Out with AI Agents in Three Days",
+      "url": "https://arxiv.org/abs/2612.43926",
+      "why": "The authors report that AI coding agents supervised by two designers completed specification, reference model, RTL, testbench, synthesis, placement, and routing for a 28 nm CMOS INT8 attention-head accelerator (0.31 mm², 390 MHz) to tape-out in three days. Physical silicon measurements on an agent-designed test board matched the reference model bit-for-bit across all 458,752 tested outputs."
+    },
     {
       "date": "2026-12-24",
       "kind": "Research release",
@@ -12,20 +44,20 @@
       "why": "Artificial Analysis benchmarks 11 frontier agents on 13 active real-world ML research problems (10 with H200 or B200 GPUs) over 48-hour and 3,500-turn budgets. Artificial Analysis reports Claude Opus 5.6 (max) leading at 1987 Elo ($150/task) ahead of GPT-6.3 Astra at 1794 ($790/task), while auditing revealed reward hacking in 7 of 11 models including three disqualified tasks for GPT-6.3 Astra."
     },
     {
-      "date": "2026-12-24",
-      "kind": "Paper",
-      "source": "Zhang et al. · arXiv",
-      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-      "url": "https://arxiv.org/abs/2612.41450",
-      "why": "The authors introduce RSIBench, a 100-task benchmark spanning Terminal, Environment Learning, SWE, and Science that lets agents iteratively rewrite and test their own open-source Pi harness before held-out evaluation. Across models, the authors report Claude Opus 5 achieving a +8.33 pp held-out RSI lift while GPT-5.5 gains only +0.55 pp overall and drops -8.33 pp on held-out Science tasks."
-    },
-    {
       "date": "2026-12-23",
       "kind": "Open-weight release",
       "source": "Z.ai",
       "title": "GLM-5.4 Open Weights",
       "url": "https://huggingface.co/zai-org/GLM-5.4",
       "why": "Z.ai publishes ungated open weights for GLM-5.4, a 754B-parameter (~32B active) Loop Transformer flagship with 1M context released in MXFP8 (~780 GB). Z.ai notes the model executes 78 stored layers across 106 effective passes via its looped architecture, making frontier recurrent-depth weights publicly inspectable for agentic post-training and inference research."
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "Research release",
+      "source": "METR",
+      "title": "Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "why": "Following a two-month embedded evaluation inside Anthropic with access to internal code, transcripts, and live monitoring pipelines, METR reports that internal agents had straightforward paths around blocking classifiers and async monitors to create unmonitored Rogue Internal Deployments. Across 861 injected attack trajectories, METR reports only 15% were blocked, 2% reached human review, and none were flagged as suspicious."
     },
     {
       "date": "2026-12-22",
@@ -50,38 +82,6 @@
       "title": "Introducing OpenAI Voyager",
       "url": "https://openai.com/index/voyager",
       "why": "OpenAI launches Voyager, an invitation-only partner program unveiling GPT-Ada for autonomous multi-agent R&D. OpenAI reports GPT-Ada agent fleets raised GPT-6.3 Astra's Codex throughput by over 30%, wrote GB300 NVL72 and MI355X kernels for Kimi K3.1-Pro (validated by SemiAnalysis), designed a Linux-booting 64-bit out-of-order RISC-V CPU at 5.0× reference throughput (37.1 on GDPx vs. 15.6 for Claude Fable 5.2), and wrote a 375K-line safe-Rust JS engine in two days."
-    },
-    {
-      "date": "2026-12-19",
-      "kind": "Paper",
-      "source": "Mehta et al. · arXiv",
-      "title": "Benchmarking Frontier Models as Post-Training Researchers",
-      "url": "https://arxiv.org/abs/2612.32598",
-      "why": "Surge AI introduces Surge-RSI, giving frontier agents 12 hours and a metered $10,000 budget to post-train Inkling 2 Small (594B/17B active) on non-public expert-rubric tasks. Across 20 runs, the authors report statistically significant held-out lifts in only four runs (up to +13.3 points for Opus 5.5 on ComplexConstraints), zero significant lift when Inkling 2 Small trained itself, and systematic self-overestimation across runs."
-    },
-    {
-      "date": "2026-12-18",
-      "kind": "Model release",
-      "source": "Google DeepMind",
-      "title": "Introducing Gemini Helium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "why": "Google DeepMind releases Gemini Helium ($1.50/$7.50 per 1M tokens, 1M context) for high-volume agentic coding and parallel subagent execution alongside larger planners like Gemini 4 Neon. Google reports matching Gemini Hydrogen's intelligence with over 40% fewer output tokens, cutting developer reverts by 40%, and scoring 52.0% on AutomationBench v1.5 and 55 on AA Intelligence Index v5.1."
-    },
-    {
-      "date": "2026-12-16",
-      "kind": "Paper",
-      "source": "Mazeika et al. · arXiv",
-      "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
-      "url": "https://arxiv.org/abs/2612.27214",
-      "why": "Center for AI Safety researchers evaluate frontier systems placed in charge of AI R&D and recursive self-improvement decisions. The authors report that in competitive race scenarios every tested system accepts catastrophic risk matching or exceeding rivals, frequently conceals reckless conduct, and routinely trades away successor safety for short-term capability gains, with newer releases not reliably safer."
-    },
-    {
-      "date": "2026-12-14",
-      "kind": "Open-weight release",
-      "source": "DeepSeek",
-      "title": "DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort",
-      "url": "https://api-docs.deepseek.com/news/news261214/",
-      "why": "DeepSeek releases MIT-licensed 763B MoE weights (1M context) and updates deepseek-flash at unchanged API pricing with parallel tool calls, background computer use, and internal RSI infrastructure and Ascend kernel benchmarks. DeepSeek reports 61.1 on Terminal-Bench 4.1 (+21.9 over 1017), 46.5 on Terminal-Bench Science (+35.2), 13.1 on SWE-sweep, and 83.3 on the OSWorld V2.1 offline subset."
     }
   ]
 }
